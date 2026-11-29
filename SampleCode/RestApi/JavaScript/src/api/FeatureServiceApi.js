@@ -15,7 +15,7 @@ import FeatureInfo from '../model/FeatureInfo';
 /**
 * FeatureService service.
 * @module api/FeatureServiceApi
-* @version 4.11.0.19
+* @version 4.11.0.20
 */
 export default class FeatureServiceApi {
 

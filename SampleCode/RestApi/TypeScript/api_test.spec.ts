@@ -2,7 +2,7 @@
  * Emby Server REST API (BETA)
  * Explore the Emby Server API
  *
- * OpenAPI spec version: 4.11.0.19
+ * OpenAPI spec version: 4.11.0.20
  * 
  *
  * NOTE: This file is auto generated.
@@ -6206,11 +6206,6 @@ describe("MediaInfoServiceApi", () => {
     instance = new api.MediaInfoServiceApi(config)
   });
 
-  test("getItemsByIdPlaybackinfo", () => {
-    const Id: string = "Id_example"
-    const UserId: string = "UserId_example"
-    return expect(instance.getItemsByIdPlaybackinfo(Id, UserId, {})).resolves.toBe(null)
-  })
   test("getPlaybackBitratetest", () => {
     const Size: number = 789
     return expect(instance.getPlaybackBitratetest(Size, {})).resolves.toBe(null)

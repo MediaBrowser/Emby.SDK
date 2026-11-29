@@ -454,7 +454,7 @@ import WebAppServiceApi from './api/WebAppServiceApi';
 * </pre>
 * </p>
 * @module index
-* @version 4.11.0.19
+* @version 4.11.0.20
 */
 export {
     /**

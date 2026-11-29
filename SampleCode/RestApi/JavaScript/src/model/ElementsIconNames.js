@@ -6143,12 +6143,6 @@ export default class ElementsIconNames {
         add_to_home_screen = "add_to_home_screen";
 
         /**
-         * value: "addchart"
-         * @const
-         */
-        addchart = "addchart";
-
-        /**
          * value: "adf_scanner"
          * @const
          */
@@ -9431,12 +9425,6 @@ export default class ElementsIconNames {
         local_police = "local_police";
 
         /**
-         * value: "local_print_shop"
-         * @const
-         */
-        local_print_shop = "local_print_shop";
-
-        /**
          * value: "local_restaurant"
          * @const
          */
@@ -10371,12 +10359,6 @@ export default class ElementsIconNames {
          * @const
          */
         pan_tool_alt = "pan_tool_alt";
-
-        /**
-         * value: "panorama_fisheye"
-         * @const
-         */
-        panorama_fisheye = "panorama_fisheye";
 
         /**
          * value: "panorama_horizontal_select"

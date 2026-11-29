@@ -1,7 +1,7 @@
 # embyclient
 
-- API version: 4.11.0.19
-- Package version: 4.11.0.19
+- API version: 4.11.0.20
+- Package version: 4.11.0.20
 - Build package: io.swagger.codegen.v3.generators.python.PythonClientCodegen
 
 ## Requirements.

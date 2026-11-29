@@ -6,7 +6,7 @@ info:
   contact:
     name: Emby Developer Forum
     url: https://emby.media/community/index.php?/forum/47-developer-api
-  version: 4.11.0.19
+  version: 4.11.0.20
 externalDocs:
   description: embyDEV - REST API Documentation
   url: https://dev.emby.media/doc/restapi/index.html
@@ -53884,53 +53884,6 @@ paths:
       x-RequiredAuthentication: Requires authentication as user
   /Items/{Id}/PlaybackInfo:
     summary: Gets live playback media info for an item
-    get:
-      tags:
-      - MediaInfoService
-      summary: Gets live playback media info for an item
-      description: Requires authentication as user
-      operationId: getItemsByIdPlaybackinfo
-      parameters:
-      - name: Id
-        in: path
-        description: Item Id
-        required: true
-        style: simple
-        explode: false
-        schema:
-          type: string
-      - name: UserId
-        in: query
-        description: User Id
-        required: true
-        style: form
-        explode: false
-        schema:
-          type: string
-      responses:
-        "200":
-          description: Operation successful. Returning a PlaybackInfoResponse object.
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/PlaybackInfoResponse'
-            application/xml:
-              schema:
-                $ref: '#/components/schemas/PlaybackInfoResponse'
-        "400":
-          description: Bad Request. Server cannot process request.
-        "401":
-          description: Unauthorized. Client needs to authenticate.
-        "403":
-          description: Forbidden. No permission for the reqested operation.
-        "404":
-          description: Resource not found or unavailable.
-        "500":
-          description: Server error.
-      security:
-      - apikeyauth: []
-      - embyauth: []
-      x-RequiredAuthentication: Requires authentication as user
     post:
       tags:
       - MediaInfoService
@@ -99644,7 +99597,6 @@ components:
       - add_task
       - add_to_drive
       - add_to_home_screen
-      - addchart
       - adf_scanner
       - admin_panel_settings
       - adobe
@@ -100192,7 +100144,6 @@ components:
       - local_attraction
       - local_fire_department
       - local_police
-      - local_print_shop
       - local_restaurant
       - location_history
       - lock_clock
@@ -100349,7 +100300,6 @@ components:
       - padding
       - paid
       - pan_tool_alt
-      - panorama_fisheye
       - panorama_horizontal_select
       - panorama_photosphere
       - panorama_photosphere_select
@@ -115776,6 +115726,58 @@ components:
         ImageTag: ImageTag
         PositionTicks: 6
       x-internal-ref-name: RokuMetadata.Api.ThumbnailInfo
+    PlaybackInfoRequest:
+      type: object
+      properties:
+        Id:
+          type: string
+        UserId:
+          type: string
+        MaxStreamingBitrate:
+          type: integer
+          format: int64
+          nullable: true
+        StartTimeTicks:
+          type: integer
+          format: int64
+          nullable: true
+        AudioStreamIndex:
+          type: integer
+          format: int32
+          nullable: true
+        SubtitleStreamIndex:
+          type: integer
+          format: int32
+          nullable: true
+        MaxAudioChannels:
+          type: integer
+          format: int32
+          nullable: true
+        MediaSourceId:
+          type: string
+        LiveStreamId:
+          type: string
+        DeviceProfile:
+          $ref: '#/components/schemas/DeviceProfile'
+        EnableDirectPlay:
+          type: boolean
+        EnableDirectStream:
+          type: boolean
+        EnableTranscoding:
+          type: boolean
+        AllowInterlacedVideoStreamCopy:
+          type: boolean
+        AllowVideoStreamCopy:
+          type: boolean
+        AllowAudioStreamCopy:
+          type: boolean
+        IsPlayback:
+          type: boolean
+        AutoOpenLiveStream:
+          type: boolean
+        CurrentPlaySessionId:
+          type: string
+      x-internal-ref-name: MediaBrowser.Model.MediaInfo.PlaybackInfoRequest
     PlaybackInfoResponse:
       type: object
       properties:
@@ -116151,58 +116153,6 @@ components:
       - NoCompatibleStream
       - RateLimitExceeded
       x-internal-ref-name: MediaBrowser.Model.Dlna.PlaybackErrorCode
-    PlaybackInfoRequest:
-      type: object
-      properties:
-        Id:
-          type: string
-        UserId:
-          type: string
-        MaxStreamingBitrate:
-          type: integer
-          format: int64
-          nullable: true
-        StartTimeTicks:
-          type: integer
-          format: int64
-          nullable: true
-        AudioStreamIndex:
-          type: integer
-          format: int32
-          nullable: true
-        SubtitleStreamIndex:
-          type: integer
-          format: int32
-          nullable: true
-        MaxAudioChannels:
-          type: integer
-          format: int32
-          nullable: true
-        MediaSourceId:
-          type: string
-        LiveStreamId:
-          type: string
-        DeviceProfile:
-          $ref: '#/components/schemas/DeviceProfile'
-        EnableDirectPlay:
-          type: boolean
-        EnableDirectStream:
-          type: boolean
-        EnableTranscoding:
-          type: boolean
-        AllowInterlacedVideoStreamCopy:
-          type: boolean
-        AllowVideoStreamCopy:
-          type: boolean
-        AllowAudioStreamCopy:
-          type: boolean
-        IsPlayback:
-          type: boolean
-        AutoOpenLiveStream:
-          type: boolean
-        CurrentPlaySessionId:
-          type: string
-      x-internal-ref-name: MediaBrowser.Model.MediaInfo.PlaybackInfoRequest
     Library.PostUpdatedMedia:
       type: object
       properties:

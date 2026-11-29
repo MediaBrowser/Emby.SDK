@@ -18,7 +18,7 @@ import PlaybackInfoResponse from '../model/PlaybackInfoResponse';
 /**
 * MediaInfoService service.
 * @module api/MediaInfoServiceApi
-* @version 4.11.0.19
+* @version 4.11.0.20
 */
 export default class MediaInfoServiceApi {
 
@@ -33,50 +33,6 @@ export default class MediaInfoServiceApi {
         this.apiClient = apiClient || ApiClient.instance;
     }
 
-
-
-    /**
-     * Gets live playback media info for an item
-     * Requires authentication as user
-     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/PlaybackInfoResponse} and HTTP response
-     */
-    getItemsByIdPlaybackinfoWithHttpInfo() {
-      let postBody = null;
-
-      let pathParams = {
-        'Id': Id
-      };
-      let queryParams = {
-        'UserId': UserId
-      };
-      let headerParams = {
-      };
-      let formParams = {
-      };
-
-      let authNames = ['apikeyauth', 'embyauth'];
-      let contentTypes = [];
-      let accepts = ['application/json', 'application/xml'];
-      let returnType = PlaybackInfoResponse;
-
-      return this.apiClient.callApi(
-        '/Items/{Id}/PlaybackInfo', 'GET',
-        pathParams, queryParams, headerParams, formParams, postBody,
-        authNames, contentTypes, accepts, returnType
-      );
-    }
-
-    /**
-     * Gets live playback media info for an item
-     * Requires authentication as user
-     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link module:model/PlaybackInfoResponse}
-     */
-    getItemsByIdPlaybackinfo() {
-      return this.getItemsByIdPlaybackinfoWithHttpInfo()
-        .then(function(response_and_data) {
-          return response_and_data.data;
-        });
-    }
 
 
     /**

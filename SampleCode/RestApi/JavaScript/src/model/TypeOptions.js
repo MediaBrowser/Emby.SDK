@@ -15,7 +15,7 @@ import ImageOption from './ImageOption';
 /**
 * The TypeOptions model module.
 * @module model/TypeOptions
-* @version 4.11.0.19
+* @version 4.11.0.20
 */
 export default class TypeOptions {
     /**

@@ -4,7 +4,7 @@
  * Emby Server REST API (BETA)
  * Explore the Emby Server API
  *
- * OpenAPI spec version: 4.11.0.19
+ * OpenAPI spec version: 4.11.0.20
  * 
  *
  * NOTE: This file is auto generated.
@@ -4827,7 +4827,6 @@ export enum ElementsIconNames {
     AddTask = <any> 'add_task',
     AddToDrive = <any> 'add_to_drive',
     AddToHomeScreen = <any> 'add_to_home_screen',
-    Addchart = <any> 'addchart',
     AdfScanner = <any> 'adf_scanner',
     AdminPanelSettings = <any> 'admin_panel_settings',
     Adobe = <any> 'adobe',
@@ -5375,7 +5374,6 @@ export enum ElementsIconNames {
     LocalAttraction = <any> 'local_attraction',
     LocalFireDepartment = <any> 'local_fire_department',
     LocalPolice = <any> 'local_police',
-    LocalPrintShop = <any> 'local_print_shop',
     LocalRestaurant = <any> 'local_restaurant',
     LocationHistory = <any> 'location_history',
     LockClock = <any> 'lock_clock',
@@ -5532,7 +5530,6 @@ export enum ElementsIconNames {
     Padding = <any> 'padding',
     Paid = <any> 'paid',
     PanToolAlt = <any> 'pan_tool_alt',
-    PanoramaFisheye = <any> 'panorama_fisheye',
     PanoramaHorizontalSelect = <any> 'panorama_horizontal_select',
     PanoramaPhotosphere = <any> 'panorama_photosphere',
     PanoramaPhotosphereSelect = <any> 'panorama_photosphere_select',
@@ -81904,54 +81901,6 @@ export const MediaInfoServiceApiFetchParamCreator = function (configuration?: Co
     return {
         /**
          * Requires authentication as user
-         * @summary Gets live playback media info for an item
-         * @param {string} Id Item Id
-         * @param {string} UserId User Id
-         * @param {*} [options] Override http request option.
-         * @throws {RequiredError}
-         */
-        getItemsByIdPlaybackinfo(Id: string, UserId: string, options: any = {}): FetchArgs {
-            // verify required parameter 'Id' is not null or undefined
-            if (Id === null || Id === undefined) {
-                throw new RequiredError('Id','Required parameter Id was null or undefined when calling getItemsByIdPlaybackinfo.');
-            }
-            // verify required parameter 'UserId' is not null or undefined
-            if (UserId === null || UserId === undefined) {
-                throw new RequiredError('UserId','Required parameter UserId was null or undefined when calling getItemsByIdPlaybackinfo.');
-            }
-            const localVarPath = `/Items/{Id}/PlaybackInfo`
-                .replace(`{${"Id"}}`, encodeURIComponent(String(Id)));
-            const localVarUrlObj = url.parse(localVarPath, true);
-            const localVarRequestOptions = Object.assign({ method: 'GET' }, options);
-            const localVarHeaderParameter = {} as any;
-            const localVarQueryParameter = {} as any;
-
-            // authentication apikeyauth required
-            if (configuration && configuration.apiKey) {
-                const localVarApiKeyValue = typeof configuration.apiKey === 'function'
-					? configuration.apiKey("api_key")
-					: configuration.apiKey;
-                localVarQueryParameter["api_key"] = localVarApiKeyValue;
-            }
-
-            // authentication embyauth required
-
-            if (UserId !== undefined) {
-                localVarQueryParameter['UserId'] = UserId;
-            }
-
-            localVarUrlObj.query = Object.assign({}, localVarUrlObj.query, localVarQueryParameter, options.query);
-            // fix override query string Detail: https://stackoverflow.com/a/7517673/1077943
-            delete localVarUrlObj.search;
-            localVarRequestOptions.headers = Object.assign({}, localVarHeaderParameter, options.headers);
-
-            return {
-                url: url.format(localVarUrlObj),
-                options: localVarRequestOptions,
-            };
-        },
-        /**
-         * Requires authentication as user
          * @param {number} Size Size
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
@@ -82185,26 +82134,6 @@ export const MediaInfoServiceApiFp = function(configuration?: Configuration) {
     return {
         /**
          * Requires authentication as user
-         * @summary Gets live playback media info for an item
-         * @param {string} Id Item Id
-         * @param {string} UserId User Id
-         * @param {*} [options] Override http request option.
-         * @throws {RequiredError}
-         */
-        getItemsByIdPlaybackinfo(Id: string, UserId: string, options?: any): (fetch?: FetchAPI, basePath?: string) => Promise<PlaybackInfoResponse> {
-            const localVarFetchArgs = MediaInfoServiceApiFetchParamCreator(configuration).getItemsByIdPlaybackinfo(Id, UserId, options);
-            return (fetch: FetchAPI = isomorphicFetch, basePath: string = BASE_PATH) => {
-                return fetch(basePath + localVarFetchArgs.url, localVarFetchArgs.options).then((response) => {
-                    if (response.status >= 200 && response.status < 300) {
-                        return response.json();
-                    } else {
-                        throw response;
-                    }
-                });
-            };
-        },
-        /**
-         * Requires authentication as user
          * @param {number} Size Size
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
@@ -82310,17 +82239,6 @@ export const MediaInfoServiceApiFactory = function (configuration?: Configuratio
     return {
         /**
          * Requires authentication as user
-         * @summary Gets live playback media info for an item
-         * @param {string} Id Item Id
-         * @param {string} UserId User Id
-         * @param {*} [options] Override http request option.
-         * @throws {RequiredError}
-         */
-        getItemsByIdPlaybackinfo(Id: string, UserId: string, options?: any) {
-            return MediaInfoServiceApiFp(configuration).getItemsByIdPlaybackinfo(Id, UserId, options)(fetch, basePath);
-        },
-        /**
-         * Requires authentication as user
          * @param {number} Size Size
          * @param {*} [options] Override http request option.
          * @throws {RequiredError}
@@ -82380,19 +82298,6 @@ export const MediaInfoServiceApiFactory = function (configuration?: Configuratio
  * @extends {BaseAPI}
  */
 export class MediaInfoServiceApi extends BaseAPI {
-    /**
-     * Requires authentication as user
-     * @summary Gets live playback media info for an item
-     * @param {string} Id Item Id
-     * @param {string} UserId User Id
-     * @param {*} [options] Override http request option.
-     * @throws {RequiredError}
-     * @memberof MediaInfoServiceApi
-     */
-    public getItemsByIdPlaybackinfo(Id: string, UserId: string, options?: any) {
-        return MediaInfoServiceApiFp(this.configuration).getItemsByIdPlaybackinfo(Id, UserId, options)(this.fetch, this.basePath);
-    }
-
     /**
      * Requires authentication as user
      * @param {number} Size Size

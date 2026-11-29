@@ -15,7 +15,7 @@ import MediaPathInfo from './MediaPathInfo';
 /**
 * The LibraryUpdateMediaPath model module.
 * @module model/LibraryUpdateMediaPath
-* @version 4.11.0.19
+* @version 4.11.0.20
 */
 export default class LibraryUpdateMediaPath {
     /**

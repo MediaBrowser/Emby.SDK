@@ -16,7 +16,7 @@ import EditorsEditorButtonItem from './EditorsEditorButtonItem';
 /**
 * The EditorsEditorBase model module.
 * @module model/EditorsEditorBase
-* @version 4.11.0.19
+* @version 4.11.0.20
 */
 export default class EditorsEditorBase {
     /**

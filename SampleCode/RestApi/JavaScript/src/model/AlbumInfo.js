@@ -17,7 +17,7 @@ import SongInfo from './SongInfo';
 /**
 * The AlbumInfo model module.
 * @module model/AlbumInfo
-* @version 4.11.0.19
+* @version 4.11.0.20
 */
 export default class AlbumInfo {
     /**

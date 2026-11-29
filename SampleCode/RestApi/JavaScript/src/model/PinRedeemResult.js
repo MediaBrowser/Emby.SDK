@@ -14,7 +14,7 @@ import ApiClient from '../ApiClient';
 /**
 * The PinRedeemResult model module.
 * @module model/PinRedeemResult
-* @version 4.11.0.19
+* @version 4.11.0.20
 */
 export default class PinRedeemResult {
     /**

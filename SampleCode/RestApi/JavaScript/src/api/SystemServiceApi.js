@@ -21,7 +21,7 @@ import WakeOnLanInfo from '../model/WakeOnLanInfo';
 /**
 * SystemService service.
 * @module api/SystemServiceApi
-* @version 4.11.0.19
+* @version 4.11.0.20
 */
 export default class SystemServiceApi {
 

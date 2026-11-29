@@ -14,7 +14,7 @@ import ApiClient from '../ApiClient';
 /**
 * The ParentalRating model module.
 * @module model/ParentalRating
-* @version 4.11.0.19
+* @version 4.11.0.20
 */
 export default class ParentalRating {
     /**

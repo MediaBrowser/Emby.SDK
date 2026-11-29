@@ -14,7 +14,7 @@ import ApiClient from '../ApiClient';
 /**
 * The SecurityAttestationReply model module.
 * @module model/SecurityAttestationReply
-* @version 4.11.0.19
+* @version 4.11.0.20
 */
 export default class SecurityAttestationReply {
     /**

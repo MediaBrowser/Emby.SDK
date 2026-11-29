@@ -16034,9 +16034,6 @@ references:
 - uid: emby.restapi/getItemsByIdInstantmix
   name: getItemsByIdInstantmix
   href: reference/RestAPI/InstantMixService/getItemsByIdInstantmix.html
-- uid: emby.restapi/getItemsByIdPlaybackinfo
-  name: getItemsByIdPlaybackinfo
-  href: reference/RestAPI/MediaInfoService/getItemsByIdPlaybackinfo.html
 - uid: emby.restapi/getItemsByIdRemoteimages
   name: getItemsByIdRemoteimages
   href: reference/RestAPI/RemoteImageService/getItemsByIdRemoteimages.html
@@ -22950,12 +22947,6 @@ references:
   commentId: F:Emby.Web.GenericEdit.Elements.IconNames.add_to_queue
   fullName: Emby.Web.GenericEdit.Elements.IconNames.add_to_queue
   nameWithType: IconNames.add_to_queue
-- uid: Emby.Web.GenericEdit.Elements.IconNames.addchart
-  name: addchart
-  href: reference/pluginapi/Emby.Web.GenericEdit.Elements.IconNames.html#Emby_Web_GenericEdit_Elements_IconNames_addchart
-  commentId: F:Emby.Web.GenericEdit.Elements.IconNames.addchart
-  fullName: Emby.Web.GenericEdit.Elements.IconNames.addchart
-  nameWithType: IconNames.addchart
 - uid: Emby.Web.GenericEdit.Elements.IconNames.adf_scanner
   name: adf_scanner
   href: reference/pluginapi/Emby.Web.GenericEdit.Elements.IconNames.html#Emby_Web_GenericEdit_Elements_IconNames_adf_scanner
@@ -29112,12 +29103,6 @@ references:
   commentId: F:Emby.Web.GenericEdit.Elements.IconNames.local_post_office
   fullName: Emby.Web.GenericEdit.Elements.IconNames.local_post_office
   nameWithType: IconNames.local_post_office
-- uid: Emby.Web.GenericEdit.Elements.IconNames.local_print_shop
-  name: local_print_shop
-  href: reference/pluginapi/Emby.Web.GenericEdit.Elements.IconNames.html#Emby_Web_GenericEdit_Elements_IconNames_local_print_shop
-  commentId: F:Emby.Web.GenericEdit.Elements.IconNames.local_print_shop
-  fullName: Emby.Web.GenericEdit.Elements.IconNames.local_print_shop
-  nameWithType: IconNames.local_print_shop
 - uid: Emby.Web.GenericEdit.Elements.IconNames.local_printshop
   name: local_printshop
   href: reference/pluginapi/Emby.Web.GenericEdit.Elements.IconNames.html#Emby_Web_GenericEdit_Elements_IconNames_local_printshop
@@ -30606,12 +30591,6 @@ references:
   commentId: F:Emby.Web.GenericEdit.Elements.IconNames.panorama_fish_eye
   fullName: Emby.Web.GenericEdit.Elements.IconNames.panorama_fish_eye
   nameWithType: IconNames.panorama_fish_eye
-- uid: Emby.Web.GenericEdit.Elements.IconNames.panorama_fisheye
-  name: panorama_fisheye
-  href: reference/pluginapi/Emby.Web.GenericEdit.Elements.IconNames.html#Emby_Web_GenericEdit_Elements_IconNames_panorama_fisheye
-  commentId: F:Emby.Web.GenericEdit.Elements.IconNames.panorama_fisheye
-  fullName: Emby.Web.GenericEdit.Elements.IconNames.panorama_fisheye
-  nameWithType: IconNames.panorama_fisheye
 - uid: Emby.Web.GenericEdit.Elements.IconNames.panorama_horizontal
   name: panorama_horizontal
   href: reference/pluginapi/Emby.Web.GenericEdit.Elements.IconNames.html#Emby_Web_GenericEdit_Elements_IconNames_panorama_horizontal
@@ -54214,6 +54193,30 @@ references:
   commentId: P:MediaBrowser.Controller.Library.ISegmentSource.SupportsSegments
   fullName: MediaBrowser.Controller.Library.ISegmentSource.SupportsSegments
   nameWithType: ISegmentSource.SupportsSegments
+- uid: MediaBrowser.Controller.Library.ISegmentSourceCompletion
+  name: ISegmentSourceCompletion
+  href: reference/pluginapi/MediaBrowser.Controller.Library.ISegmentSourceCompletion.html
+  commentId: T:MediaBrowser.Controller.Library.ISegmentSourceCompletion
+  fullName: MediaBrowser.Controller.Library.ISegmentSourceCompletion
+  nameWithType: ISegmentSourceCompletion
+- uid: MediaBrowser.Controller.Library.ISegmentSourceCompletion.IsComplete
+  name: IsComplete
+  href: reference/pluginapi/MediaBrowser.Controller.Library.ISegmentSourceCompletion.html#MediaBrowser_Controller_Library_ISegmentSourceCompletion_IsComplete
+  commentId: P:MediaBrowser.Controller.Library.ISegmentSourceCompletion.IsComplete
+  fullName: MediaBrowser.Controller.Library.ISegmentSourceCompletion.IsComplete
+  nameWithType: ISegmentSourceCompletion.IsComplete
+- uid: MediaBrowser.Controller.Library.ISegmentSourceUpdates
+  name: ISegmentSourceUpdates
+  href: reference/pluginapi/MediaBrowser.Controller.Library.ISegmentSourceUpdates.html
+  commentId: T:MediaBrowser.Controller.Library.ISegmentSourceUpdates
+  fullName: MediaBrowser.Controller.Library.ISegmentSourceUpdates
+  nameWithType: ISegmentSourceUpdates
+- uid: MediaBrowser.Controller.Library.ISegmentSourceUpdates.WaitForSegmentAsync(System.Int64,System.Threading.CancellationToken)
+  name: WaitForSegmentAsync(Int64, CancellationToken)
+  href: reference/pluginapi/MediaBrowser.Controller.Library.ISegmentSourceUpdates.html#MediaBrowser_Controller_Library_ISegmentSourceUpdates_WaitForSegmentAsync_System_Int64_System_Threading_CancellationToken_
+  commentId: M:MediaBrowser.Controller.Library.ISegmentSourceUpdates.WaitForSegmentAsync(System.Int64,System.Threading.CancellationToken)
+  fullName: MediaBrowser.Controller.Library.ISegmentSourceUpdates.WaitForSegmentAsync(System.Int64, System.Threading.CancellationToken)
+  nameWithType: ISegmentSourceUpdates.WaitForSegmentAsync(Int64, CancellationToken)
 - uid: MediaBrowser.Controller.Library.ISupportsIntrosOptions
   name: ISupportsIntrosOptions
   href: reference/pluginapi/MediaBrowser.Controller.Library.ISupportsIntrosOptions.html
@@ -66050,6 +66053,12 @@ references:
   commentId: M:MediaBrowser.Controller.Session.ISessionManager.LogSessionActivity(System.String,System.String,System.String,System.String,System.String,MediaBrowser.Controller.Entities.User)
   fullName: MediaBrowser.Controller.Session.ISessionManager.LogSessionActivity(System.String, System.String, System.String, System.String, System.String, MediaBrowser.Controller.Entities.User)
   nameWithType: ISessionManager.LogSessionActivity(String, String, String, String, String, User)
+- uid: MediaBrowser.Controller.Session.ISessionManager.OnPlaybackIdle(MediaBrowser.Model.Session.PlaybackProgressInfo,MediaBrowser.Controller.Session.SessionInfo,MediaBrowser.Controller.Session.PlaySessionInfo)
+  name: OnPlaybackIdle(PlaybackProgressInfo, SessionInfo, PlaySessionInfo)
+  href: reference/pluginapi/MediaBrowser.Controller.Session.ISessionManager.html#MediaBrowser_Controller_Session_ISessionManager_OnPlaybackIdle_MediaBrowser_Model_Session_PlaybackProgressInfo_MediaBrowser_Controller_Session_SessionInfo_MediaBrowser_Controller_Session_PlaySessionInfo_
+  commentId: M:MediaBrowser.Controller.Session.ISessionManager.OnPlaybackIdle(MediaBrowser.Model.Session.PlaybackProgressInfo,MediaBrowser.Controller.Session.SessionInfo,MediaBrowser.Controller.Session.PlaySessionInfo)
+  fullName: MediaBrowser.Controller.Session.ISessionManager.OnPlaybackIdle(MediaBrowser.Model.Session.PlaybackProgressInfo, MediaBrowser.Controller.Session.SessionInfo, MediaBrowser.Controller.Session.PlaySessionInfo)
+  nameWithType: ISessionManager.OnPlaybackIdle(PlaybackProgressInfo, SessionInfo, PlaySessionInfo)
 - uid: MediaBrowser.Controller.Session.ISessionManager.OnPlaybackProgress(MediaBrowser.Model.Session.PlaybackProgressInfo)
   name: OnPlaybackProgress(PlaybackProgressInfo)
   href: reference/pluginapi/MediaBrowser.Controller.Session.ISessionManager.html#MediaBrowser_Controller_Session_ISessionManager_OnPlaybackProgress_MediaBrowser_Model_Session_PlaybackProgressInfo_
@@ -66128,6 +66137,12 @@ references:
   commentId: M:MediaBrowser.Controller.Session.ISessionManager.PingSession(System.String,System.String)
   fullName: MediaBrowser.Controller.Session.ISessionManager.PingSession(System.String, System.String)
   nameWithType: ISessionManager.PingSession(String, String)
+- uid: MediaBrowser.Controller.Session.ISessionManager.PlaybackIdle
+  name: PlaybackIdle
+  href: reference/pluginapi/MediaBrowser.Controller.Session.ISessionManager.html#MediaBrowser_Controller_Session_ISessionManager_PlaybackIdle
+  commentId: E:MediaBrowser.Controller.Session.ISessionManager.PlaybackIdle
+  fullName: MediaBrowser.Controller.Session.ISessionManager.PlaybackIdle
+  nameWithType: ISessionManager.PlaybackIdle
 - uid: MediaBrowser.Controller.Session.ISessionManager.PlaybackProgress
   name: PlaybackProgress
   href: reference/pluginapi/MediaBrowser.Controller.Session.ISessionManager.html#MediaBrowser_Controller_Session_ISessionManager_PlaybackProgress

@@ -965,6 +965,58 @@
   </table>
   
   
+  <a id="MediaBrowser_Controller_Session_ISessionManager_OnPlaybackIdle_" data-uid="MediaBrowser.Controller.Session.ISessionManager.OnPlaybackIdle*"></a>
+  <h4 id="MediaBrowser_Controller_Session_ISessionManager_OnPlaybackIdle_MediaBrowser_Model_Session_PlaybackProgressInfo_MediaBrowser_Controller_Session_SessionInfo_MediaBrowser_Controller_Session_PlaySessionInfo_" data-uid="MediaBrowser.Controller.Session.ISessionManager.OnPlaybackIdle(MediaBrowser.Model.Session.PlaybackProgressInfo,MediaBrowser.Controller.Session.SessionInfo,MediaBrowser.Controller.Session.PlaySessionInfo)">OnPlaybackIdle(PlaybackProgressInfo, SessionInfo, PlaySessionInfo)</h4>
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">Task OnPlaybackIdle(PlaybackProgressInfo info, SessionInfo sessionInfo, PlaySessionInfo playSessionInfo)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="MediaBrowser.Model.Session.PlaybackProgressInfo.html">PlaybackProgressInfo</a></td>
+        <td><span class="parametername">info</span></td>
+        <td></td>
+      </tr>
+      <tr>
+        <td><a class="xref" href="MediaBrowser.Controller.Session.SessionInfo.html">SessionInfo</a></td>
+        <td><span class="parametername">sessionInfo</span></td>
+        <td></td>
+      </tr>
+      <tr>
+        <td><a class="xref" href="MediaBrowser.Controller.Session.PlaySessionInfo.html">PlaySessionInfo</a></td>
+        <td><span class="parametername">playSessionInfo</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 class="returns">Returns</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Threading.Tasks.Task</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  
+  
   <a id="MediaBrowser_Controller_Session_ISessionManager_OnPlaybackProgress_" data-uid="MediaBrowser.Controller.Session.ISessionManager.OnPlaybackProgress*"></a>
   <h4 id="MediaBrowser_Controller_Session_ISessionManager_OnPlaybackProgress_MediaBrowser_Model_Session_PlaybackProgressInfo_" data-uid="MediaBrowser.Controller.Session.ISessionManager.OnPlaybackProgress(MediaBrowser.Model.Session.PlaybackProgressInfo)">OnPlaybackProgress(PlaybackProgressInfo)</h4>
   <div class="markdown level1 summary"><p>Used to report playback progress for an item</p>
@@ -2956,6 +3008,31 @@
     <tbody>
       <tr>
         <td><span class="xref">System.EventHandler</span>&lt;<a class="xref" href="MediaBrowser.Controller.Session.PartyEventArgs.html">PartyEventArgs</a>&gt;</td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  
+  
+  <h4 id="MediaBrowser_Controller_Session_ISessionManager_PlaybackIdle" data-uid="MediaBrowser.Controller.Session.ISessionManager.PlaybackIdle">PlaybackIdle</h4>
+  <div class="markdown level1 summary"><p>Occurs when idle playback releases its streaming resources.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">event EventHandler&lt;PlaybackProgressEventArgs&gt; PlaybackIdle</code></pre>
+  </div>
+  <h5 class="eventType">Event Type</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.EventHandler</span>&lt;<a class="xref" href="MediaBrowser.Controller.Library.PlaybackProgressEventArgs.html">PlaybackProgressEventArgs</a>&gt;</td>
         <td></td>
       </tr>
     </tbody>

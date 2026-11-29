@@ -15,7 +15,7 @@ import MusicVideoInfo from './MusicVideoInfo';
 /**
 * The RemoteSearchQueryMusicVideoInfo model module.
 * @module model/RemoteSearchQueryMusicVideoInfo
-* @version 4.11.0.19
+* @version 4.11.0.20
 */
 export default class RemoteSearchQueryMusicVideoInfo {
     /**

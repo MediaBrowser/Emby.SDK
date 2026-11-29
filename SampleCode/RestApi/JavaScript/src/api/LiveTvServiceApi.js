@@ -38,7 +38,7 @@ import SortOrder from '../model/SortOrder';
 /**
 * LiveTvService service.
 * @module api/LiveTvServiceApi
-* @version 4.11.0.19
+* @version 4.11.0.20
 */
 export default class LiveTvServiceApi {
 

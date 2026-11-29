@@ -15,7 +15,7 @@ import MetadataFeatures from './MetadataFeatures';
 /**
 * The LibraryOptionInfo model module.
 * @module model/LibraryOptionInfo
-* @version 4.11.0.19
+* @version 4.11.0.20
 */
 export default class LibraryOptionInfo {
     /**

@@ -28,22 +28,6 @@ public class MediaInfoServiceApiTest {
     private final MediaInfoServiceApi api = new MediaInfoServiceApi();
 
     /**
-     * Gets live playback media info for an item
-     *
-     * Requires authentication as user
-     *
-     * @throws Exception
-     *          if the Api call fails
-     */
-    @Test
-    public void getItemsByIdPlaybackinfoTest() throws Exception {
-        String id = null;
-        String userId = null;
-        PlaybackInfoResponse response = api.getItemsByIdPlaybackinfo(id, userId);
-
-        // TODO: test validations
-    }
-    /**
      * 
      *
      * Requires authentication as user

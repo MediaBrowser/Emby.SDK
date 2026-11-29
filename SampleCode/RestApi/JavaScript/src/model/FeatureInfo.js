@@ -15,7 +15,7 @@ import FeatureType from './FeatureType';
 /**
 * The FeatureInfo model module.
 * @module model/FeatureInfo
-* @version 4.11.0.19
+* @version 4.11.0.20
 */
 export default class FeatureInfo {
     /**

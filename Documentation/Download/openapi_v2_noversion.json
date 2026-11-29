@@ -43728,66 +43728,6 @@
       }
     },
     "/Items/{Id}/PlaybackInfo": {
-      "get": {
-        "tags": [
-          "MediaInfoService"
-        ],
-        "summary": "Gets live playback media info for an item",
-        "description": "Requires authentication as user",
-        "operationId": "getItemsByIdPlaybackinfo",
-        "produces": [
-          "application/json",
-          "application/xml"
-        ],
-        "parameters": [
-          {
-            "in": "path",
-            "name": "Id",
-            "description": "Item Id",
-            "required": true,
-            "type": "string"
-          },
-          {
-            "in": "query",
-            "name": "UserId",
-            "description": "User Id",
-            "required": true,
-            "type": "string"
-          }
-        ],
-        "responses": {
-          "200": {
-            "description": "Operation successful. Returning a PlaybackInfoResponse object.",
-            "schema": {
-              "$ref": "#/definitions/PlaybackInfoResponse"
-            }
-          },
-          "400": {
-            "$ref": "#/responses/400"
-          },
-          "401": {
-            "$ref": "#/responses/401"
-          },
-          "403": {
-            "$ref": "#/responses/403"
-          },
-          "404": {
-            "$ref": "#/responses/404"
-          },
-          "500": {
-            "$ref": "#/responses/500"
-          }
-        },
-        "security": [
-          {
-            "apikeyauth": [ ]
-          },
-          {
-            "embyauth": [ ]
-          }
-        ],
-        "x-RequiredAuthentication": "Requires authentication as user"
-      },
       "post": {
         "tags": [
           "MediaInfoService"
@@ -79307,7 +79247,6 @@
         "add_task",
         "add_to_drive",
         "add_to_home_screen",
-        "addchart",
         "adf_scanner",
         "admin_panel_settings",
         "adobe",
@@ -79855,7 +79794,6 @@
         "local_attraction",
         "local_fire_department",
         "local_police",
-        "local_print_shop",
         "local_restaurant",
         "location_history",
         "lock_clock",
@@ -80012,7 +79950,6 @@
         "padding",
         "paid",
         "pan_tool_alt",
-        "panorama_fisheye",
         "panorama_horizontal_select",
         "panorama_photosphere",
         "panorama_photosphere_select",
@@ -85467,35 +85404,6 @@
       },
       "x-internal-ref-name": "RokuMetadata.Api.ThumbnailInfo"
     },
-    "PlaybackInfoResponse": {
-      "type": "object",
-      "properties": {
-        "MediaSources": {
-          "description": "The media sources.",
-          "type": "array",
-          "items": {
-            "$ref": "#/definitions/MediaSourceInfo"
-          }
-        },
-        "PlaySessionId": {
-          "description": "The play session identifier.",
-          "type": "string"
-        },
-        "ErrorCode": {
-          "$ref": "#/definitions/PlaybackErrorCode"
-        }
-      },
-      "x-internal-ref-name": "MediaBrowser.Model.MediaInfo.PlaybackInfoResponse"
-    },
-    "PlaybackErrorCode": {
-      "enum": [
-        "NotAllowed",
-        "NoCompatibleStream",
-        "RateLimitExceeded"
-      ],
-      "type": "string",
-      "x-internal-ref-name": "MediaBrowser.Model.Dlna.PlaybackErrorCode"
-    },
     "PlaybackInfoRequest": {
       "type": "object",
       "properties": {
@@ -85563,6 +85471,35 @@
         }
       },
       "x-internal-ref-name": "MediaBrowser.Model.MediaInfo.PlaybackInfoRequest"
+    },
+    "PlaybackInfoResponse": {
+      "type": "object",
+      "properties": {
+        "MediaSources": {
+          "description": "The media sources.",
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/MediaSourceInfo"
+          }
+        },
+        "PlaySessionId": {
+          "description": "The play session identifier.",
+          "type": "string"
+        },
+        "ErrorCode": {
+          "$ref": "#/definitions/PlaybackErrorCode"
+        }
+      },
+      "x-internal-ref-name": "MediaBrowser.Model.MediaInfo.PlaybackInfoResponse"
+    },
+    "PlaybackErrorCode": {
+      "enum": [
+        "NotAllowed",
+        "NoCompatibleStream",
+        "RateLimitExceeded"
+      ],
+      "type": "string",
+      "x-internal-ref-name": "MediaBrowser.Model.Dlna.PlaybackErrorCode"
     },
     "Library.PostUpdatedMedia": {
       "type": "object",

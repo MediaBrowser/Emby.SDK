@@ -23,7 +23,7 @@ import SessionSessionInfo from '../model/SessionSessionInfo';
 /**
 * SessionsService service.
 * @module api/SessionsServiceApi
-* @version 4.11.0.19
+* @version 4.11.0.20
 */
 export default class SessionsServiceApi {
 

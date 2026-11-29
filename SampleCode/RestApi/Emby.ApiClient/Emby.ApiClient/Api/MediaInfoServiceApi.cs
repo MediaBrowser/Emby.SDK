@@ -41,46 +41,6 @@ namespace Emby.ApiClient.Api
         public ApiClient ApiClient {get; }
 
         /// <summary>
-        /// Gets live playback media info for an item
-        /// </summary>
-        /// <remarks>
-        /// Requires authentication as user
-        /// </remarks>
-        /// <param name="id">Item Id</param>
-        /// <param name="userId">User Id</param>
-        /// <returns>Task of ApiResponse (PlaybackInfoResponse)</returns>
-        public async Task<RestResponse<PlaybackInfoResponse>> GetItemsByIdPlaybackinfo (string id, string userId)
-        {
-            // verify the required parameter 'id' is set
-            if (id == null)
-            {
-                throw new ApiException("Missing required parameter 'id' when calling MediaInfoServiceApi->GetItemsByIdPlaybackinfo");
-            }
-            
-            // verify the required parameter 'userId' is set
-            if (userId == null)
-            {
-                throw new ApiException("Missing required parameter 'userId' when calling MediaInfoServiceApi->GetItemsByIdPlaybackinfo");
-            }
-            
-            var request = new RestRequest("/Items/{Id}/PlaybackInfo", Method.Get);
-
-            if (id != null)
-            {
-                request.AddParameter("Id", this.ApiClient.ParameterToString(id), ParameterType.UrlSegment);
-            }
-
-            if (userId != null)
-            {
-                request.AddQueryParameter("UserId", this.ApiClient.ParameterToString(userId));
-            }
-
-            // make the HTTP request
-            var localVarResponse = await this.ApiClient.RestClient.ExecuteAsync<PlaybackInfoResponse>(request).ConfigureAwait(false);
-            return localVarResponse;
-        }
-
-        /// <summary>
         /// 
         /// </summary>
         /// <remarks>

@@ -15,7 +15,7 @@ import QueryResultUserLibraryOfficialRatingItem from '../model/QueryResultUserLi
 /**
 * OfficialRatingService service.
 * @module api/OfficialRatingServiceApi
-* @version 4.11.0.19
+* @version 4.11.0.20
 */
 export default class OfficialRatingServiceApi {
 

@@ -15,7 +15,7 @@ import ImageType from './ImageType';
 /**
 * The ImageProviderInfo model module.
 * @module model/ImageProviderInfo
-* @version 4.11.0.19
+* @version 4.11.0.20
 */
 export default class ImageProviderInfo {
     /**

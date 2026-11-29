@@ -14,7 +14,7 @@ import ApiClient from '../ApiClient';
 /**
 * The ConnectConnectAuthenticationExchangeResult model module.
 * @module model/ConnectConnectAuthenticationExchangeResult
-* @version 4.11.0.19
+* @version 4.11.0.20
 */
 export default class ConnectConnectAuthenticationExchangeResult {
     /**
