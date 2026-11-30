@@ -15,7 +15,7 @@ import UserDto from './UserDto';
 /**
 * The SessionPartyMessage model module.
 * @module model/SessionPartyMessage
-* @version 4.11.0.20
+* @version 4.11.0.21
 */
 export default class SessionPartyMessage {
     /**

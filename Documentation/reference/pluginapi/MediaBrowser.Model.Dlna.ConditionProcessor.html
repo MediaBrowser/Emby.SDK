@@ -125,6 +125,50 @@
   <div class="codewrapper">
     <pre><code class="lang-csharp hljs">public class ConditionProcessor</code></pre>
   </div>
+  <h3 id="constructors">Constructors
+  </h3>
+  
+  
+  <a id="MediaBrowser_Model_Dlna_ConditionProcessor__ctor_" data-uid="MediaBrowser.Model.Dlna.ConditionProcessor.#ctor*"></a>
+  <h4 id="MediaBrowser_Model_Dlna_ConditionProcessor__ctor" data-uid="MediaBrowser.Model.Dlna.ConditionProcessor.#ctor">ConditionProcessor()</h4>
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ConditionProcessor()</code></pre>
+  </div>
+  
+  
+  <a id="MediaBrowser_Model_Dlna_ConditionProcessor__ctor_" data-uid="MediaBrowser.Model.Dlna.ConditionProcessor.#ctor*"></a>
+  <h4 id="MediaBrowser_Model_Dlna_ConditionProcessor__ctor_MediaBrowser_Model_Dlna_ITranscoderSupport_MediaBrowser_Model_Entities_MediaStream_" data-uid="MediaBrowser.Model.Dlna.ConditionProcessor.#ctor(MediaBrowser.Model.Dlna.ITranscoderSupport,MediaBrowser.Model.Entities.MediaStream)">ConditionProcessor(ITranscoderSupport, MediaStream)</h4>
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ConditionProcessor(ITranscoderSupport transcoderSupport, MediaStream videoStream)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="MediaBrowser.Model.Dlna.ITranscoderSupport.html">ITranscoderSupport</a></td>
+        <td><span class="parametername">transcoderSupport</span></td>
+        <td></td>
+      </tr>
+      <tr>
+        <td><a class="xref" href="MediaBrowser.Model.Entities.MediaStream.html">MediaStream</a></td>
+        <td><span class="parametername">videoStream</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
   <h3 id="methods">Methods
   </h3>
   
@@ -421,6 +465,138 @@
       <tr>
         <td><span class="xref">System.ReadOnlySpan</span>&lt;<span class="xref">System.Char</span>&gt;</td>
         <td><span class="parametername">videoCodecTag</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 class="returns">Returns</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Boolean</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  
+  
+  <a id="MediaBrowser_Model_Dlna_ConditionProcessor_IsVideoConditionSatisfied_" data-uid="MediaBrowser.Model.Dlna.ConditionProcessor.IsVideoConditionSatisfied*"></a>
+  <h4 id="MediaBrowser_Model_Dlna_ConditionProcessor_IsVideoConditionSatisfied_MediaBrowser_Model_Dlna_ProfileCondition_System_Nullable_System_Int32__System_Nullable_System_Int32__System_Nullable_System_Int32__System_Nullable_System_Int32__System_ReadOnlySpan_System_Char__System_ReadOnlySpan_System_Char__System_Nullable_System_Double__System_Single_System_Nullable_MediaBrowser_Model_MediaInfo_TransportStreamTimestamp__System_Nullable_System_Boolean__System_Nullable_System_Boolean__System_Nullable_System_Int32__System_Nullable_System_Int32__System_Nullable_System_Int32__System_Nullable_System_Int32__System_ReadOnlySpan_System_Char__System_Nullable_MediaBrowser_Model_Entities_ExtendedVideoTypes__System_Nullable_MediaBrowser_Model_Entities_ExtendedVideoSubTypes__" data-uid="MediaBrowser.Model.Dlna.ConditionProcessor.IsVideoConditionSatisfied(MediaBrowser.Model.Dlna.ProfileCondition,System.Nullable{System.Int32},System.Nullable{System.Int32},System.Nullable{System.Int32},System.Nullable{System.Int32},System.ReadOnlySpan{System.Char},System.ReadOnlySpan{System.Char},System.Nullable{System.Double},System.Single,System.Nullable{MediaBrowser.Model.MediaInfo.TransportStreamTimestamp},System.Nullable{System.Boolean},System.Nullable{System.Boolean},System.Nullable{System.Int32},System.Nullable{System.Int32},System.Nullable{System.Int32},System.Nullable{System.Int32},System.ReadOnlySpan{System.Char},System.Nullable{MediaBrowser.Model.Entities.ExtendedVideoTypes},System.Nullable{MediaBrowser.Model.Entities.ExtendedVideoSubTypes})">IsVideoConditionSatisfied(ProfileCondition, Nullable&lt;Int32&gt;, Nullable&lt;Int32&gt;, Nullable&lt;Int32&gt;, Nullable&lt;Int32&gt;, ReadOnlySpan&lt;Char&gt;, ReadOnlySpan&lt;Char&gt;, Nullable&lt;Double&gt;, Single, Nullable&lt;TransportStreamTimestamp&gt;, Nullable&lt;Boolean&gt;, Nullable&lt;Boolean&gt;, Nullable&lt;Int32&gt;, Nullable&lt;Int32&gt;, Nullable&lt;Int32&gt;, Nullable&lt;Int32&gt;, ReadOnlySpan&lt;Char&gt;, Nullable&lt;ExtendedVideoTypes&gt;, Nullable&lt;ExtendedVideoSubTypes&gt;)</h4>
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsVideoConditionSatisfied(ProfileCondition condition, int? width, int? height, int? videoBitDepth, int? videoBitrate, ReadOnlySpan&lt;char&gt; videoProfile, ReadOnlySpan&lt;char&gt; videoRange, double? videoLevel, float videoFramerate, TransportStreamTimestamp? timestamp, bool? isAnamorphic, bool? isInterlaced, int? refFrames, int? videoRotation, int? numVideoStreams, int? numAudioStreams, ReadOnlySpan&lt;char&gt; videoCodecTag, ExtendedVideoTypes? extendedVideoType = null, ExtendedVideoSubTypes? extendedVideoSubType = null)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="MediaBrowser.Model.Dlna.ProfileCondition.html">ProfileCondition</a></td>
+        <td><span class="parametername">condition</span></td>
+        <td></td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Nullable</span>&lt;<span class="xref">System.Int32</span>&gt;</td>
+        <td><span class="parametername">width</span></td>
+        <td></td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Nullable</span>&lt;<span class="xref">System.Int32</span>&gt;</td>
+        <td><span class="parametername">height</span></td>
+        <td></td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Nullable</span>&lt;<span class="xref">System.Int32</span>&gt;</td>
+        <td><span class="parametername">videoBitDepth</span></td>
+        <td></td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Nullable</span>&lt;<span class="xref">System.Int32</span>&gt;</td>
+        <td><span class="parametername">videoBitrate</span></td>
+        <td></td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.ReadOnlySpan</span>&lt;<span class="xref">System.Char</span>&gt;</td>
+        <td><span class="parametername">videoProfile</span></td>
+        <td></td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.ReadOnlySpan</span>&lt;<span class="xref">System.Char</span>&gt;</td>
+        <td><span class="parametername">videoRange</span></td>
+        <td></td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Nullable</span>&lt;<span class="xref">System.Double</span>&gt;</td>
+        <td><span class="parametername">videoLevel</span></td>
+        <td></td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td><span class="parametername">videoFramerate</span></td>
+        <td></td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Nullable</span>&lt;<a class="xref" href="MediaBrowser.Model.MediaInfo.TransportStreamTimestamp.html">TransportStreamTimestamp</a>&gt;</td>
+        <td><span class="parametername">timestamp</span></td>
+        <td></td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Nullable</span>&lt;<span class="xref">System.Boolean</span>&gt;</td>
+        <td><span class="parametername">isAnamorphic</span></td>
+        <td></td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Nullable</span>&lt;<span class="xref">System.Boolean</span>&gt;</td>
+        <td><span class="parametername">isInterlaced</span></td>
+        <td></td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Nullable</span>&lt;<span class="xref">System.Int32</span>&gt;</td>
+        <td><span class="parametername">refFrames</span></td>
+        <td></td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Nullable</span>&lt;<span class="xref">System.Int32</span>&gt;</td>
+        <td><span class="parametername">videoRotation</span></td>
+        <td></td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Nullable</span>&lt;<span class="xref">System.Int32</span>&gt;</td>
+        <td><span class="parametername">numVideoStreams</span></td>
+        <td></td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Nullable</span>&lt;<span class="xref">System.Int32</span>&gt;</td>
+        <td><span class="parametername">numAudioStreams</span></td>
+        <td></td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.ReadOnlySpan</span>&lt;<span class="xref">System.Char</span>&gt;</td>
+        <td><span class="parametername">videoCodecTag</span></td>
+        <td></td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Nullable</span>&lt;<a class="xref" href="MediaBrowser.Model.Entities.ExtendedVideoTypes.html">ExtendedVideoTypes</a>&gt;</td>
+        <td><span class="parametername">extendedVideoType</span></td>
+        <td></td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Nullable</span>&lt;<a class="xref" href="MediaBrowser.Model.Entities.ExtendedVideoSubTypes.html">ExtendedVideoSubTypes</a>&gt;</td>
+        <td><span class="parametername">extendedVideoSubType</span></td>
         <td></td>
       </tr>
     </tbody>

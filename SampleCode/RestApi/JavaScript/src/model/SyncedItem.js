@@ -16,7 +16,7 @@ import ItemFileInfo from './ItemFileInfo';
 /**
 * The SyncedItem model module.
 * @module model/SyncedItem
-* @version 4.11.0.20
+* @version 4.11.0.21
 */
 export default class SyncedItem {
     /**

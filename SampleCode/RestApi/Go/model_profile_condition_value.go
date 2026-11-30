@@ -36,4 +36,6 @@ const (
 	VIDEO_RANGE_ProfileConditionValue ProfileConditionValue = "VideoRange"
 	VIDEO_ROTATION_ProfileConditionValue ProfileConditionValue = "VideoRotation"
 	IS_EXTERNAL_AUDIO_ProfileConditionValue ProfileConditionValue = "IsExternalAudio"
+	EXTENDED_VIDEO_TYPE_ProfileConditionValue ProfileConditionValue = "ExtendedVideoType"
+	EXTENDED_VIDEO_SUB_TYPE_ProfileConditionValue ProfileConditionValue = "ExtendedVideoSubType"
 )

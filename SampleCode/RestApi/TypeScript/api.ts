@@ -4,7 +4,7 @@
  * Emby Server REST API (BETA)
  * Explore the Emby Server API
  *
- * OpenAPI spec version: 4.11.0.20
+ * OpenAPI spec version: 4.11.0.21
  * 
  *
  * NOTE: This file is auto generated.
@@ -12503,7 +12503,9 @@ export enum ProfileConditionValue {
     AudioBitDepth = <any> 'AudioBitDepth',
     VideoRange = <any> 'VideoRange',
     VideoRotation = <any> 'VideoRotation',
-    IsExternalAudio = <any> 'IsExternalAudio'
+    IsExternalAudio = <any> 'IsExternalAudio',
+    ExtendedVideoType = <any> 'ExtendedVideoType',
+    ExtendedVideoSubType = <any> 'ExtendedVideoSubType'
 }
 /**
  * 
@@ -16198,7 +16200,8 @@ export enum TranscodeReason {
     VideoRangeNotSupported = <any> 'VideoRangeNotSupported',
     SubtitleContentOptionsEnabled = <any> 'SubtitleContentOptionsEnabled',
     ExternalAudioNotSupported = <any> 'ExternalAudioNotSupported',
-    AudioDelayNotSupported = <any> 'AudioDelayNotSupported'
+    AudioDelayNotSupported = <any> 'AudioDelayNotSupported',
+    VideoCodecTagNotSupported = <any> 'VideoCodecTagNotSupported'
 }
 /**
  * 

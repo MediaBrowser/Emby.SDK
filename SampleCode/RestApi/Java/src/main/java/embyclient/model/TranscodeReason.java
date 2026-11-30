@@ -45,7 +45,8 @@ public enum TranscodeReason {
   VIDEORANGENOTSUPPORTED("VideoRangeNotSupported"),
   SUBTITLECONTENTOPTIONSENABLED("SubtitleContentOptionsEnabled"),
   EXTERNALAUDIONOTSUPPORTED("ExternalAudioNotSupported"),
-  AUDIODELAYNOTSUPPORTED("AudioDelayNotSupported");
+  AUDIODELAYNOTSUPPORTED("AudioDelayNotSupported"),
+  VIDEOCODECTAGNOTSUPPORTED("VideoCodecTagNotSupported");
 
   private String value;
 

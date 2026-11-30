@@ -148,5 +148,15 @@ namespace Emby.ApiClient.Model
         /// Enum IsExternalAudio for value: IsExternalAudio
         /// </summary>
         [EnumMember(Value = "IsExternalAudio")]
-        IsExternalAudio = 26    }
+        IsExternalAudio = 26,
+        /// <summary>
+        /// Enum ExtendedVideoType for value: ExtendedVideoType
+        /// </summary>
+        [EnumMember(Value = "ExtendedVideoType")]
+        ExtendedVideoType = 27,
+        /// <summary>
+        /// Enum ExtendedVideoSubType for value: ExtendedVideoSubType
+        /// </summary>
+        [EnumMember(Value = "ExtendedVideoSubType")]
+        ExtendedVideoSubType = 28    }
 }

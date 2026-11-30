@@ -14,7 +14,7 @@ import ApiClient from "../ApiClient";
 /**
 * HlsSegmentService service.
 * @module api/HlsSegmentServiceApi
-* @version 4.11.0.20
+* @version 4.11.0.21
 */
 export default class HlsSegmentServiceApi {
 

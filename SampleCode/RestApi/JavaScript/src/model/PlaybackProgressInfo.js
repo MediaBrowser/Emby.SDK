@@ -21,7 +21,7 @@ import SubtitleEnableReason from './SubtitleEnableReason';
 /**
 * The PlaybackProgressInfo model module.
 * @module model/PlaybackProgressInfo
-* @version 4.11.0.20
+* @version 4.11.0.21
 */
 export default class PlaybackProgressInfo {
     /**

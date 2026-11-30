@@ -15,7 +15,7 @@ import DeviceProfile from './DeviceProfile';
 /**
 * The LiveStreamRequest model module.
 * @module model/LiveStreamRequest
-* @version 4.11.0.20
+* @version 4.11.0.21
 */
 export default class LiveStreamRequest {
     /**

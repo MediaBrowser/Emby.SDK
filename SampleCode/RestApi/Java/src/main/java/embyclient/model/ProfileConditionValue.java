@@ -44,7 +44,9 @@ public enum ProfileConditionValue {
   AUDIOBITDEPTH("AudioBitDepth"),
   VIDEORANGE("VideoRange"),
   VIDEOROTATION("VideoRotation"),
-  ISEXTERNALAUDIO("IsExternalAudio");
+  ISEXTERNALAUDIO("IsExternalAudio"),
+  EXTENDEDVIDEOTYPE("ExtendedVideoType"),
+  EXTENDEDVIDEOSUBTYPE("ExtendedVideoSubType");
 
   private String value;
 

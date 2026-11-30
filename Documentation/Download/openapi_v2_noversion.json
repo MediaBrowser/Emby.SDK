@@ -76068,7 +76068,8 @@
         "VideoRangeNotSupported",
         "SubtitleContentOptionsEnabled",
         "ExternalAudioNotSupported",
-        "AudioDelayNotSupported"
+        "AudioDelayNotSupported",
+        "VideoCodecTagNotSupported"
       ],
       "type": "string",
       "x-internal-ref-name": "MediaBrowser.Model.Session.TranscodeReason"
@@ -77551,7 +77552,9 @@
         "AudioBitDepth",
         "VideoRange",
         "VideoRotation",
-        "IsExternalAudio"
+        "IsExternalAudio",
+        "ExtendedVideoType",
+        "ExtendedVideoSubType"
       ],
       "type": "string",
       "x-internal-ref-name": "MediaBrowser.Model.Dlna.ProfileConditionValue"

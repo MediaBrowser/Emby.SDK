@@ -35,4 +35,6 @@ public enum ProfileConditionValue: String, Codable {
     case videoRange = "VideoRange"
     case videoRotation = "VideoRotation"
     case isExternalAudio = "IsExternalAudio"
+    case extendedVideoType = "ExtendedVideoType"
+    case extendedVideoSubType = "ExtendedVideoSubType"
 }

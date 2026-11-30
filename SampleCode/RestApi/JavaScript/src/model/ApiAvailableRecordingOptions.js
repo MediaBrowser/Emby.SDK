@@ -15,7 +15,7 @@ import NameIdPair from './NameIdPair';
 /**
 * The ApiAvailableRecordingOptions model module.
 * @module model/ApiAvailableRecordingOptions
-* @version 4.11.0.20
+* @version 4.11.0.21
 */
 export default class ApiAvailableRecordingOptions {
     /**

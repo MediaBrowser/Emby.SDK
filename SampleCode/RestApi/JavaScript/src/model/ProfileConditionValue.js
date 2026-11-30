@@ -172,6 +172,18 @@ export default class ProfileConditionValue {
          */
         IsExternalAudio = "IsExternalAudio";
 
+        /**
+         * value: "ExtendedVideoType"
+         * @const
+         */
+        ExtendedVideoType = "ExtendedVideoType";
+
+        /**
+         * value: "ExtendedVideoSubType"
+         * @const
+         */
+        ExtendedVideoSubType = "ExtendedVideoSubType";
+
 
     /**
     * Returns a <code>ProfileConditionValue</code> enum value from a Javascript object name.

@@ -15,7 +15,7 @@ import NotificationsNotificationLevel from './NotificationsNotificationLevel';
 /**
 * The TextSectionInfo model module.
 * @module model/TextSectionInfo
-* @version 4.11.0.20
+* @version 4.11.0.21
 */
 export default class TextSectionInfo {
     /**

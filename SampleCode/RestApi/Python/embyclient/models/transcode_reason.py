@@ -45,6 +45,7 @@ class TranscodeReason(object):
     SUBTITLECONTENTOPTIONSENABLED = "SubtitleContentOptionsEnabled"
     EXTERNALAUDIONOTSUPPORTED = "ExternalAudioNotSupported"
     AUDIODELAYNOTSUPPORTED = "AudioDelayNotSupported"
+    VIDEOCODECTAGNOTSUPPORTED = "VideoCodecTagNotSupported"
     """
     Attributes:
       swagger_types (dict): The key is attribute name

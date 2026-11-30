@@ -15,7 +15,7 @@ import ActivityLogEntry from './ActivityLogEntry';
 /**
 * The QueryResultActivityLogEntry model module.
 * @module model/QueryResultActivityLogEntry
-* @version 4.11.0.20
+* @version 4.11.0.21
 */
 export default class QueryResultActivityLogEntry {
     /**

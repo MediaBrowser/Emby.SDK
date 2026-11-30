@@ -20,7 +20,7 @@ import TranscodingProfile from './TranscodingProfile';
 /**
 * The DeviceProfile model module.
 * @module model/DeviceProfile
-* @version 4.11.0.20
+* @version 4.11.0.21
 */
 export default class DeviceProfile {
     /**

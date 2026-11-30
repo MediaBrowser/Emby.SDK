@@ -44,6 +44,8 @@ class ProfileConditionValue(object):
     VIDEORANGE = "VideoRange"
     VIDEOROTATION = "VideoRotation"
     ISEXTERNALAUDIO = "IsExternalAudio"
+    EXTENDEDVIDEOTYPE = "ExtendedVideoType"
+    EXTENDEDVIDEOSUBTYPE = "ExtendedVideoSubType"
     """
     Attributes:
       swagger_types (dict): The key is attribute name

@@ -15,7 +15,7 @@ import LibraryOptions from './LibraryOptions';
 /**
 * The LibraryUpdateLibraryOptions model module.
 * @module model/LibraryUpdateLibraryOptions
-* @version 4.11.0.20
+* @version 4.11.0.21
 */
 export default class LibraryUpdateLibraryOptions {
     /**

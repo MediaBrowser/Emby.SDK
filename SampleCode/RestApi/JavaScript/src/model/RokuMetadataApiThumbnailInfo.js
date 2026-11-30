@@ -14,7 +14,7 @@ import ApiClient from '../ApiClient';
 /**
 * The RokuMetadataApiThumbnailInfo model module.
 * @module model/RokuMetadataApiThumbnailInfo
-* @version 4.11.0.20
+* @version 4.11.0.21
 */
 export default class RokuMetadataApiThumbnailInfo {
     /**

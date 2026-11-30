@@ -30,7 +30,7 @@ import UserPolicy from '../model/UserPolicy';
 /**
 * UserService service.
 * @module api/UserServiceApi
-* @version 4.11.0.20
+* @version 4.11.0.21
 */
 export default class UserServiceApi {
 

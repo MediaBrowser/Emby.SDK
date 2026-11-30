@@ -37,4 +37,5 @@ const (
 	SUBTITLE_CONTENT_OPTIONS_ENABLED_TranscodeReason TranscodeReason = "SubtitleContentOptionsEnabled"
 	EXTERNAL_AUDIO_NOT_SUPPORTED_TranscodeReason TranscodeReason = "ExternalAudioNotSupported"
 	AUDIO_DELAY_NOT_SUPPORTED_TranscodeReason TranscodeReason = "AudioDelayNotSupported"
+	VIDEO_CODEC_TAG_NOT_SUPPORTED_TranscodeReason TranscodeReason = "VideoCodecTagNotSupported"
 )

@@ -6,7 +6,7 @@ info:
   contact:
     name: Emby Developer Forum
     url: https://emby.media/community/index.php?/forum/47-developer-api
-  version: 4.11.0.20
+  version: 4.11.0.21
 externalDocs:
   description: embyDEV - REST API Documentation
   url: https://dev.emby.media/doc/restapi/index.html
@@ -95727,6 +95727,7 @@ components:
       - SubtitleContentOptionsEnabled
       - ExternalAudioNotSupported
       - AudioDelayNotSupported
+      - VideoCodecTagNotSupported
       x-internal-ref-name: MediaBrowser.Model.Session.TranscodeReason
     Tuple_Double-Double:
       type: object
@@ -97585,6 +97586,8 @@ components:
       - VideoRange
       - VideoRotation
       - IsExternalAudio
+      - ExtendedVideoType
+      - ExtendedVideoSubType
       x-internal-ref-name: MediaBrowser.Model.Dlna.ProfileConditionValue
     CodecProfile:
       type: object

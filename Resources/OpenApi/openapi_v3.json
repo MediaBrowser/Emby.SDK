@@ -8,7 +8,7 @@
       "name": "Emby Developer Forum",
       "url": "https://emby.media/community/index.php?/forum/47-developer-api"
     },
-    "version": "4.11.0.20"
+    "version": "4.11.0.21"
   },
   "servers": [
     {
@@ -109374,7 +109374,8 @@
           "VideoRangeNotSupported",
           "SubtitleContentOptionsEnabled",
           "ExternalAudioNotSupported",
-          "AudioDelayNotSupported"
+          "AudioDelayNotSupported",
+          "VideoCodecTagNotSupported"
         ],
         "type": "string",
         "x-internal-ref-name": "MediaBrowser.Model.Session.TranscodeReason"
@@ -110876,7 +110877,9 @@
           "AudioBitDepth",
           "VideoRange",
           "VideoRotation",
-          "IsExternalAudio"
+          "IsExternalAudio",
+          "ExtendedVideoType",
+          "ExtendedVideoSubType"
         ],
         "type": "string",
         "x-internal-ref-name": "MediaBrowser.Model.Dlna.ProfileConditionValue"

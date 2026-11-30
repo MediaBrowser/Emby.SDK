@@ -36,4 +36,5 @@ public enum TranscodeReason: String, Codable {
     case subtitleContentOptionsEnabled = "SubtitleContentOptionsEnabled"
     case externalAudioNotSupported = "ExternalAudioNotSupported"
     case audioDelayNotSupported = "AudioDelayNotSupported"
+    case videoCodecTagNotSupported = "VideoCodecTagNotSupported"
 }

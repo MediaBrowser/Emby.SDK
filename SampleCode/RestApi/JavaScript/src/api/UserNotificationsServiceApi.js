@@ -15,7 +15,7 @@ import UserNotificationInfo from '../model/UserNotificationInfo';
 /**
 * UserNotificationsService service.
 * @module api/UserNotificationsServiceApi
-* @version 4.11.0.20
+* @version 4.11.0.21
 */
 export default class UserNotificationsServiceApi {
 

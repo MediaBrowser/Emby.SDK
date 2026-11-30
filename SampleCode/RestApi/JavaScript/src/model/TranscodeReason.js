@@ -178,6 +178,12 @@ export default class TranscodeReason {
          */
         AudioDelayNotSupported = "AudioDelayNotSupported";
 
+        /**
+         * value: "VideoCodecTagNotSupported"
+         * @const
+         */
+        VideoCodecTagNotSupported = "VideoCodecTagNotSupported";
+
 
     /**
     * Returns a <code>TranscodeReason</code> enum value from a Javascript object name.

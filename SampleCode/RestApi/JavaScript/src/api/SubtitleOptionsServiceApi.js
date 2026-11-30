@@ -15,7 +15,7 @@ import EditObjectContainer from '../model/EditObjectContainer';
 /**
 * SubtitleOptionsService service.
 * @module api/SubtitleOptionsServiceApi
-* @version 4.11.0.20
+* @version 4.11.0.21
 */
 export default class SubtitleOptionsServiceApi {
 

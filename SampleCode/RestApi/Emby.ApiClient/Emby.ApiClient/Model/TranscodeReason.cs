@@ -153,5 +153,10 @@ namespace Emby.ApiClient.Model
         /// Enum AudioDelayNotSupported for value: AudioDelayNotSupported
         /// </summary>
         [EnumMember(Value = "AudioDelayNotSupported")]
-        AudioDelayNotSupported = 27    }
+        AudioDelayNotSupported = 27,
+        /// <summary>
+        /// Enum VideoCodecTagNotSupported for value: VideoCodecTagNotSupported
+        /// </summary>
+        [EnumMember(Value = "VideoCodecTagNotSupported")]
+        VideoCodecTagNotSupported = 28    }
 }
