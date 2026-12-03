@@ -18,7 +18,7 @@ import TextSectionInfo from './TextSectionInfo';
 /**
 * The ContentSection model module.
 * @module model/ContentSection
-* @version 4.11.0.21
+* @version 4.11.0.22
 */
 export default class ContentSection {
     /**

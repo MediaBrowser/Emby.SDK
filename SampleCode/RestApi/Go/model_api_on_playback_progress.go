@@ -15,5 +15,7 @@ type ApiOnPlaybackProgress struct {
 	Shuffle bool `json:"Shuffle,omitempty"`
 	SleepTimerMode *SleepTimerMode `json:"SleepTimerMode,omitempty"`
 	SleepTimerEndTime time.Time `json:"SleepTimerEndTime,omitempty"`
+	AspectRatio string `json:"AspectRatio,omitempty"`
+	CustomZoom float64 `json:"CustomZoom,omitempty"`
 	EventName *ProgressEvent `json:"EventName,omitempty"`
 }

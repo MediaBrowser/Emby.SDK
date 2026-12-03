@@ -15,7 +15,7 @@ import MediaEncodingSettingsUIImageExtractionImageExtractionToneMappingForm from
 /**
 * ImageExtractionConfigService service.
 * @module api/ImageExtractionConfigServiceApi
-* @version 4.11.0.21
+* @version 4.11.0.22
 */
 export default class ImageExtractionConfigServiceApi {
 

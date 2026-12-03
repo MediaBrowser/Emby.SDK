@@ -96,6 +96,8 @@ type MediaStream struct {
 	IsAnamorphic bool `json:"IsAnamorphic,omitempty"`
 	ExtendedVideoType *ExtendedVideoTypes `json:"ExtendedVideoType,omitempty"`
 	ExtendedVideoSubType *ExtendedVideoSubTypes `json:"ExtendedVideoSubType,omitempty"`
+	// The Dolby Vision level from the DOVI configuration record, independent of the base codec level.
+	DolbyVisionLevel int32 `json:"DolbyVisionLevel,omitempty"`
 	// The extended video sub\\-type description.
 	ExtendedVideoSubTypeDescription string `json:"ExtendedVideoSubTypeDescription,omitempty"`
 	// Used only by our Windows app. Not used by Emby Server.

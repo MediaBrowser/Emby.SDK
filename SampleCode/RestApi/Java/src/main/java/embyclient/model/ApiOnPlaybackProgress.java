@@ -38,6 +38,12 @@ public class ApiOnPlaybackProgress {
   @SerializedName("SleepTimerEndTime")
   private OffsetDateTime sleepTimerEndTime = null;
 
+  @SerializedName("AspectRatio")
+  private String aspectRatio = null;
+
+  @SerializedName("CustomZoom")
+  private Double customZoom = null;
+
   @SerializedName("EventName")
   private ProgressEvent eventName = null;
 
@@ -131,6 +137,42 @@ public class ApiOnPlaybackProgress {
     this.sleepTimerEndTime = sleepTimerEndTime;
   }
 
+  public ApiOnPlaybackProgress aspectRatio(String aspectRatio) {
+    this.aspectRatio = aspectRatio;
+    return this;
+  }
+
+   /**
+   * Get aspectRatio
+   * @return aspectRatio
+  **/
+  @Schema(description = "")
+  public String getAspectRatio() {
+    return aspectRatio;
+  }
+
+  public void setAspectRatio(String aspectRatio) {
+    this.aspectRatio = aspectRatio;
+  }
+
+  public ApiOnPlaybackProgress customZoom(Double customZoom) {
+    this.customZoom = customZoom;
+    return this;
+  }
+
+   /**
+   * Get customZoom
+   * @return customZoom
+  **/
+  @Schema(description = "")
+  public Double getCustomZoom() {
+    return customZoom;
+  }
+
+  public void setCustomZoom(Double customZoom) {
+    this.customZoom = customZoom;
+  }
+
   public ApiOnPlaybackProgress eventName(ProgressEvent eventName) {
     this.eventName = eventName;
     return this;
@@ -164,12 +206,14 @@ public class ApiOnPlaybackProgress {
         Objects.equals(this.shuffle, apiOnPlaybackProgress.shuffle) &&
         Objects.equals(this.sleepTimerMode, apiOnPlaybackProgress.sleepTimerMode) &&
         Objects.equals(this.sleepTimerEndTime, apiOnPlaybackProgress.sleepTimerEndTime) &&
+        Objects.equals(this.aspectRatio, apiOnPlaybackProgress.aspectRatio) &&
+        Objects.equals(this.customZoom, apiOnPlaybackProgress.customZoom) &&
         Objects.equals(this.eventName, apiOnPlaybackProgress.eventName);
   }
 
   @Override
   public int hashCode() {
-    return Objects.hash(playlistIndex, playlistLength, shuffle, sleepTimerMode, sleepTimerEndTime, eventName);
+    return Objects.hash(playlistIndex, playlistLength, shuffle, sleepTimerMode, sleepTimerEndTime, aspectRatio, customZoom, eventName);
   }
 
 
@@ -183,6 +227,8 @@ public class ApiOnPlaybackProgress {
     sb.append("    shuffle: ").append(toIndentedString(shuffle)).append("\n");
     sb.append("    sleepTimerMode: ").append(toIndentedString(sleepTimerMode)).append("\n");
     sb.append("    sleepTimerEndTime: ").append(toIndentedString(sleepTimerEndTime)).append("\n");
+    sb.append("    aspectRatio: ").append(toIndentedString(aspectRatio)).append("\n");
+    sb.append("    customZoom: ").append(toIndentedString(customZoom)).append("\n");
     sb.append("    eventName: ").append(toIndentedString(eventName)).append("\n");
     sb.append("}");
     return sb.toString();

@@ -27,7 +27,7 @@ import UserAction from '../model/UserAction';
 /**
 * SyncService service.
 * @module api/SyncServiceApi
-* @version 4.11.0.21
+* @version 4.11.0.22
 */
 export default class SyncServiceApi {
 

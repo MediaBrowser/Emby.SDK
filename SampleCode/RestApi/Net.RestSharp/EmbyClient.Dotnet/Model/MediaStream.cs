@@ -76,13 +76,14 @@ namespace EmbyClient.Dotnet.Model
         /// <param name="isAnamorphic">A value indicating whether this instance is anamorphic..</param>
         /// <param name="extendedVideoType">extendedVideoType.</param>
         /// <param name="extendedVideoSubType">extendedVideoSubType.</param>
+        /// <param name="dolbyVisionLevel">The Dolby Vision level from the DOVI configuration record, independent of the base codec level..</param>
         /// <param name="extendedVideoSubTypeDescription">The extended video sub\\-type description..</param>
         /// <param name="itemId">Used only by our Windows app. Not used by Emby Server..</param>
         /// <param name="serverId">Used only by our Windows app. Not used by Emby Server..</param>
         /// <param name="attachmentSize">The size of the attachment..</param>
         /// <param name="mimeType">The type of the MIME..</param>
         /// <param name="subtitleLocationType">subtitleLocationType.</param>
-        public MediaStream(string codec = default(string), string codecTag = default(string), string language = default(string), string colorTransfer = default(string), string colorPrimaries = default(string), string colorSpace = default(string), string comment = default(string), long? streamStartTimeTicks = default(long?), string timeBase = default(string), string title = default(string), string extradata = default(string), string videoRange = default(string), string displayTitle = default(string), string displayLanguage = default(string), string nalLengthSize = default(string), bool? isInterlaced = default(bool?), bool? isAVC = default(bool?), string channelLayout = default(string), int? bitRate = default(int?), int? bitDepth = default(int?), int? refFrames = default(int?), int? rotation = default(int?), int? channels = default(int?), int? sampleRate = default(int?), bool? isDefault = default(bool?), bool? isForced = default(bool?), bool? isHearingImpaired = default(bool?), int? height = default(int?), int? width = default(int?), float? averageFrameRate = default(float?), float? realFrameRate = default(float?), string profile = default(string), MediaStreamType type = default(MediaStreamType), string aspectRatio = default(string), int? index = default(int?), bool? isExternal = default(bool?), SubtitleDeliveryMethod deliveryMethod = default(SubtitleDeliveryMethod), string deliveryUrl = default(string), string deliveryFormat = default(string), bool? isExternalUrl = default(bool?), bool? isChunkedResponse = default(bool?), bool? isTextSubtitleStream = default(bool?), bool? supportsExternalStream = default(bool?), string path = default(string), MediaProtocol protocol = default(MediaProtocol), string pixelFormat = default(string), double? level = default(double?), bool? isAnamorphic = default(bool?), ExtendedVideoTypes extendedVideoType = default(ExtendedVideoTypes), ExtendedVideoSubTypes extendedVideoSubType = default(ExtendedVideoSubTypes), string extendedVideoSubTypeDescription = default(string), string itemId = default(string), string serverId = default(string), int? attachmentSize = default(int?), string mimeType = default(string), SubtitleLocationType subtitleLocationType = default(SubtitleLocationType))
+        public MediaStream(string codec = default(string), string codecTag = default(string), string language = default(string), string colorTransfer = default(string), string colorPrimaries = default(string), string colorSpace = default(string), string comment = default(string), long? streamStartTimeTicks = default(long?), string timeBase = default(string), string title = default(string), string extradata = default(string), string videoRange = default(string), string displayTitle = default(string), string displayLanguage = default(string), string nalLengthSize = default(string), bool? isInterlaced = default(bool?), bool? isAVC = default(bool?), string channelLayout = default(string), int? bitRate = default(int?), int? bitDepth = default(int?), int? refFrames = default(int?), int? rotation = default(int?), int? channels = default(int?), int? sampleRate = default(int?), bool? isDefault = default(bool?), bool? isForced = default(bool?), bool? isHearingImpaired = default(bool?), int? height = default(int?), int? width = default(int?), float? averageFrameRate = default(float?), float? realFrameRate = default(float?), string profile = default(string), MediaStreamType type = default(MediaStreamType), string aspectRatio = default(string), int? index = default(int?), bool? isExternal = default(bool?), SubtitleDeliveryMethod deliveryMethod = default(SubtitleDeliveryMethod), string deliveryUrl = default(string), string deliveryFormat = default(string), bool? isExternalUrl = default(bool?), bool? isChunkedResponse = default(bool?), bool? isTextSubtitleStream = default(bool?), bool? supportsExternalStream = default(bool?), string path = default(string), MediaProtocol protocol = default(MediaProtocol), string pixelFormat = default(string), double? level = default(double?), bool? isAnamorphic = default(bool?), ExtendedVideoTypes extendedVideoType = default(ExtendedVideoTypes), ExtendedVideoSubTypes extendedVideoSubType = default(ExtendedVideoSubTypes), int? dolbyVisionLevel = default(int?), string extendedVideoSubTypeDescription = default(string), string itemId = default(string), string serverId = default(string), int? attachmentSize = default(int?), string mimeType = default(string), SubtitleLocationType subtitleLocationType = default(SubtitleLocationType))
         {
             this.Codec = codec;
             this.CodecTag = codecTag;
@@ -134,6 +135,7 @@ namespace EmbyClient.Dotnet.Model
             this.IsAnamorphic = isAnamorphic;
             this.ExtendedVideoType = extendedVideoType;
             this.ExtendedVideoSubType = extendedVideoSubType;
+            this.DolbyVisionLevel = dolbyVisionLevel;
             this.ExtendedVideoSubTypeDescription = extendedVideoSubTypeDescription;
             this.ItemId = itemId;
             this.ServerId = serverId;
@@ -481,6 +483,13 @@ namespace EmbyClient.Dotnet.Model
         public ExtendedVideoSubTypes ExtendedVideoSubType { get; set; }
 
         /// <summary>
+        /// The Dolby Vision level from the DOVI configuration record, independent of the base codec level.
+        /// </summary>
+        /// <value>The Dolby Vision level from the DOVI configuration record, independent of the base codec level.</value>
+        [DataMember(Name="DolbyVisionLevel", EmitDefaultValue=false)]
+        public int? DolbyVisionLevel { get; set; }
+
+        /// <summary>
         /// The extended video sub\\-type description.
         /// </summary>
         /// <value>The extended video sub\\-type description.</value>
@@ -579,6 +588,7 @@ namespace EmbyClient.Dotnet.Model
             sb.Append("  IsAnamorphic: ").Append(IsAnamorphic).Append("\n");
             sb.Append("  ExtendedVideoType: ").Append(ExtendedVideoType).Append("\n");
             sb.Append("  ExtendedVideoSubType: ").Append(ExtendedVideoSubType).Append("\n");
+            sb.Append("  DolbyVisionLevel: ").Append(DolbyVisionLevel).Append("\n");
             sb.Append("  ExtendedVideoSubTypeDescription: ").Append(ExtendedVideoSubTypeDescription).Append("\n");
             sb.Append("  ItemId: ").Append(ItemId).Append("\n");
             sb.Append("  ServerId: ").Append(ServerId).Append("\n");
@@ -870,6 +880,11 @@ namespace EmbyClient.Dotnet.Model
                     this.ExtendedVideoSubType.Equals(input.ExtendedVideoSubType))
                 ) && 
                 (
+                    this.DolbyVisionLevel == input.DolbyVisionLevel ||
+                    (this.DolbyVisionLevel != null &&
+                    this.DolbyVisionLevel.Equals(input.DolbyVisionLevel))
+                ) && 
+                (
                     this.ExtendedVideoSubTypeDescription == input.ExtendedVideoSubTypeDescription ||
                     (this.ExtendedVideoSubTypeDescription != null &&
                     this.ExtendedVideoSubTypeDescription.Equals(input.ExtendedVideoSubTypeDescription))
@@ -1010,6 +1025,8 @@ namespace EmbyClient.Dotnet.Model
                     hashCode = hashCode * 59 + this.ExtendedVideoType.GetHashCode();
                 if (this.ExtendedVideoSubType != null)
                     hashCode = hashCode * 59 + this.ExtendedVideoSubType.GetHashCode();
+                if (this.DolbyVisionLevel != null)
+                    hashCode = hashCode * 59 + this.DolbyVisionLevel.GetHashCode();
                 if (this.ExtendedVideoSubTypeDescription != null)
                     hashCode = hashCode * 59 + this.ExtendedVideoSubTypeDescription.GetHashCode();
                 if (this.ItemId != null)

@@ -16,7 +16,7 @@ import ProviderIdDictionary from './ProviderIdDictionary';
 /**
 * The RemoteSearchResult model module.
 * @module model/RemoteSearchResult
-* @version 4.11.0.21
+* @version 4.11.0.22
 */
 export default class RemoteSearchResult {
     /**

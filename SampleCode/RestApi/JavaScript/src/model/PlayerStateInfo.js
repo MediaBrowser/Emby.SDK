@@ -19,7 +19,7 @@ import SubtitleEnableReason from './SubtitleEnableReason';
 /**
 * The PlayerStateInfo model module.
 * @module model/PlayerStateInfo
-* @version 4.11.0.21
+* @version 4.11.0.22
 */
 export default class PlayerStateInfo {
     /**
@@ -96,6 +96,12 @@ export default class PlayerStateInfo {
             }
             if (data.hasOwnProperty('PlaybackRate')) {
                 obj['PlaybackRate'] = ApiClient.convertToType(data['PlaybackRate'], 'Number');
+            }
+            if (data.hasOwnProperty('AspectRatio')) {
+                obj['AspectRatio'] = ApiClient.convertToType(data['AspectRatio'], 'String');
+            }
+            if (data.hasOwnProperty('CustomZoom')) {
+                obj['CustomZoom'] = ApiClient.convertToType(data['CustomZoom'], 'Number');
             }
         }
         return obj;
@@ -177,6 +183,14 @@ export default class PlayerStateInfo {
     * @member {Number} PlaybackRate
     */
     'PlaybackRate' = undefined;
+    /**
+    * @member {String} AspectRatio
+    */
+    'AspectRatio' = undefined;
+    /**
+    * @member {Number} CustomZoom
+    */
+    'CustomZoom' = undefined;
 
 
 

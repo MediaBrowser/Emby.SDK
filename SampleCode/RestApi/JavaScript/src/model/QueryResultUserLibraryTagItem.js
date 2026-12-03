@@ -15,7 +15,7 @@ import UserLibraryTagItem from './UserLibraryTagItem';
 /**
 * The QueryResultUserLibraryTagItem model module.
 * @module model/QueryResultUserLibraryTagItem
-* @version 4.11.0.21
+* @version 4.11.0.22
 */
 export default class QueryResultUserLibraryTagItem {
     /**

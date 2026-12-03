@@ -16,7 +16,7 @@ import RecommendationType from './RecommendationType';
 /**
 * The RecommendationDto model module.
 * @module model/RecommendationDto
-* @version 4.11.0.21
+* @version 4.11.0.22
 */
 export default class RecommendationDto {
     /**

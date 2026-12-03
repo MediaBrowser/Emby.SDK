@@ -35,4 +35,6 @@ type PlayerStateInfo struct {
 	SubtitleOffset int32 `json:"SubtitleOffset,omitempty"`
 	Shuffle bool `json:"Shuffle,omitempty"`
 	PlaybackRate float64 `json:"PlaybackRate,omitempty"`
+	AspectRatio string `json:"AspectRatio,omitempty"`
+	CustomZoom float64 `json:"CustomZoom,omitempty"`
 }

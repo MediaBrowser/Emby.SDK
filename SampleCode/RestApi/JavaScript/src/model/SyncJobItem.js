@@ -17,7 +17,7 @@ import SyncJobItemStatus from './SyncJobItemStatus';
 /**
 * The SyncJobItem model module.
 * @module model/SyncJobItem
-* @version 4.11.0.21
+* @version 4.11.0.22
 */
 export default class SyncJobItem {
     /**

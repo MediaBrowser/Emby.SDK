@@ -38,7 +38,9 @@ class PlayerStateInfo(object):
         'sleep_timer_end_time': 'datetime',
         'subtitle_offset': 'int',
         'shuffle': 'bool',
-        'playback_rate': 'float'
+        'playback_rate': 'float',
+        'aspect_ratio': 'str',
+        'custom_zoom': 'float'
     }
 
     attribute_map = {
@@ -58,10 +60,12 @@ class PlayerStateInfo(object):
         'sleep_timer_end_time': 'SleepTimerEndTime',
         'subtitle_offset': 'SubtitleOffset',
         'shuffle': 'Shuffle',
-        'playback_rate': 'PlaybackRate'
+        'playback_rate': 'PlaybackRate',
+        'aspect_ratio': 'AspectRatio',
+        'custom_zoom': 'CustomZoom'
     }
 
-    def __init__(self, position_ticks=None, can_seek=None, is_paused=None, is_muted=None, volume_level=None, audio_stream_index=None, subtitle_stream_index=None, subtitle_enable_reason=None, media_source_id=None, media_source=None, play_method=None, repeat_mode=None, sleep_timer_mode=None, sleep_timer_end_time=None, subtitle_offset=None, shuffle=None, playback_rate=None):  # noqa: E501
+    def __init__(self, position_ticks=None, can_seek=None, is_paused=None, is_muted=None, volume_level=None, audio_stream_index=None, subtitle_stream_index=None, subtitle_enable_reason=None, media_source_id=None, media_source=None, play_method=None, repeat_mode=None, sleep_timer_mode=None, sleep_timer_end_time=None, subtitle_offset=None, shuffle=None, playback_rate=None, aspect_ratio=None, custom_zoom=None):  # noqa: E501
         """PlayerStateInfo - a model defined in Swagger"""  # noqa: E501
         self._position_ticks = None
         self._can_seek = None
@@ -80,6 +84,8 @@ class PlayerStateInfo(object):
         self._subtitle_offset = None
         self._shuffle = None
         self._playback_rate = None
+        self._aspect_ratio = None
+        self._custom_zoom = None
         self.discriminator = None
         if position_ticks is not None:
             self.position_ticks = position_ticks
@@ -115,6 +121,10 @@ class PlayerStateInfo(object):
             self.shuffle = shuffle
         if playback_rate is not None:
             self.playback_rate = playback_rate
+        if aspect_ratio is not None:
+            self.aspect_ratio = aspect_ratio
+        if custom_zoom is not None:
+            self.custom_zoom = custom_zoom
 
     @property
     def position_ticks(self):
@@ -488,6 +498,48 @@ class PlayerStateInfo(object):
         """
 
         self._playback_rate = playback_rate
+
+    @property
+    def aspect_ratio(self):
+        """Gets the aspect_ratio of this PlayerStateInfo.  # noqa: E501
+
+
+        :return: The aspect_ratio of this PlayerStateInfo.  # noqa: E501
+        :rtype: str
+        """
+        return self._aspect_ratio
+
+    @aspect_ratio.setter
+    def aspect_ratio(self, aspect_ratio):
+        """Sets the aspect_ratio of this PlayerStateInfo.
+
+
+        :param aspect_ratio: The aspect_ratio of this PlayerStateInfo.  # noqa: E501
+        :type: str
+        """
+
+        self._aspect_ratio = aspect_ratio
+
+    @property
+    def custom_zoom(self):
+        """Gets the custom_zoom of this PlayerStateInfo.  # noqa: E501
+
+
+        :return: The custom_zoom of this PlayerStateInfo.  # noqa: E501
+        :rtype: float
+        """
+        return self._custom_zoom
+
+    @custom_zoom.setter
+    def custom_zoom(self, custom_zoom):
+        """Sets the custom_zoom of this PlayerStateInfo.
+
+
+        :param custom_zoom: The custom_zoom of this PlayerStateInfo.  # noqa: E501
+        :type: float
+        """
+
+        self._custom_zoom = custom_zoom
 
     def to_dict(self):
         """Returns the model properties as a dict"""

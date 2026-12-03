@@ -129,6 +129,18 @@ namespace Emby.ApiClient.Model
         public double? PlaybackRate { get; set; }
 
         /// <summary>
+        /// Gets or Sets AspectRatio
+        /// </summary>
+        /// <value>The AspectRatio.</value>
+        public string AspectRatio { get; set; }
+
+        /// <summary>
+        /// Gets or Sets CustomZoom
+        /// </summary>
+        /// <value>The CustomZoom.</value>
+        public double? CustomZoom { get; set; }
+
+        /// <summary>
         /// Returns the string presentation of the object
         /// </summary>
         /// <returns>String presentation of the object</returns>
@@ -153,6 +165,8 @@ namespace Emby.ApiClient.Model
             sb.Append("  SubtitleOffset: ").Append(SubtitleOffset).Append("\n");
             sb.Append("  Shuffle: ").Append(Shuffle).Append("\n");
             sb.Append("  PlaybackRate: ").Append(PlaybackRate).Append("\n");
+            sb.Append("  AspectRatio: ").Append(AspectRatio).Append("\n");
+            sb.Append("  CustomZoom: ").Append(CustomZoom).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -262,6 +276,16 @@ namespace Emby.ApiClient.Model
                     this.PlaybackRate == input.PlaybackRate ||
                     (this.PlaybackRate != null &&
                     this.PlaybackRate.Equals(input.PlaybackRate))
+                ) && 
+                (
+                    this.AspectRatio == input.AspectRatio ||
+                    (this.AspectRatio != null &&
+                    this.AspectRatio.Equals(input.AspectRatio))
+                ) && 
+                (
+                    this.CustomZoom == input.CustomZoom ||
+                    (this.CustomZoom != null &&
+                    this.CustomZoom.Equals(input.CustomZoom))
                 );
         }
 
@@ -308,6 +332,10 @@ namespace Emby.ApiClient.Model
                     hashCode = hashCode * 59 + this.Shuffle.GetHashCode();
                 if (this.PlaybackRate != null)
                     hashCode = hashCode * 59 + this.PlaybackRate.GetHashCode();
+                if (this.AspectRatio != null)
+                    hashCode = hashCode * 59 + this.AspectRatio.GetHashCode();
+                if (this.CustomZoom != null)
+                    hashCode = hashCode * 59 + this.CustomZoom.GetHashCode();
                 return hashCode;
             }
         }

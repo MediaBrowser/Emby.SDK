@@ -35,6 +35,7 @@ class ProgressEvent(object):
     SHUFFLECHANGE = "ShuffleChange"
     SLEEPTIMERCHANGE = "SleepTimerChange"
     SEEKED = "Seeked"
+    ASPECTRATIOCHANGED = "AspectRatioChanged"
     """
     Attributes:
       swagger_types (dict): The key is attribute name

@@ -8,7 +8,7 @@
       "name": "Emby Developer Forum",
       "url": "https://emby.media/community/index.php?/forum/47-developer-api"
     },
-    "version": "4.11.0.21"
+    "version": "4.11.0.22"
   },
   "host": "emby.media",
   "basePath": "/emby",
@@ -74976,6 +74976,11 @@
         "ExtendedVideoSubType": {
           "$ref": "#/definitions/ExtendedVideoSubTypes"
         },
+        "DolbyVisionLevel": {
+          "format": "int32",
+          "description": "The Dolby Vision level from the DOVI configuration record, independent of the base codec level.",
+          "type": "integer"
+        },
         "ExtendedVideoSubTypeDescription": {
           "description": "The extended video sub\\-type description.",
           "type": "string"
@@ -75848,6 +75853,13 @@
           "type": "boolean"
         },
         "PlaybackRate": {
+          "format": "double",
+          "type": "number"
+        },
+        "AspectRatio": {
+          "type": "string"
+        },
+        "CustomZoom": {
           "format": "double",
           "type": "number"
         }
@@ -82570,6 +82582,10 @@
         "AspectRatio": {
           "type": "string"
         },
+        "CustomZoom": {
+          "format": "double",
+          "type": "number"
+        },
         "EventName": {
           "$ref": "#/definitions/ProgressEvent"
         },
@@ -82661,7 +82677,8 @@
         "PlaybackRateChange",
         "ShuffleChange",
         "SleepTimerChange",
-        "Seeked"
+        "Seeked",
+        "AspectRatioChanged"
       ],
       "type": "string",
       "x-internal-ref-name": "MediaBrowser.Model.Session.ProgressEvent"
@@ -85972,6 +85989,10 @@
         "AspectRatio": {
           "type": "string"
         },
+        "CustomZoom": {
+          "format": "double",
+          "type": "number"
+        },
         "EventName": {
           "$ref": "#/definitions/ProgressEvent"
         },
@@ -86870,6 +86891,13 @@
         "SleepTimerEndTime": {
           "format": "date-time",
           "type": "string"
+        },
+        "AspectRatio": {
+          "type": "string"
+        },
+        "CustomZoom": {
+          "format": "double",
+          "type": "number"
         },
         "EventName": {
           "$ref": "#/definitions/ProgressEvent"

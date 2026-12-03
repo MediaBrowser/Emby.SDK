@@ -176,6 +176,9 @@ public class MediaStream {
   @SerializedName("ExtendedVideoSubType")
   private ExtendedVideoSubTypes extendedVideoSubType = null;
 
+  @SerializedName("DolbyVisionLevel")
+  private Integer dolbyVisionLevel = null;
+
   @SerializedName("ExtendedVideoSubTypeDescription")
   private String extendedVideoSubTypeDescription = null;
 
@@ -1094,6 +1097,24 @@ public class MediaStream {
     this.extendedVideoSubType = extendedVideoSubType;
   }
 
+  public MediaStream dolbyVisionLevel(Integer dolbyVisionLevel) {
+    this.dolbyVisionLevel = dolbyVisionLevel;
+    return this;
+  }
+
+   /**
+   * The Dolby Vision level from the DOVI configuration record, independent of the base codec level.
+   * @return dolbyVisionLevel
+  **/
+  @Schema(description = "The Dolby Vision level from the DOVI configuration record, independent of the base codec level.")
+  public Integer getDolbyVisionLevel() {
+    return dolbyVisionLevel;
+  }
+
+  public void setDolbyVisionLevel(Integer dolbyVisionLevel) {
+    this.dolbyVisionLevel = dolbyVisionLevel;
+  }
+
   public MediaStream extendedVideoSubTypeDescription(String extendedVideoSubTypeDescription) {
     this.extendedVideoSubTypeDescription = extendedVideoSubTypeDescription;
     return this;
@@ -1262,6 +1283,7 @@ public class MediaStream {
         Objects.equals(this.isAnamorphic, mediaStream.isAnamorphic) &&
         Objects.equals(this.extendedVideoType, mediaStream.extendedVideoType) &&
         Objects.equals(this.extendedVideoSubType, mediaStream.extendedVideoSubType) &&
+        Objects.equals(this.dolbyVisionLevel, mediaStream.dolbyVisionLevel) &&
         Objects.equals(this.extendedVideoSubTypeDescription, mediaStream.extendedVideoSubTypeDescription) &&
         Objects.equals(this.itemId, mediaStream.itemId) &&
         Objects.equals(this.serverId, mediaStream.serverId) &&
@@ -1272,7 +1294,7 @@ public class MediaStream {
 
   @Override
   public int hashCode() {
-    return Objects.hash(codec, codecTag, language, colorTransfer, colorPrimaries, colorSpace, comment, streamStartTimeTicks, timeBase, title, extradata, videoRange, displayTitle, displayLanguage, nalLengthSize, isInterlaced, isAVC, channelLayout, bitRate, bitDepth, refFrames, rotation, channels, sampleRate, isDefault, isForced, isHearingImpaired, height, width, averageFrameRate, realFrameRate, profile, type, aspectRatio, index, isExternal, deliveryMethod, deliveryUrl, deliveryFormat, isExternalUrl, isChunkedResponse, isTextSubtitleStream, supportsExternalStream, path, protocol, pixelFormat, level, isAnamorphic, extendedVideoType, extendedVideoSubType, extendedVideoSubTypeDescription, itemId, serverId, attachmentSize, mimeType, subtitleLocationType);
+    return Objects.hash(codec, codecTag, language, colorTransfer, colorPrimaries, colorSpace, comment, streamStartTimeTicks, timeBase, title, extradata, videoRange, displayTitle, displayLanguage, nalLengthSize, isInterlaced, isAVC, channelLayout, bitRate, bitDepth, refFrames, rotation, channels, sampleRate, isDefault, isForced, isHearingImpaired, height, width, averageFrameRate, realFrameRate, profile, type, aspectRatio, index, isExternal, deliveryMethod, deliveryUrl, deliveryFormat, isExternalUrl, isChunkedResponse, isTextSubtitleStream, supportsExternalStream, path, protocol, pixelFormat, level, isAnamorphic, extendedVideoType, extendedVideoSubType, dolbyVisionLevel, extendedVideoSubTypeDescription, itemId, serverId, attachmentSize, mimeType, subtitleLocationType);
   }
 
 
@@ -1331,6 +1353,7 @@ public class MediaStream {
     sb.append("    isAnamorphic: ").append(toIndentedString(isAnamorphic)).append("\n");
     sb.append("    extendedVideoType: ").append(toIndentedString(extendedVideoType)).append("\n");
     sb.append("    extendedVideoSubType: ").append(toIndentedString(extendedVideoSubType)).append("\n");
+    sb.append("    dolbyVisionLevel: ").append(toIndentedString(dolbyVisionLevel)).append("\n");
     sb.append("    extendedVideoSubTypeDescription: ").append(toIndentedString(extendedVideoSubTypeDescription)).append("\n");
     sb.append("    itemId: ").append(toIndentedString(itemId)).append("\n");
     sb.append("    serverId: ").append(toIndentedString(serverId)).append("\n");

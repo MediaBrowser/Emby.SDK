@@ -15,7 +15,7 @@ import SubtitleDeliveryMethod from '../model/SubtitleDeliveryMethod';
 /**
 * VideoService service.
 * @module api/VideoServiceApi
-* @version 4.11.0.21
+* @version 4.11.0.22
 */
 export default class VideoServiceApi {
 

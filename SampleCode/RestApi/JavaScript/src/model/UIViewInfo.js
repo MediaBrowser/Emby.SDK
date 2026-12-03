@@ -19,7 +19,7 @@ import UITabPageInfo from './UITabPageInfo';
 /**
 * The UIViewInfo model module.
 * @module model/UIViewInfo
-* @version 4.11.0.21
+* @version 4.11.0.22
 */
 export default class UIViewInfo {
     /**

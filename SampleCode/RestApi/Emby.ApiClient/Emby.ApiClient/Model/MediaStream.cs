@@ -327,6 +327,12 @@ namespace Emby.ApiClient.Model
         public ExtendedVideoSubTypes ExtendedVideoSubType { get; set; }
 
         /// <summary>
+        /// The Dolby Vision level from the DOVI configuration record, independent of the base codec level.
+        /// </summary>
+        /// <value>The DolbyVisionLevel.</value>
+        public int? DolbyVisionLevel { get; set; }
+
+        /// <summary>
         /// The extended video sub\\-type description.
         /// </summary>
         /// <value>The ExtendedVideoSubTypeDescription.</value>
@@ -420,6 +426,7 @@ namespace Emby.ApiClient.Model
             sb.Append("  IsAnamorphic: ").Append(IsAnamorphic).Append("\n");
             sb.Append("  ExtendedVideoType: ").Append(ExtendedVideoType).Append("\n");
             sb.Append("  ExtendedVideoSubType: ").Append(ExtendedVideoSubType).Append("\n");
+            sb.Append("  DolbyVisionLevel: ").Append(DolbyVisionLevel).Append("\n");
             sb.Append("  ExtendedVideoSubTypeDescription: ").Append(ExtendedVideoSubTypeDescription).Append("\n");
             sb.Append("  ItemId: ").Append(ItemId).Append("\n");
             sb.Append("  ServerId: ").Append(ServerId).Append("\n");
@@ -702,6 +709,11 @@ namespace Emby.ApiClient.Model
                     this.ExtendedVideoSubType.Equals(input.ExtendedVideoSubType))
                 ) && 
                 (
+                    this.DolbyVisionLevel == input.DolbyVisionLevel ||
+                    (this.DolbyVisionLevel != null &&
+                    this.DolbyVisionLevel.Equals(input.DolbyVisionLevel))
+                ) && 
+                (
                     this.ExtendedVideoSubTypeDescription == input.ExtendedVideoSubTypeDescription ||
                     (this.ExtendedVideoSubTypeDescription != null &&
                     this.ExtendedVideoSubTypeDescription.Equals(input.ExtendedVideoSubTypeDescription))
@@ -842,6 +854,8 @@ namespace Emby.ApiClient.Model
                     hashCode = hashCode * 59 + this.ExtendedVideoType.GetHashCode();
                 if (this.ExtendedVideoSubType != null)
                     hashCode = hashCode * 59 + this.ExtendedVideoSubType.GetHashCode();
+                if (this.DolbyVisionLevel != null)
+                    hashCode = hashCode * 59 + this.DolbyVisionLevel.GetHashCode();
                 if (this.ExtendedVideoSubTypeDescription != null)
                     hashCode = hashCode * 59 + this.ExtendedVideoSubTypeDescription.GetHashCode();
                 if (this.ItemId != null)

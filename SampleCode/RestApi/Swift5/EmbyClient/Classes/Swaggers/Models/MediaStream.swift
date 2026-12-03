@@ -100,6 +100,8 @@ public struct MediaStream: Codable {
     public var isAnamorphic: Bool?
     public var extendedVideoType: ExtendedVideoTypes?
     public var extendedVideoSubType: ExtendedVideoSubTypes?
+    /** The Dolby Vision level from the DOVI configuration record, independent of the base codec level. */
+    public var dolbyVisionLevel: Int?
     /** The extended video sub\\-type description. */
     public var extendedVideoSubTypeDescription: String?
     /** Used only by our Windows app. Not used by Emby Server. */
@@ -112,7 +114,7 @@ public struct MediaStream: Codable {
     public var mimeType: String?
     public var subtitleLocationType: SubtitleLocationType?
 
-    public init(codec: String? = nil, codecTag: String? = nil, language: String? = nil, colorTransfer: String? = nil, colorPrimaries: String? = nil, colorSpace: String? = nil, comment: String? = nil, streamStartTimeTicks: Int64? = nil, timeBase: String? = nil, title: String? = nil, extradata: String? = nil, videoRange: String? = nil, displayTitle: String? = nil, displayLanguage: String? = nil, nalLengthSize: String? = nil, isInterlaced: Bool? = nil, isAVC: Bool? = nil, channelLayout: String? = nil, bitRate: Int? = nil, bitDepth: Int? = nil, refFrames: Int? = nil, rotation: Int? = nil, channels: Int? = nil, sampleRate: Int? = nil, isDefault: Bool? = nil, isForced: Bool? = nil, isHearingImpaired: Bool? = nil, height: Int? = nil, width: Int? = nil, averageFrameRate: Float? = nil, realFrameRate: Float? = nil, profile: String? = nil, type: MediaStreamType? = nil, aspectRatio: String? = nil, index: Int? = nil, isExternal: Bool? = nil, deliveryMethod: SubtitleDeliveryMethod? = nil, deliveryUrl: String? = nil, deliveryFormat: String? = nil, isExternalUrl: Bool? = nil, isChunkedResponse: Bool? = nil, isTextSubtitleStream: Bool? = nil, supportsExternalStream: Bool? = nil, path: String? = nil, _protocol: MediaProtocol? = nil, pixelFormat: String? = nil, level: Double? = nil, isAnamorphic: Bool? = nil, extendedVideoType: ExtendedVideoTypes? = nil, extendedVideoSubType: ExtendedVideoSubTypes? = nil, extendedVideoSubTypeDescription: String? = nil, itemId: String? = nil, serverId: String? = nil, attachmentSize: Int? = nil, mimeType: String? = nil, subtitleLocationType: SubtitleLocationType? = nil) {
+    public init(codec: String? = nil, codecTag: String? = nil, language: String? = nil, colorTransfer: String? = nil, colorPrimaries: String? = nil, colorSpace: String? = nil, comment: String? = nil, streamStartTimeTicks: Int64? = nil, timeBase: String? = nil, title: String? = nil, extradata: String? = nil, videoRange: String? = nil, displayTitle: String? = nil, displayLanguage: String? = nil, nalLengthSize: String? = nil, isInterlaced: Bool? = nil, isAVC: Bool? = nil, channelLayout: String? = nil, bitRate: Int? = nil, bitDepth: Int? = nil, refFrames: Int? = nil, rotation: Int? = nil, channels: Int? = nil, sampleRate: Int? = nil, isDefault: Bool? = nil, isForced: Bool? = nil, isHearingImpaired: Bool? = nil, height: Int? = nil, width: Int? = nil, averageFrameRate: Float? = nil, realFrameRate: Float? = nil, profile: String? = nil, type: MediaStreamType? = nil, aspectRatio: String? = nil, index: Int? = nil, isExternal: Bool? = nil, deliveryMethod: SubtitleDeliveryMethod? = nil, deliveryUrl: String? = nil, deliveryFormat: String? = nil, isExternalUrl: Bool? = nil, isChunkedResponse: Bool? = nil, isTextSubtitleStream: Bool? = nil, supportsExternalStream: Bool? = nil, path: String? = nil, _protocol: MediaProtocol? = nil, pixelFormat: String? = nil, level: Double? = nil, isAnamorphic: Bool? = nil, extendedVideoType: ExtendedVideoTypes? = nil, extendedVideoSubType: ExtendedVideoSubTypes? = nil, dolbyVisionLevel: Int? = nil, extendedVideoSubTypeDescription: String? = nil, itemId: String? = nil, serverId: String? = nil, attachmentSize: Int? = nil, mimeType: String? = nil, subtitleLocationType: SubtitleLocationType? = nil) {
         self.codec = codec
         self.codecTag = codecTag
         self.language = language
@@ -163,6 +165,7 @@ public struct MediaStream: Codable {
         self.isAnamorphic = isAnamorphic
         self.extendedVideoType = extendedVideoType
         self.extendedVideoSubType = extendedVideoSubType
+        self.dolbyVisionLevel = dolbyVisionLevel
         self.extendedVideoSubTypeDescription = extendedVideoSubTypeDescription
         self.itemId = itemId
         self.serverId = serverId
@@ -222,6 +225,7 @@ public struct MediaStream: Codable {
         case isAnamorphic = "IsAnamorphic"
         case extendedVideoType = "ExtendedVideoType"
         case extendedVideoSubType = "ExtendedVideoSubType"
+        case dolbyVisionLevel = "DolbyVisionLevel"
         case extendedVideoSubTypeDescription = "ExtendedVideoSubTypeDescription"
         case itemId = "ItemId"
         case serverId = "ServerId"

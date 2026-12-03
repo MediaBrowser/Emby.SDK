@@ -26,7 +26,7 @@ import RemoteSearchResult from '../model/RemoteSearchResult';
 /**
 * ItemLookupService service.
 * @module api/ItemLookupServiceApi
-* @version 4.11.0.21
+* @version 4.11.0.22
 */
 export default class ItemLookupServiceApi {
 

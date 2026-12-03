@@ -72,6 +72,7 @@ class MediaStream(object):
         'is_anamorphic': 'bool',
         'extended_video_type': 'ExtendedVideoTypes',
         'extended_video_sub_type': 'ExtendedVideoSubTypes',
+        'dolby_vision_level': 'int',
         'extended_video_sub_type_description': 'str',
         'item_id': 'str',
         'server_id': 'str',
@@ -131,6 +132,7 @@ class MediaStream(object):
         'is_anamorphic': 'IsAnamorphic',
         'extended_video_type': 'ExtendedVideoType',
         'extended_video_sub_type': 'ExtendedVideoSubType',
+        'dolby_vision_level': 'DolbyVisionLevel',
         'extended_video_sub_type_description': 'ExtendedVideoSubTypeDescription',
         'item_id': 'ItemId',
         'server_id': 'ServerId',
@@ -139,7 +141,7 @@ class MediaStream(object):
         'subtitle_location_type': 'SubtitleLocationType'
     }
 
-    def __init__(self, codec=None, codec_tag=None, language=None, color_transfer=None, color_primaries=None, color_space=None, comment=None, stream_start_time_ticks=None, time_base=None, title=None, extradata=None, video_range=None, display_title=None, display_language=None, nal_length_size=None, is_interlaced=None, is_avc=None, channel_layout=None, bit_rate=None, bit_depth=None, ref_frames=None, rotation=None, channels=None, sample_rate=None, is_default=None, is_forced=None, is_hearing_impaired=None, height=None, width=None, average_frame_rate=None, real_frame_rate=None, profile=None, type=None, aspect_ratio=None, index=None, is_external=None, delivery_method=None, delivery_url=None, delivery_format=None, is_external_url=None, is_chunked_response=None, is_text_subtitle_stream=None, supports_external_stream=None, path=None, protocol=None, pixel_format=None, level=None, is_anamorphic=None, extended_video_type=None, extended_video_sub_type=None, extended_video_sub_type_description=None, item_id=None, server_id=None, attachment_size=None, mime_type=None, subtitle_location_type=None):  # noqa: E501
+    def __init__(self, codec=None, codec_tag=None, language=None, color_transfer=None, color_primaries=None, color_space=None, comment=None, stream_start_time_ticks=None, time_base=None, title=None, extradata=None, video_range=None, display_title=None, display_language=None, nal_length_size=None, is_interlaced=None, is_avc=None, channel_layout=None, bit_rate=None, bit_depth=None, ref_frames=None, rotation=None, channels=None, sample_rate=None, is_default=None, is_forced=None, is_hearing_impaired=None, height=None, width=None, average_frame_rate=None, real_frame_rate=None, profile=None, type=None, aspect_ratio=None, index=None, is_external=None, delivery_method=None, delivery_url=None, delivery_format=None, is_external_url=None, is_chunked_response=None, is_text_subtitle_stream=None, supports_external_stream=None, path=None, protocol=None, pixel_format=None, level=None, is_anamorphic=None, extended_video_type=None, extended_video_sub_type=None, dolby_vision_level=None, extended_video_sub_type_description=None, item_id=None, server_id=None, attachment_size=None, mime_type=None, subtitle_location_type=None):  # noqa: E501
         """MediaStream - a model defined in Swagger"""  # noqa: E501
         self._codec = None
         self._codec_tag = None
@@ -191,6 +193,7 @@ class MediaStream(object):
         self._is_anamorphic = None
         self._extended_video_type = None
         self._extended_video_sub_type = None
+        self._dolby_vision_level = None
         self._extended_video_sub_type_description = None
         self._item_id = None
         self._server_id = None
@@ -298,6 +301,8 @@ class MediaStream(object):
             self.extended_video_type = extended_video_type
         if extended_video_sub_type is not None:
             self.extended_video_sub_type = extended_video_sub_type
+        if dolby_vision_level is not None:
+            self.dolby_vision_level = dolby_vision_level
         if extended_video_sub_type_description is not None:
             self.extended_video_sub_type_description = extended_video_sub_type_description
         if item_id is not None:
@@ -1436,6 +1441,29 @@ class MediaStream(object):
         """
 
         self._extended_video_sub_type = extended_video_sub_type
+
+    @property
+    def dolby_vision_level(self):
+        """Gets the dolby_vision_level of this MediaStream.  # noqa: E501
+
+        The Dolby Vision level from the DOVI configuration record, independent of the base codec level.  # noqa: E501
+
+        :return: The dolby_vision_level of this MediaStream.  # noqa: E501
+        :rtype: int
+        """
+        return self._dolby_vision_level
+
+    @dolby_vision_level.setter
+    def dolby_vision_level(self, dolby_vision_level):
+        """Sets the dolby_vision_level of this MediaStream.
+
+        The Dolby Vision level from the DOVI configuration record, independent of the base codec level.  # noqa: E501
+
+        :param dolby_vision_level: The dolby_vision_level of this MediaStream.  # noqa: E501
+        :type: int
+        """
+
+        self._dolby_vision_level = dolby_vision_level
 
     @property
     def extended_video_sub_type_description(self):

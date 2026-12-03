@@ -78,6 +78,9 @@ public class PlaybackStartInfo {
   @SerializedName("AspectRatio")
   private String aspectRatio = null;
 
+  @SerializedName("CustomZoom")
+  private Double customZoom = null;
+
   @SerializedName("EventName")
   private ProgressEvent eventName = null;
 
@@ -419,6 +422,24 @@ public class PlaybackStartInfo {
     this.aspectRatio = aspectRatio;
   }
 
+  public PlaybackStartInfo customZoom(Double customZoom) {
+    this.customZoom = customZoom;
+    return this;
+  }
+
+   /**
+   * Get customZoom
+   * @return customZoom
+  **/
+  @Schema(description = "")
+  public Double getCustomZoom() {
+    return customZoom;
+  }
+
+  public void setCustomZoom(Double customZoom) {
+    this.customZoom = customZoom;
+  }
+
   public PlaybackStartInfo eventName(ProgressEvent eventName) {
     this.eventName = eventName;
     return this;
@@ -723,6 +744,7 @@ public class PlaybackStartInfo {
         Objects.equals(this.volumeLevel, playbackStartInfo.volumeLevel) &&
         Objects.equals(this.brightness, playbackStartInfo.brightness) &&
         Objects.equals(this.aspectRatio, playbackStartInfo.aspectRatio) &&
+        Objects.equals(this.customZoom, playbackStartInfo.customZoom) &&
         Objects.equals(this.eventName, playbackStartInfo.eventName) &&
         Objects.equals(this.playMethod, playbackStartInfo.playMethod) &&
         Objects.equals(this.repeatMode, playbackStartInfo.repeatMode) &&
@@ -742,7 +764,7 @@ public class PlaybackStartInfo {
 
   @Override
   public int hashCode() {
-    return Objects.hash(canSeek, nowPlayingQueue, playlistItemId, sessionId, audioStreamIndex, subtitleStreamIndex, subtitleEnableReason, isPaused, playlistIndex, playlistLength, isMuted, runTimeTicks, playbackStartTimeTicks, volumeLevel, brightness, aspectRatio, eventName, playMethod, repeatMode, sleepTimerMode, sleepTimerEndTime, shuffle, subtitleOffset, playbackRate, playlistItemIds, playSessionId, itemId, liveStreamId, mediaSourceId, item, positionTicks);
+    return Objects.hash(canSeek, nowPlayingQueue, playlistItemId, sessionId, audioStreamIndex, subtitleStreamIndex, subtitleEnableReason, isPaused, playlistIndex, playlistLength, isMuted, runTimeTicks, playbackStartTimeTicks, volumeLevel, brightness, aspectRatio, customZoom, eventName, playMethod, repeatMode, sleepTimerMode, sleepTimerEndTime, shuffle, subtitleOffset, playbackRate, playlistItemIds, playSessionId, itemId, liveStreamId, mediaSourceId, item, positionTicks);
   }
 
 
@@ -767,6 +789,7 @@ public class PlaybackStartInfo {
     sb.append("    volumeLevel: ").append(toIndentedString(volumeLevel)).append("\n");
     sb.append("    brightness: ").append(toIndentedString(brightness)).append("\n");
     sb.append("    aspectRatio: ").append(toIndentedString(aspectRatio)).append("\n");
+    sb.append("    customZoom: ").append(toIndentedString(customZoom)).append("\n");
     sb.append("    eventName: ").append(toIndentedString(eventName)).append("\n");
     sb.append("    playMethod: ").append(toIndentedString(playMethod)).append("\n");
     sb.append("    repeatMode: ").append(toIndentedString(repeatMode)).append("\n");

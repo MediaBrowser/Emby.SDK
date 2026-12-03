@@ -118,6 +118,12 @@ export default class ProgressEvent {
          */
         Seeked = "Seeked";
 
+        /**
+         * value: "AspectRatioChanged"
+         * @const
+         */
+        AspectRatioChanged = "AspectRatioChanged";
+
 
     /**
     * Returns a <code>ProgressEvent</code> enum value from a Javascript object name.

@@ -27,4 +27,5 @@ const (
 	SHUFFLE_CHANGE_ProgressEvent ProgressEvent = "ShuffleChange"
 	SLEEP_TIMER_CHANGE_ProgressEvent ProgressEvent = "SleepTimerChange"
 	SEEKED_ProgressEvent ProgressEvent = "Seeked"
+	ASPECT_RATIO_CHANGED_ProgressEvent ProgressEvent = "AspectRatioChanged"
 )

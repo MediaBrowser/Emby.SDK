@@ -22,7 +22,7 @@ import MediaEncodingSettingsHwaProjectionHwaConfigView from '../model/MediaEncod
 /**
 * HwaConfigService service.
 * @module api/HwaConfigServiceApi
-* @version 4.11.0.21
+* @version 4.11.0.22
 */
 export default class HwaConfigServiceApi {
 

@@ -16,7 +16,7 @@ import RatingType from './RatingType';
 /**
 * The RemoteImageInfo model module.
 * @module model/RemoteImageInfo
-* @version 4.11.0.21
+* @version 4.11.0.22
 */
 export default class RemoteImageInfo {
     /**

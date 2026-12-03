@@ -8,7 +8,7 @@
       "name": "Emby Developer Forum",
       "url": "https://emby.media/community/index.php?/forum/47-developer-api"
     },
-    "version": "4.11.0.21"
+    "version": "4.11.0.22"
   },
   "servers": [
     {
@@ -108250,6 +108250,12 @@
           "ExtendedVideoSubType": {
             "$ref": "#/components/schemas/ExtendedVideoSubTypes"
           },
+          "DolbyVisionLevel": {
+            "type": "integer",
+            "description": "The Dolby Vision level from the DOVI configuration record, independent of the base codec level.",
+            "format": "int32",
+            "nullable": true
+          },
           "ExtendedVideoSubTypeDescription": {
             "type": "string",
             "description": "The extended video sub\\-type description."
@@ -109138,6 +109144,14 @@
           "PlaybackRate": {
             "type": "number",
             "format": "double"
+          },
+          "AspectRatio": {
+            "type": "string"
+          },
+          "CustomZoom": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
           }
         },
         "x-internal-ref-name": "MediaBrowser.Model.Session.PlayerStateInfo"
@@ -115924,6 +115938,11 @@
           "AspectRatio": {
             "type": "string"
           },
+          "CustomZoom": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
           "EventName": {
             "$ref": "#/components/schemas/ProgressEvent"
           },
@@ -116018,7 +116037,8 @@
           "PlaybackRateChange",
           "ShuffleChange",
           "SleepTimerChange",
-          "Seeked"
+          "Seeked",
+          "AspectRatioChanged"
         ],
         "type": "string",
         "x-internal-ref-name": "MediaBrowser.Model.Session.ProgressEvent"
@@ -119416,6 +119436,11 @@
           "AspectRatio": {
             "type": "string"
           },
+          "CustomZoom": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
           "EventName": {
             "$ref": "#/components/schemas/ProgressEvent"
           },
@@ -120339,6 +120364,14 @@
           "SleepTimerEndTime": {
             "type": "string",
             "format": "date-time",
+            "nullable": true
+          },
+          "AspectRatio": {
+            "type": "string"
+          },
+          "CustomZoom": {
+            "type": "number",
+            "format": "double",
             "nullable": true
           },
           "EventName": {

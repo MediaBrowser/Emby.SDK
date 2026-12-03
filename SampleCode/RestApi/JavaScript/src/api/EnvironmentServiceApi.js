@@ -18,7 +18,7 @@ import ValidatePath from '../model/ValidatePath';
 /**
 * EnvironmentService service.
 * @module api/EnvironmentServiceApi
-* @version 4.11.0.21
+* @version 4.11.0.22
 */
 export default class EnvironmentServiceApi {
 

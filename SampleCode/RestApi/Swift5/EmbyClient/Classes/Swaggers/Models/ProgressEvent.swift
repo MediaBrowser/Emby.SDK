@@ -26,4 +26,5 @@ public enum ProgressEvent: String, Codable {
     case shuffleChange = "ShuffleChange"
     case sleepTimerChange = "SleepTimerChange"
     case seeked = "Seeked"
+    case aspectRatioChanged = "AspectRatioChanged"
 }

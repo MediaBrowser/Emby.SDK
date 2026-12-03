@@ -103,5 +103,10 @@ namespace Emby.ApiClient.Model
         /// Enum Seeked for value: Seeked
         /// </summary>
         [EnumMember(Value = "Seeked")]
-        Seeked = 17    }
+        Seeked = 17,
+        /// <summary>
+        /// Enum AspectRatioChanged for value: AspectRatioChanged
+        /// </summary>
+        [EnumMember(Value = "AspectRatioChanged")]
+        AspectRatioChanged = 18    }
 }

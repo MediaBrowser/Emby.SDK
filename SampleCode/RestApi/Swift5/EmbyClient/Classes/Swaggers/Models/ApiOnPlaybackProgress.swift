@@ -16,14 +16,18 @@ public struct ApiOnPlaybackProgress: Codable {
     public var shuffle: Bool?
     public var sleepTimerMode: SleepTimerMode?
     public var sleepTimerEndTime: Date?
+    public var aspectRatio: String?
+    public var customZoom: Double?
     public var eventName: ProgressEvent?
 
-    public init(playlistIndex: Int? = nil, playlistLength: Int? = nil, shuffle: Bool? = nil, sleepTimerMode: SleepTimerMode? = nil, sleepTimerEndTime: Date? = nil, eventName: ProgressEvent? = nil) {
+    public init(playlistIndex: Int? = nil, playlistLength: Int? = nil, shuffle: Bool? = nil, sleepTimerMode: SleepTimerMode? = nil, sleepTimerEndTime: Date? = nil, aspectRatio: String? = nil, customZoom: Double? = nil, eventName: ProgressEvent? = nil) {
         self.playlistIndex = playlistIndex
         self.playlistLength = playlistLength
         self.shuffle = shuffle
         self.sleepTimerMode = sleepTimerMode
         self.sleepTimerEndTime = sleepTimerEndTime
+        self.aspectRatio = aspectRatio
+        self.customZoom = customZoom
         self.eventName = eventName
     }
 
@@ -33,6 +37,8 @@ public struct ApiOnPlaybackProgress: Codable {
         case shuffle = "Shuffle"
         case sleepTimerMode = "SleepTimerMode"
         case sleepTimerEndTime = "SleepTimerEndTime"
+        case aspectRatio = "AspectRatio"
+        case customZoom = "CustomZoom"
         case eventName = "EventName"
     }
 

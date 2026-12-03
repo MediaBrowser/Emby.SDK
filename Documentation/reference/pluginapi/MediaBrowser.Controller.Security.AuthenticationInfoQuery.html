@@ -117,13 +117,23 @@
   <div class="inheritance">
     <h5>Inheritance</h5>
     <div class="level0"><span class="xref">System.Object</span></div>
-    <div class="level1"><span class="xref">AuthenticationInfoQuery</span></div>
+    <div class="level1"><a class="xref" href="MediaBrowser.Model.Querying.BaseQuery.html">BaseQuery</a></div>
+    <div class="level2"><span class="xref">AuthenticationInfoQuery</span></div>
+  </div>
+  <div class="inheritedMembers">
+    <h5>Inherited Members</h5>
+    <div>
+      <a class="xref" href="MediaBrowser.Model.Querying.BaseQuery.html#MediaBrowser_Model_Querying_BaseQuery_StartIndex">BaseQuery.StartIndex</a>
+    </div>
+    <div>
+      <a class="xref" href="MediaBrowser.Model.Querying.BaseQuery.html#MediaBrowser_Model_Querying_BaseQuery_Limit">BaseQuery.Limit</a>
+    </div>
   </div>
   <h6><strong>Namespace</strong>: <a class="xref" href="MediaBrowser.Controller.Security.html">MediaBrowser.Controller.Security</a></h6>
   <h6><strong>Assembly</strong>: MediaBrowser.Controller.dll</h6>
   <h5 id="MediaBrowser_Controller_Security_AuthenticationInfoQuery_syntax">Syntax</h5>
   <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public sealed class AuthenticationInfoQuery</code></pre>
+    <pre><code class="lang-csharp hljs">public sealed class AuthenticationInfoQuery : BaseQuery</code></pre>
   </div>
   <h3 id="properties">Properties
   </h3>
@@ -285,33 +295,6 @@
   </table>
   
   
-  <a id="MediaBrowser_Controller_Security_AuthenticationInfoQuery_Limit_" data-uid="MediaBrowser.Controller.Security.AuthenticationInfoQuery.Limit*"></a>
-  <h4 id="MediaBrowser_Controller_Security_AuthenticationInfoQuery_Limit" data-uid="MediaBrowser.Controller.Security.AuthenticationInfoQuery.Limit">Limit</h4>
-  <div class="markdown level1 summary"><p>Gets or sets the limit.</p>
-</div>
-  <div class="markdown level1 conceptual"></div>
-  <h5 class="decalaration">Declaration</h5>
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public int? Limit { get; set; }</code></pre>
-  </div>
-  <h5 class="propertyValue">Property Value</h5>
-  <table class="table table-bordered table-striped table-condensed">
-    <thead>
-      <tr>
-        <th>Type</th>
-        <th>Description</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><span class="xref">System.Nullable</span>&lt;<span class="xref">System.Int32</span>&gt;</td>
-        <td><p>The limit.</p>
-</td>
-      </tr>
-    </tbody>
-  </table>
-  
-  
   <a id="MediaBrowser_Controller_Security_AuthenticationInfoQuery_OrderBy_" data-uid="MediaBrowser.Controller.Security.AuthenticationInfoQuery.OrderBy*"></a>
   <h4 id="MediaBrowser_Controller_Security_AuthenticationInfoQuery_OrderBy" data-uid="MediaBrowser.Controller.Security.AuthenticationInfoQuery.OrderBy">OrderBy</h4>
   <div class="markdown level1 summary"></div>
@@ -357,33 +340,6 @@
       <tr>
         <td><span class="xref">System.String</span></td>
         <td></td>
-      </tr>
-    </tbody>
-  </table>
-  
-  
-  <a id="MediaBrowser_Controller_Security_AuthenticationInfoQuery_StartIndex_" data-uid="MediaBrowser.Controller.Security.AuthenticationInfoQuery.StartIndex*"></a>
-  <h4 id="MediaBrowser_Controller_Security_AuthenticationInfoQuery_StartIndex" data-uid="MediaBrowser.Controller.Security.AuthenticationInfoQuery.StartIndex">StartIndex</h4>
-  <div class="markdown level1 summary"><p>Gets or sets the start index.</p>
-</div>
-  <div class="markdown level1 conceptual"></div>
-  <h5 class="decalaration">Declaration</h5>
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public int? StartIndex { get; set; }</code></pre>
-  </div>
-  <h5 class="propertyValue">Property Value</h5>
-  <table class="table table-bordered table-striped table-condensed">
-    <thead>
-      <tr>
-        <th>Type</th>
-        <th>Description</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><span class="xref">System.Nullable</span>&lt;<span class="xref">System.Int32</span>&gt;</td>
-        <td><p>The start index.</p>
-</td>
       </tr>
     </tbody>
   </table>

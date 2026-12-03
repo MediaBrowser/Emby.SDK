@@ -4,7 +4,7 @@
  * Emby Server REST API (BETA)
  * Explore the Emby Server API
  *
- * OpenAPI spec version: 4.11.0.21
+ * OpenAPI spec version: 4.11.0.22
  * 
  *
  * NOTE: This file is auto generated.
@@ -765,6 +765,18 @@ export interface ApiOnPlaybackProgress {
      * @memberof ApiOnPlaybackProgress
      */
     SleepTimerEndTime?: Date;
+    /**
+     * 
+     * @type {string}
+     * @memberof ApiOnPlaybackProgress
+     */
+    AspectRatio?: string;
+    /**
+     * 
+     * @type {number}
+     * @memberof ApiOnPlaybackProgress
+     */
+    CustomZoom?: number;
     /**
      * 
      * @type {ProgressEvent}
@@ -10458,6 +10470,12 @@ export interface MediaStream {
      */
     ExtendedVideoSubType?: ExtendedVideoSubTypes;
     /**
+     * The Dolby Vision level from the DOVI configuration record, independent of the base codec level.
+     * @type {number}
+     * @memberof MediaStream
+     */
+    DolbyVisionLevel?: number;
+    /**
      * The extended video sub\\-type description.
      * @type {string}
      * @memberof MediaStream
@@ -11716,6 +11734,12 @@ export interface PlaybackProgressInfo {
     AspectRatio?: string;
     /**
      * 
+     * @type {number}
+     * @memberof PlaybackProgressInfo
+     */
+    CustomZoom?: number;
+    /**
+     * 
      * @type {ProgressEvent}
      * @memberof PlaybackProgressInfo
      */
@@ -11907,6 +11931,12 @@ export interface PlaybackStartInfo {
      * @memberof PlaybackStartInfo
      */
     AspectRatio?: string;
+    /**
+     * 
+     * @type {number}
+     * @memberof PlaybackStartInfo
+     */
+    CustomZoom?: number;
     /**
      * 
      * @type {ProgressEvent}
@@ -12197,6 +12227,18 @@ export interface PlayerStateInfo {
      * @memberof PlayerStateInfo
      */
     PlaybackRate?: number;
+    /**
+     * 
+     * @type {string}
+     * @memberof PlayerStateInfo
+     */
+    AspectRatio?: string;
+    /**
+     * 
+     * @type {number}
+     * @memberof PlayerStateInfo
+     */
+    CustomZoom?: number;
 }
 /**
  * 
@@ -12529,7 +12571,8 @@ export enum ProgressEvent {
     PlaybackRateChange = <any> 'PlaybackRateChange',
     ShuffleChange = <any> 'ShuffleChange',
     SleepTimerChange = <any> 'SleepTimerChange',
-    Seeked = <any> 'Seeked'
+    Seeked = <any> 'Seeked',
+    AspectRatioChanged = <any> 'AspectRatioChanged'
 }
 /**
  * 

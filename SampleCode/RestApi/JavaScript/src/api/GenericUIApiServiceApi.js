@@ -16,7 +16,7 @@ import UIViewInfo from '../model/UIViewInfo';
 /**
 * GenericUIApiService service.
 * @module api/GenericUIApiServiceApi
-* @version 4.11.0.21
+* @version 4.11.0.22
 */
 export default class GenericUIApiServiceApi {
 

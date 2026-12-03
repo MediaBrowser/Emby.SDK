@@ -5,10 +5,10 @@
   <head>
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
-    <title>Enum AribCaptionProfiles
+    <title>Enum ExtendedAudioTypes
    </title>
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="title" content="Enum AribCaptionProfiles
+    <meta name="title" content="Enum ExtendedAudioTypes
    ">
     <meta name="generator" content="docfx 2.59.2.0">
     <meta name="theme-color" content="#090d0f">
@@ -24,7 +24,7 @@
     <link rel="stylesheet" href="../../styles/theme.css">
     <meta property="docfx:navrel" content="../../toc.html">
     <meta property="docfx:tocrel" content="../toc.html">
-    <meta property="docfx:uid" content="Emby.Media.Model.Enums.AribCaptionProfiles">
+    <meta property="docfx:uid" content="MediaBrowser.Model.Entities.ExtendedAudioTypes">
     
     <meta property="docfx:rel" content="../../">
     
@@ -106,20 +106,24 @@
         </div>
         <div class="article row grid-right">
           <div class="col-md-10">
-            <article class="content wrap" id="_content" data-uid="Emby.Media.Model.Enums.AribCaptionProfiles">
+            <article class="content wrap" id="_content" data-uid="MediaBrowser.Model.Entities.ExtendedAudioTypes">
 <div class="refdoc">
   
   
-  <h1 id="Emby_Media_Model_Enums_AribCaptionProfiles" data-uid="Emby.Media.Model.Enums.AribCaptionProfiles" class="text-break">Enum AribCaptionProfiles
+  <h1 id="MediaBrowser_Model_Entities_ExtendedAudioTypes" data-uid="MediaBrowser.Model.Entities.ExtendedAudioTypes" class="text-break">Enum ExtendedAudioTypes
   </h1>
-  <div class="markdown level0 summary"></div>
+  <div class="markdown level0 summary"><p>Object-based audio extensions carried on top of a base audio codec.</p>
+</div>
   <div class="markdown level0 conceptual"></div>
-  <h6><strong>Namespace</strong>: <a class="xref" href="Emby.Media.Model.Enums.html">Emby.Media.Model.Enums</a></h6>
-  <h6><strong>Assembly</strong>: Emby.Media.Model.dll</h6>
-  <h5 id="Emby_Media_Model_Enums_AribCaptionProfiles_syntax">Syntax</h5>
+  <h6><strong>Namespace</strong>: <a class="xref" href="MediaBrowser.Model.Entities.html">MediaBrowser.Model.Entities</a></h6>
+  <h6><strong>Assembly</strong>: MediaBrowser.Model.dll</h6>
+  <h5 id="MediaBrowser_Model_Entities_ExtendedAudioTypes_syntax">Syntax</h5>
   <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public enum AribCaptionProfiles</code></pre>
+    <pre><code class="lang-csharp hljs">public enum ExtendedAudioTypes</code></pre>
   </div>
+  <h5 id="MediaBrowser_Model_Entities_ExtendedAudioTypes_remarks"><strong>Remarks</strong></h5>
+  <div class="markdown level0 remarks"><p>The <a class="xref" href="MediaBrowser.Model.Attributes.ValueAttribute.html">ValueAttribute</a> of each entry is the exact profile name used by ffmpeg.</p>
+</div>
   <h3 id="fields">Fields
   </h3>
   <table class="table table-bordered table-striped table-condensed">
@@ -131,13 +135,28 @@
     <thead>
     <tbody>
       <tr>
-        <td id="Emby_Media_Model_Enums_AribCaptionProfiles_AribCaptionProfileA">AribCaptionProfileA</td>
-        <td><p>Profile A</p>
+        <td id="MediaBrowser_Model_Entities_ExtendedAudioTypes_DtsProfileDtsHdMaX">DtsProfileDtsHdMaX</td>
+        <td><p>DTS-HD MA + DTS:X</p>
 </td>
       </tr>
       <tr>
-        <td id="Emby_Media_Model_Enums_AribCaptionProfiles_AribCaptionProfileC">AribCaptionProfileC</td>
-        <td><p>Profile C</p>
+        <td id="MediaBrowser_Model_Entities_ExtendedAudioTypes_DtsProfileDtsHdMaXImax">DtsProfileDtsHdMaXImax</td>
+        <td><p>DTS-HD MA + DTS:X IMAX</p>
+</td>
+      </tr>
+      <tr>
+        <td id="MediaBrowser_Model_Entities_ExtendedAudioTypes_Eac3ProfileDdpAtmos">Eac3ProfileDdpAtmos</td>
+        <td><p>Dolby Digital Plus + Dolby Atmos</p>
+</td>
+      </tr>
+      <tr>
+        <td id="MediaBrowser_Model_Entities_ExtendedAudioTypes_None">None</td>
+        <td><p>None</p>
+</td>
+      </tr>
+      <tr>
+        <td id="MediaBrowser_Model_Entities_ExtendedAudioTypes_TrueHdProfileAtmos">TrueHdProfileAtmos</td>
+        <td><p>Dolby TrueHD + Dolby Atmos</p>
 </td>
       </tr>
     </tbody>
@@ -150,7 +169,7 @@
       <a class="xref" href="Emby.Web.GenericEdit.Common.EditorHelpers.html#Emby_Web_GenericEdit_Common_EditorHelpers_GetColor_System_Enum_">EditorHelpers.GetColor()</a>
   </div>
   <div>
-      <a class="xref" href="Emby.Web.GenericEdit.Common.EditorHelpers.html#Emby_Web_GenericEdit_Common_EditorHelpers_RadioOptionFromEnum__1___0_">EditorHelpers.RadioOptionFromEnum&lt;AribCaptionProfiles&gt;()</a>
+      <a class="xref" href="Emby.Web.GenericEdit.Common.EditorHelpers.html#Emby_Web_GenericEdit_Common_EditorHelpers_RadioOptionFromEnum__1___0_">EditorHelpers.RadioOptionFromEnum&lt;ExtendedAudioTypes&gt;()</a>
   </div>
   <div>
       <a class="xref" href="Emby.Web.GenericEdit.Common.EditorHelpers.html#Emby_Web_GenericEdit_Common_EditorHelpers_GetDisplayName_System_Enum_">EditorHelpers.GetDisplayName()</a>
@@ -222,22 +241,22 @@
       <a class="xref" href="Emby.Media.Common.Extensions.EnumExtensions.html#Emby_Media_Common_Extensions_EnumExtensions_CreateLevelInformation_System_Enum_">EnumExtensions.CreateLevelInformation()</a>
   </div>
   <div>
-      <a class="xref" href="Emby.Media.Common.Extensions.EnumExtensions.html#Emby_Media_Common_Extensions_EnumExtensions_FindByMimeType__1___0_System_String_">EnumExtensions.FindByMimeType&lt;AribCaptionProfiles&gt;(String)</a>
+      <a class="xref" href="Emby.Media.Common.Extensions.EnumExtensions.html#Emby_Media_Common_Extensions_EnumExtensions_FindByMimeType__1___0_System_String_">EnumExtensions.FindByMimeType&lt;ExtendedAudioTypes&gt;(String)</a>
   </div>
   <div>
-      <a class="xref" href="Emby.Media.Common.Extensions.EnumExtensions.html#Emby_Media_Common_Extensions_EnumExtensions_FindByRelatedGuid__1___0_System_Guid_">EnumExtensions.FindByRelatedGuid&lt;AribCaptionProfiles&gt;(Guid)</a>
+      <a class="xref" href="Emby.Media.Common.Extensions.EnumExtensions.html#Emby_Media_Common_Extensions_EnumExtensions_FindByRelatedGuid__1___0_System_Guid_">EnumExtensions.FindByRelatedGuid&lt;ExtendedAudioTypes&gt;(Guid)</a>
   </div>
   <div>
       <a class="xref" href="Emby.Media.Common.Extensions.EnumExtensions.html#Emby_Media_Common_Extensions_EnumExtensions_GetFirstAliasOrName_System_Enum_">EnumExtensions.GetFirstAliasOrName()</a>
   </div>
   <div>
-      <a class="xref" href="Emby.Media.Common.Extensions.EnumListExtensions.html#Emby_Media_Common_Extensions_EnumListExtensions_GetAll__1___0_">EnumListExtensions.GetAll&lt;AribCaptionProfiles&gt;()</a>
+      <a class="xref" href="Emby.Media.Common.Extensions.EnumListExtensions.html#Emby_Media_Common_Extensions_EnumListExtensions_GetAll__1___0_">EnumListExtensions.GetAll&lt;ExtendedAudioTypes&gt;()</a>
   </div>
   <div>
-      <a class="xref" href="Emby.Media.Common.Extensions.Extensions.html#Emby_Media_Common_Extensions_Extensions_JsonClone__1___0_MediaBrowser_Model_Serialization_IJsonSerializer_">Extensions.JsonClone&lt;AribCaptionProfiles&gt;(IJsonSerializer)</a>
+      <a class="xref" href="Emby.Media.Common.Extensions.Extensions.html#Emby_Media_Common_Extensions_Extensions_JsonClone__1___0_MediaBrowser_Model_Serialization_IJsonSerializer_">Extensions.JsonClone&lt;ExtendedAudioTypes&gt;(IJsonSerializer)</a>
   </div>
   <div>
-      <a class="xref" href="Emby.Media.Common.Extensions.Extensions.html#Emby_Media_Common_Extensions_Extensions_JsonClone__1___0_System_Type_MediaBrowser_Model_Serialization_IJsonSerializer_">Extensions.JsonClone&lt;AribCaptionProfiles&gt;(Type, IJsonSerializer)</a>
+      <a class="xref" href="Emby.Media.Common.Extensions.Extensions.html#Emby_Media_Common_Extensions_Extensions_JsonClone__1___0_System_Type_MediaBrowser_Model_Serialization_IJsonSerializer_">Extensions.JsonClone&lt;ExtendedAudioTypes&gt;(Type, IJsonSerializer)</a>
   </div>
 </div>
 </article>

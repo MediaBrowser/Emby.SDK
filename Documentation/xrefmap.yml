@@ -2200,144 +2200,6 @@ references:
   commentId: N:Emby.Media.Model.Enums
   fullName: Emby.Media.Model.Enums
   nameWithType: Emby.Media.Model.Enums
-- uid: Emby.Media.Model.Enums.AacProfiles
-  name: AacProfiles
-  href: reference/pluginapi/Emby.Media.Model.Enums.AacProfiles.html
-  commentId: T:Emby.Media.Model.Enums.AacProfiles
-  fullName: Emby.Media.Model.Enums.AacProfiles
-  nameWithType: AacProfiles
-- uid: Emby.Media.Model.Enums.AacProfiles.AacObjectEld
-  name: AacObjectEld
-  href: reference/pluginapi/Emby.Media.Model.Enums.AacProfiles.html#Emby_Media_Model_Enums_AacProfiles_AacObjectEld
-  commentId: F:Emby.Media.Model.Enums.AacProfiles.AacObjectEld
-  fullName: Emby.Media.Model.Enums.AacProfiles.AacObjectEld
-  nameWithType: AacProfiles.AacObjectEld
-- uid: Emby.Media.Model.Enums.AacProfiles.AacObjectErlc
-  name: AacObjectErlc
-  href: reference/pluginapi/Emby.Media.Model.Enums.AacProfiles.html#Emby_Media_Model_Enums_AacProfiles_AacObjectErlc
-  commentId: F:Emby.Media.Model.Enums.AacProfiles.AacObjectErlc
-  fullName: Emby.Media.Model.Enums.AacProfiles.AacObjectErlc
-  nameWithType: AacProfiles.AacObjectErlc
-- uid: Emby.Media.Model.Enums.AacProfiles.AacObjectHe
-  name: AacObjectHe
-  href: reference/pluginapi/Emby.Media.Model.Enums.AacProfiles.html#Emby_Media_Model_Enums_AacProfiles_AacObjectHe
-  commentId: F:Emby.Media.Model.Enums.AacProfiles.AacObjectHe
-  fullName: Emby.Media.Model.Enums.AacProfiles.AacObjectHe
-  nameWithType: AacProfiles.AacObjectHe
-- uid: Emby.Media.Model.Enums.AacProfiles.AacObjecthEPs
-  name: AacObjecthEPs
-  href: reference/pluginapi/Emby.Media.Model.Enums.AacProfiles.html#Emby_Media_Model_Enums_AacProfiles_AacObjecthEPs
-  commentId: F:Emby.Media.Model.Enums.AacProfiles.AacObjecthEPs
-  fullName: Emby.Media.Model.Enums.AacProfiles.AacObjecthEPs
-  nameWithType: AacProfiles.AacObjecthEPs
-- uid: Emby.Media.Model.Enums.AacProfiles.AacObjectLc
-  name: AacObjectLc
-  href: reference/pluginapi/Emby.Media.Model.Enums.AacProfiles.html#Emby_Media_Model_Enums_AacProfiles_AacObjectLc
-  commentId: F:Emby.Media.Model.Enums.AacProfiles.AacObjectLc
-  fullName: Emby.Media.Model.Enums.AacProfiles.AacObjectLc
-  nameWithType: AacProfiles.AacObjectLc
-- uid: Emby.Media.Model.Enums.AacProfiles.AacObjectLd
-  name: AacObjectLd
-  href: reference/pluginapi/Emby.Media.Model.Enums.AacProfiles.html#Emby_Media_Model_Enums_AacProfiles_AacObjectLd
-  commentId: F:Emby.Media.Model.Enums.AacProfiles.AacObjectLd
-  fullName: Emby.Media.Model.Enums.AacProfiles.AacObjectLd
-  nameWithType: AacProfiles.AacObjectLd
-- uid: Emby.Media.Model.Enums.AacProfiles.AacObjectLtp
-  name: AacObjectLtp
-  href: reference/pluginapi/Emby.Media.Model.Enums.AacProfiles.html#Emby_Media_Model_Enums_AacProfiles_AacObjectLtp
-  commentId: F:Emby.Media.Model.Enums.AacProfiles.AacObjectLtp
-  fullName: Emby.Media.Model.Enums.AacProfiles.AacObjectLtp
-  nameWithType: AacProfiles.AacObjectLtp
-- uid: Emby.Media.Model.Enums.AacProfiles.AacObjectMain
-  name: AacObjectMain
-  href: reference/pluginapi/Emby.Media.Model.Enums.AacProfiles.html#Emby_Media_Model_Enums_AacProfiles_AacObjectMain
-  commentId: F:Emby.Media.Model.Enums.AacProfiles.AacObjectMain
-  fullName: Emby.Media.Model.Enums.AacProfiles.AacObjectMain
-  nameWithType: AacProfiles.AacObjectMain
-- uid: Emby.Media.Model.Enums.AacProfiles.AacObjectScalable
-  name: AacObjectScalable
-  href: reference/pluginapi/Emby.Media.Model.Enums.AacProfiles.html#Emby_Media_Model_Enums_AacProfiles_AacObjectScalable
-  commentId: F:Emby.Media.Model.Enums.AacProfiles.AacObjectScalable
-  fullName: Emby.Media.Model.Enums.AacProfiles.AacObjectScalable
-  nameWithType: AacProfiles.AacObjectScalable
-- uid: Emby.Media.Model.Enums.AacProfiles.AacObjectSsr
-  name: AacObjectSsr
-  href: reference/pluginapi/Emby.Media.Model.Enums.AacProfiles.html#Emby_Media_Model_Enums_AacProfiles_AacObjectSsr
-  commentId: F:Emby.Media.Model.Enums.AacProfiles.AacObjectSsr
-  fullName: Emby.Media.Model.Enums.AacProfiles.AacObjectSsr
-  nameWithType: AacProfiles.AacObjectSsr
-- uid: Emby.Media.Model.Enums.AacProfiles.AacProfileEld
-  name: AacProfileEld
-  href: reference/pluginapi/Emby.Media.Model.Enums.AacProfiles.html#Emby_Media_Model_Enums_AacProfiles_AacProfileEld
-  commentId: F:Emby.Media.Model.Enums.AacProfiles.AacProfileEld
-  fullName: Emby.Media.Model.Enums.AacProfiles.AacProfileEld
-  nameWithType: AacProfiles.AacProfileEld
-- uid: Emby.Media.Model.Enums.AacProfiles.AacProfileErlc
-  name: AacProfileErlc
-  href: reference/pluginapi/Emby.Media.Model.Enums.AacProfiles.html#Emby_Media_Model_Enums_AacProfiles_AacProfileErlc
-  commentId: F:Emby.Media.Model.Enums.AacProfiles.AacProfileErlc
-  fullName: Emby.Media.Model.Enums.AacProfiles.AacProfileErlc
-  nameWithType: AacProfiles.AacProfileErlc
-- uid: Emby.Media.Model.Enums.AacProfiles.AacProfileHe
-  name: AacProfileHe
-  href: reference/pluginapi/Emby.Media.Model.Enums.AacProfiles.html#Emby_Media_Model_Enums_AacProfiles_AacProfileHe
-  commentId: F:Emby.Media.Model.Enums.AacProfiles.AacProfileHe
-  fullName: Emby.Media.Model.Enums.AacProfiles.AacProfileHe
-  nameWithType: AacProfiles.AacProfileHe
-- uid: Emby.Media.Model.Enums.AacProfiles.AacProfileHeps
-  name: AacProfileHeps
-  href: reference/pluginapi/Emby.Media.Model.Enums.AacProfiles.html#Emby_Media_Model_Enums_AacProfiles_AacProfileHeps
-  commentId: F:Emby.Media.Model.Enums.AacProfiles.AacProfileHeps
-  fullName: Emby.Media.Model.Enums.AacProfiles.AacProfileHeps
-  nameWithType: AacProfiles.AacProfileHeps
-- uid: Emby.Media.Model.Enums.AacProfiles.AacProfileHeV2
-  name: AacProfileHeV2
-  href: reference/pluginapi/Emby.Media.Model.Enums.AacProfiles.html#Emby_Media_Model_Enums_AacProfiles_AacProfileHeV2
-  commentId: F:Emby.Media.Model.Enums.AacProfiles.AacProfileHeV2
-  fullName: Emby.Media.Model.Enums.AacProfiles.AacProfileHeV2
-  nameWithType: AacProfiles.AacProfileHeV2
-- uid: Emby.Media.Model.Enums.AacProfiles.AacProfileLc
-  name: AacProfileLc
-  href: reference/pluginapi/Emby.Media.Model.Enums.AacProfiles.html#Emby_Media_Model_Enums_AacProfiles_AacProfileLc
-  commentId: F:Emby.Media.Model.Enums.AacProfiles.AacProfileLc
-  fullName: Emby.Media.Model.Enums.AacProfiles.AacProfileLc
-  nameWithType: AacProfiles.AacProfileLc
-- uid: Emby.Media.Model.Enums.AacProfiles.AacProfileLd
-  name: AacProfileLd
-  href: reference/pluginapi/Emby.Media.Model.Enums.AacProfiles.html#Emby_Media_Model_Enums_AacProfiles_AacProfileLd
-  commentId: F:Emby.Media.Model.Enums.AacProfiles.AacProfileLd
-  fullName: Emby.Media.Model.Enums.AacProfiles.AacProfileLd
-  nameWithType: AacProfiles.AacProfileLd
-- uid: Emby.Media.Model.Enums.AacProfiles.AacProfileLtp
-  name: AacProfileLtp
-  href: reference/pluginapi/Emby.Media.Model.Enums.AacProfiles.html#Emby_Media_Model_Enums_AacProfiles_AacProfileLtp
-  commentId: F:Emby.Media.Model.Enums.AacProfiles.AacProfileLtp
-  fullName: Emby.Media.Model.Enums.AacProfiles.AacProfileLtp
-  nameWithType: AacProfiles.AacProfileLtp
-- uid: Emby.Media.Model.Enums.AacProfiles.AacProfileMain
-  name: AacProfileMain
-  href: reference/pluginapi/Emby.Media.Model.Enums.AacProfiles.html#Emby_Media_Model_Enums_AacProfiles_AacProfileMain
-  commentId: F:Emby.Media.Model.Enums.AacProfiles.AacProfileMain
-  fullName: Emby.Media.Model.Enums.AacProfiles.AacProfileMain
-  nameWithType: AacProfiles.AacProfileMain
-- uid: Emby.Media.Model.Enums.AacProfiles.AacProfileScalable
-  name: AacProfileScalable
-  href: reference/pluginapi/Emby.Media.Model.Enums.AacProfiles.html#Emby_Media_Model_Enums_AacProfiles_AacProfileScalable
-  commentId: F:Emby.Media.Model.Enums.AacProfiles.AacProfileScalable
-  fullName: Emby.Media.Model.Enums.AacProfiles.AacProfileScalable
-  nameWithType: AacProfiles.AacProfileScalable
-- uid: Emby.Media.Model.Enums.AacProfiles.AacProfileSsr
-  name: AacProfileSsr
-  href: reference/pluginapi/Emby.Media.Model.Enums.AacProfiles.html#Emby_Media_Model_Enums_AacProfiles_AacProfileSsr
-  commentId: F:Emby.Media.Model.Enums.AacProfiles.AacProfileSsr
-  fullName: Emby.Media.Model.Enums.AacProfiles.AacProfileSsr
-  nameWithType: AacProfiles.AacProfileSsr
-- uid: Emby.Media.Model.Enums.AacProfiles.AacProfileUsac
-  name: AacProfileUsac
-  href: reference/pluginapi/Emby.Media.Model.Enums.AacProfiles.html#Emby_Media_Model_Enums_AacProfiles_AacProfileUsac
-  commentId: F:Emby.Media.Model.Enums.AacProfiles.AacProfileUsac
-  fullName: Emby.Media.Model.Enums.AacProfiles.AacProfileUsac
-  nameWithType: AacProfiles.AacProfileUsac
 - uid: Emby.Media.Model.Enums.ApvProfiles
   name: ApvProfiles
   href: reference/pluginapi/Emby.Media.Model.Enums.ApvProfiles.html
@@ -2386,24 +2248,6 @@ references:
   commentId: F:Emby.Media.Model.Enums.ApvProfiles.ApvProfile4444_12
   fullName: Emby.Media.Model.Enums.ApvProfiles.ApvProfile4444_12
   nameWithType: ApvProfiles.ApvProfile4444_12
-- uid: Emby.Media.Model.Enums.AribCaptionProfiles
-  name: AribCaptionProfiles
-  href: reference/pluginapi/Emby.Media.Model.Enums.AribCaptionProfiles.html
-  commentId: T:Emby.Media.Model.Enums.AribCaptionProfiles
-  fullName: Emby.Media.Model.Enums.AribCaptionProfiles
-  nameWithType: AribCaptionProfiles
-- uid: Emby.Media.Model.Enums.AribCaptionProfiles.AribCaptionProfileA
-  name: AribCaptionProfileA
-  href: reference/pluginapi/Emby.Media.Model.Enums.AribCaptionProfiles.html#Emby_Media_Model_Enums_AribCaptionProfiles_AribCaptionProfileA
-  commentId: F:Emby.Media.Model.Enums.AribCaptionProfiles.AribCaptionProfileA
-  fullName: Emby.Media.Model.Enums.AribCaptionProfiles.AribCaptionProfileA
-  nameWithType: AribCaptionProfiles.AribCaptionProfileA
-- uid: Emby.Media.Model.Enums.AribCaptionProfiles.AribCaptionProfileC
-  name: AribCaptionProfileC
-  href: reference/pluginapi/Emby.Media.Model.Enums.AribCaptionProfiles.html#Emby_Media_Model_Enums_AribCaptionProfiles_AribCaptionProfileC
-  commentId: F:Emby.Media.Model.Enums.AribCaptionProfiles.AribCaptionProfileC
-  fullName: Emby.Media.Model.Enums.AribCaptionProfiles.AribCaptionProfileC
-  nameWithType: AribCaptionProfiles.AribCaptionProfileC
 - uid: Emby.Media.Model.Enums.AttachmentTypes
   name: AttachmentTypes
   href: reference/pluginapi/Emby.Media.Model.Enums.AttachmentTypes.html
@@ -2428,6 +2272,132 @@ references:
   commentId: F:Emby.Media.Model.Enums.AttachmentTypes.Unknown
   fullName: Emby.Media.Model.Enums.AttachmentTypes.Unknown
   nameWithType: AttachmentTypes.Unknown
+- uid: Emby.Media.Model.Enums.AudioCodecProfiles
+  name: AudioCodecProfiles
+  href: reference/pluginapi/Emby.Media.Model.Enums.AudioCodecProfiles.html
+  commentId: T:Emby.Media.Model.Enums.AudioCodecProfiles
+  fullName: Emby.Media.Model.Enums.AudioCodecProfiles
+  nameWithType: AudioCodecProfiles
+- uid: Emby.Media.Model.Enums.AudioCodecProfiles.AacProfileEld
+  name: AacProfileEld
+  href: reference/pluginapi/Emby.Media.Model.Enums.AudioCodecProfiles.html#Emby_Media_Model_Enums_AudioCodecProfiles_AacProfileEld
+  commentId: F:Emby.Media.Model.Enums.AudioCodecProfiles.AacProfileEld
+  fullName: Emby.Media.Model.Enums.AudioCodecProfiles.AacProfileEld
+  nameWithType: AudioCodecProfiles.AacProfileEld
+- uid: Emby.Media.Model.Enums.AudioCodecProfiles.AacProfileHe
+  name: AacProfileHe
+  href: reference/pluginapi/Emby.Media.Model.Enums.AudioCodecProfiles.html#Emby_Media_Model_Enums_AudioCodecProfiles_AacProfileHe
+  commentId: F:Emby.Media.Model.Enums.AudioCodecProfiles.AacProfileHe
+  fullName: Emby.Media.Model.Enums.AudioCodecProfiles.AacProfileHe
+  nameWithType: AudioCodecProfiles.AacProfileHe
+- uid: Emby.Media.Model.Enums.AudioCodecProfiles.AacProfileHeV2
+  name: AacProfileHeV2
+  href: reference/pluginapi/Emby.Media.Model.Enums.AudioCodecProfiles.html#Emby_Media_Model_Enums_AudioCodecProfiles_AacProfileHeV2
+  commentId: F:Emby.Media.Model.Enums.AudioCodecProfiles.AacProfileHeV2
+  fullName: Emby.Media.Model.Enums.AudioCodecProfiles.AacProfileHeV2
+  nameWithType: AudioCodecProfiles.AacProfileHeV2
+- uid: Emby.Media.Model.Enums.AudioCodecProfiles.AacProfileLc
+  name: AacProfileLc
+  href: reference/pluginapi/Emby.Media.Model.Enums.AudioCodecProfiles.html#Emby_Media_Model_Enums_AudioCodecProfiles_AacProfileLc
+  commentId: F:Emby.Media.Model.Enums.AudioCodecProfiles.AacProfileLc
+  fullName: Emby.Media.Model.Enums.AudioCodecProfiles.AacProfileLc
+  nameWithType: AudioCodecProfiles.AacProfileLc
+- uid: Emby.Media.Model.Enums.AudioCodecProfiles.AacProfileLd
+  name: AacProfileLd
+  href: reference/pluginapi/Emby.Media.Model.Enums.AudioCodecProfiles.html#Emby_Media_Model_Enums_AudioCodecProfiles_AacProfileLd
+  commentId: F:Emby.Media.Model.Enums.AudioCodecProfiles.AacProfileLd
+  fullName: Emby.Media.Model.Enums.AudioCodecProfiles.AacProfileLd
+  nameWithType: AudioCodecProfiles.AacProfileLd
+- uid: Emby.Media.Model.Enums.AudioCodecProfiles.AacProfileLtp
+  name: AacProfileLtp
+  href: reference/pluginapi/Emby.Media.Model.Enums.AudioCodecProfiles.html#Emby_Media_Model_Enums_AudioCodecProfiles_AacProfileLtp
+  commentId: F:Emby.Media.Model.Enums.AudioCodecProfiles.AacProfileLtp
+  fullName: Emby.Media.Model.Enums.AudioCodecProfiles.AacProfileLtp
+  nameWithType: AudioCodecProfiles.AacProfileLtp
+- uid: Emby.Media.Model.Enums.AudioCodecProfiles.AacProfileMain
+  name: AacProfileMain
+  href: reference/pluginapi/Emby.Media.Model.Enums.AudioCodecProfiles.html#Emby_Media_Model_Enums_AudioCodecProfiles_AacProfileMain
+  commentId: F:Emby.Media.Model.Enums.AudioCodecProfiles.AacProfileMain
+  fullName: Emby.Media.Model.Enums.AudioCodecProfiles.AacProfileMain
+  nameWithType: AudioCodecProfiles.AacProfileMain
+- uid: Emby.Media.Model.Enums.AudioCodecProfiles.AacProfileSsr
+  name: AacProfileSsr
+  href: reference/pluginapi/Emby.Media.Model.Enums.AudioCodecProfiles.html#Emby_Media_Model_Enums_AudioCodecProfiles_AacProfileSsr
+  commentId: F:Emby.Media.Model.Enums.AudioCodecProfiles.AacProfileSsr
+  fullName: Emby.Media.Model.Enums.AudioCodecProfiles.AacProfileSsr
+  nameWithType: AudioCodecProfiles.AacProfileSsr
+- uid: Emby.Media.Model.Enums.AudioCodecProfiles.AacProfileUsac
+  name: AacProfileUsac
+  href: reference/pluginapi/Emby.Media.Model.Enums.AudioCodecProfiles.html#Emby_Media_Model_Enums_AudioCodecProfiles_AacProfileUsac
+  commentId: F:Emby.Media.Model.Enums.AudioCodecProfiles.AacProfileUsac
+  fullName: Emby.Media.Model.Enums.AudioCodecProfiles.AacProfileUsac
+  nameWithType: AudioCodecProfiles.AacProfileUsac
+- uid: Emby.Media.Model.Enums.AudioCodecProfiles.DtsProfileDts
+  name: DtsProfileDts
+  href: reference/pluginapi/Emby.Media.Model.Enums.AudioCodecProfiles.html#Emby_Media_Model_Enums_AudioCodecProfiles_DtsProfileDts
+  commentId: F:Emby.Media.Model.Enums.AudioCodecProfiles.DtsProfileDts
+  fullName: Emby.Media.Model.Enums.AudioCodecProfiles.DtsProfileDts
+  nameWithType: AudioCodecProfiles.DtsProfileDts
+- uid: Emby.Media.Model.Enums.AudioCodecProfiles.DtsProfileDts9624
+  name: DtsProfileDts9624
+  href: reference/pluginapi/Emby.Media.Model.Enums.AudioCodecProfiles.html#Emby_Media_Model_Enums_AudioCodecProfiles_DtsProfileDts9624
+  commentId: F:Emby.Media.Model.Enums.AudioCodecProfiles.DtsProfileDts9624
+  fullName: Emby.Media.Model.Enums.AudioCodecProfiles.DtsProfileDts9624
+  nameWithType: AudioCodecProfiles.DtsProfileDts9624
+- uid: Emby.Media.Model.Enums.AudioCodecProfiles.DtsProfileDtsEs
+  name: DtsProfileDtsEs
+  href: reference/pluginapi/Emby.Media.Model.Enums.AudioCodecProfiles.html#Emby_Media_Model_Enums_AudioCodecProfiles_DtsProfileDtsEs
+  commentId: F:Emby.Media.Model.Enums.AudioCodecProfiles.DtsProfileDtsEs
+  fullName: Emby.Media.Model.Enums.AudioCodecProfiles.DtsProfileDtsEs
+  nameWithType: AudioCodecProfiles.DtsProfileDtsEs
+- uid: Emby.Media.Model.Enums.AudioCodecProfiles.DtsProfileDtsExpress
+  name: DtsProfileDtsExpress
+  href: reference/pluginapi/Emby.Media.Model.Enums.AudioCodecProfiles.html#Emby_Media_Model_Enums_AudioCodecProfiles_DtsProfileDtsExpress
+  commentId: F:Emby.Media.Model.Enums.AudioCodecProfiles.DtsProfileDtsExpress
+  fullName: Emby.Media.Model.Enums.AudioCodecProfiles.DtsProfileDtsExpress
+  nameWithType: AudioCodecProfiles.DtsProfileDtsExpress
+- uid: Emby.Media.Model.Enums.AudioCodecProfiles.DtsProfileDtsHdHra
+  name: DtsProfileDtsHdHra
+  href: reference/pluginapi/Emby.Media.Model.Enums.AudioCodecProfiles.html#Emby_Media_Model_Enums_AudioCodecProfiles_DtsProfileDtsHdHra
+  commentId: F:Emby.Media.Model.Enums.AudioCodecProfiles.DtsProfileDtsHdHra
+  fullName: Emby.Media.Model.Enums.AudioCodecProfiles.DtsProfileDtsHdHra
+  nameWithType: AudioCodecProfiles.DtsProfileDtsHdHra
+- uid: Emby.Media.Model.Enums.AudioCodecProfiles.DtsProfileDtsHdMa
+  name: DtsProfileDtsHdMa
+  href: reference/pluginapi/Emby.Media.Model.Enums.AudioCodecProfiles.html#Emby_Media_Model_Enums_AudioCodecProfiles_DtsProfileDtsHdMa
+  commentId: F:Emby.Media.Model.Enums.AudioCodecProfiles.DtsProfileDtsHdMa
+  fullName: Emby.Media.Model.Enums.AudioCodecProfiles.DtsProfileDtsHdMa
+  nameWithType: AudioCodecProfiles.DtsProfileDtsHdMa
+- uid: Emby.Media.Model.Enums.AudioCodecProfiles.DtsProfileDtsHdMaX
+  name: DtsProfileDtsHdMaX
+  href: reference/pluginapi/Emby.Media.Model.Enums.AudioCodecProfiles.html#Emby_Media_Model_Enums_AudioCodecProfiles_DtsProfileDtsHdMaX
+  commentId: F:Emby.Media.Model.Enums.AudioCodecProfiles.DtsProfileDtsHdMaX
+  fullName: Emby.Media.Model.Enums.AudioCodecProfiles.DtsProfileDtsHdMaX
+  nameWithType: AudioCodecProfiles.DtsProfileDtsHdMaX
+- uid: Emby.Media.Model.Enums.AudioCodecProfiles.DtsProfileDtsHdMaXImax
+  name: DtsProfileDtsHdMaXImax
+  href: reference/pluginapi/Emby.Media.Model.Enums.AudioCodecProfiles.html#Emby_Media_Model_Enums_AudioCodecProfiles_DtsProfileDtsHdMaXImax
+  commentId: F:Emby.Media.Model.Enums.AudioCodecProfiles.DtsProfileDtsHdMaXImax
+  fullName: Emby.Media.Model.Enums.AudioCodecProfiles.DtsProfileDtsHdMaXImax
+  nameWithType: AudioCodecProfiles.DtsProfileDtsHdMaXImax
+- uid: Emby.Media.Model.Enums.AudioCodecProfiles.Eac3ProfileDdpAtmos
+  name: Eac3ProfileDdpAtmos
+  href: reference/pluginapi/Emby.Media.Model.Enums.AudioCodecProfiles.html#Emby_Media_Model_Enums_AudioCodecProfiles_Eac3ProfileDdpAtmos
+  commentId: F:Emby.Media.Model.Enums.AudioCodecProfiles.Eac3ProfileDdpAtmos
+  fullName: Emby.Media.Model.Enums.AudioCodecProfiles.Eac3ProfileDdpAtmos
+  nameWithType: AudioCodecProfiles.Eac3ProfileDdpAtmos
+- uid: Emby.Media.Model.Enums.AudioCodecProfiles.SbcProfileMsbc
+  name: SbcProfileMsbc
+  href: reference/pluginapi/Emby.Media.Model.Enums.AudioCodecProfiles.html#Emby_Media_Model_Enums_AudioCodecProfiles_SbcProfileMsbc
+  commentId: F:Emby.Media.Model.Enums.AudioCodecProfiles.SbcProfileMsbc
+  fullName: Emby.Media.Model.Enums.AudioCodecProfiles.SbcProfileMsbc
+  nameWithType: AudioCodecProfiles.SbcProfileMsbc
+- uid: Emby.Media.Model.Enums.AudioCodecProfiles.TrueHdProfileAtmos
+  name: TrueHdProfileAtmos
+  href: reference/pluginapi/Emby.Media.Model.Enums.AudioCodecProfiles.html#Emby_Media_Model_Enums_AudioCodecProfiles_TrueHdProfileAtmos
+  commentId: F:Emby.Media.Model.Enums.AudioCodecProfiles.TrueHdProfileAtmos
+  fullName: Emby.Media.Model.Enums.AudioCodecProfiles.TrueHdProfileAtmos
+  nameWithType: AudioCodecProfiles.TrueHdProfileAtmos
 - uid: Emby.Media.Model.Enums.AudioMediaTypes
   name: AudioMediaTypes
   href: reference/pluginapi/Emby.Media.Model.Enums.AudioMediaTypes.html
@@ -5980,72 +5950,6 @@ references:
   commentId: F:Emby.Media.Model.Enums.DnxhdProfiles.DnxhdProfileDnxhrSq
   fullName: Emby.Media.Model.Enums.DnxhdProfiles.DnxhdProfileDnxhrSq
   nameWithType: DnxhdProfiles.DnxhdProfileDnxhrSq
-- uid: Emby.Media.Model.Enums.DtsProfiles
-  name: DtsProfiles
-  href: reference/pluginapi/Emby.Media.Model.Enums.DtsProfiles.html
-  commentId: T:Emby.Media.Model.Enums.DtsProfiles
-  fullName: Emby.Media.Model.Enums.DtsProfiles
-  nameWithType: DtsProfiles
-- uid: Emby.Media.Model.Enums.DtsProfiles.DtsProfileDts
-  name: DtsProfileDts
-  href: reference/pluginapi/Emby.Media.Model.Enums.DtsProfiles.html#Emby_Media_Model_Enums_DtsProfiles_DtsProfileDts
-  commentId: F:Emby.Media.Model.Enums.DtsProfiles.DtsProfileDts
-  fullName: Emby.Media.Model.Enums.DtsProfiles.DtsProfileDts
-  nameWithType: DtsProfiles.DtsProfileDts
-- uid: Emby.Media.Model.Enums.DtsProfiles.DtsProfileDts9624
-  name: DtsProfileDts9624
-  href: reference/pluginapi/Emby.Media.Model.Enums.DtsProfiles.html#Emby_Media_Model_Enums_DtsProfiles_DtsProfileDts9624
-  commentId: F:Emby.Media.Model.Enums.DtsProfiles.DtsProfileDts9624
-  fullName: Emby.Media.Model.Enums.DtsProfiles.DtsProfileDts9624
-  nameWithType: DtsProfiles.DtsProfileDts9624
-- uid: Emby.Media.Model.Enums.DtsProfiles.DtsProfileDtsEs
-  name: DtsProfileDtsEs
-  href: reference/pluginapi/Emby.Media.Model.Enums.DtsProfiles.html#Emby_Media_Model_Enums_DtsProfiles_DtsProfileDtsEs
-  commentId: F:Emby.Media.Model.Enums.DtsProfiles.DtsProfileDtsEs
-  fullName: Emby.Media.Model.Enums.DtsProfiles.DtsProfileDtsEs
-  nameWithType: DtsProfiles.DtsProfileDtsEs
-- uid: Emby.Media.Model.Enums.DtsProfiles.DtsProfileDtsExpress
-  name: DtsProfileDtsExpress
-  href: reference/pluginapi/Emby.Media.Model.Enums.DtsProfiles.html#Emby_Media_Model_Enums_DtsProfiles_DtsProfileDtsExpress
-  commentId: F:Emby.Media.Model.Enums.DtsProfiles.DtsProfileDtsExpress
-  fullName: Emby.Media.Model.Enums.DtsProfiles.DtsProfileDtsExpress
-  nameWithType: DtsProfiles.DtsProfileDtsExpress
-- uid: Emby.Media.Model.Enums.DtsProfiles.DtsProfileDtsHdHra
-  name: DtsProfileDtsHdHra
-  href: reference/pluginapi/Emby.Media.Model.Enums.DtsProfiles.html#Emby_Media_Model_Enums_DtsProfiles_DtsProfileDtsHdHra
-  commentId: F:Emby.Media.Model.Enums.DtsProfiles.DtsProfileDtsHdHra
-  fullName: Emby.Media.Model.Enums.DtsProfiles.DtsProfileDtsHdHra
-  nameWithType: DtsProfiles.DtsProfileDtsHdHra
-- uid: Emby.Media.Model.Enums.DtsProfiles.DtsProfileDtsHdMa
-  name: DtsProfileDtsHdMa
-  href: reference/pluginapi/Emby.Media.Model.Enums.DtsProfiles.html#Emby_Media_Model_Enums_DtsProfiles_DtsProfileDtsHdMa
-  commentId: F:Emby.Media.Model.Enums.DtsProfiles.DtsProfileDtsHdMa
-  fullName: Emby.Media.Model.Enums.DtsProfiles.DtsProfileDtsHdMa
-  nameWithType: DtsProfiles.DtsProfileDtsHdMa
-- uid: Emby.Media.Model.Enums.DtsProfiles.DtsProfileDtsHdMaX
-  name: DtsProfileDtsHdMaX
-  href: reference/pluginapi/Emby.Media.Model.Enums.DtsProfiles.html#Emby_Media_Model_Enums_DtsProfiles_DtsProfileDtsHdMaX
-  commentId: F:Emby.Media.Model.Enums.DtsProfiles.DtsProfileDtsHdMaX
-  fullName: Emby.Media.Model.Enums.DtsProfiles.DtsProfileDtsHdMaX
-  nameWithType: DtsProfiles.DtsProfileDtsHdMaX
-- uid: Emby.Media.Model.Enums.DtsProfiles.DtsProfileDtsHdMaXImax
-  name: DtsProfileDtsHdMaXImax
-  href: reference/pluginapi/Emby.Media.Model.Enums.DtsProfiles.html#Emby_Media_Model_Enums_DtsProfiles_DtsProfileDtsHdMaXImax
-  commentId: F:Emby.Media.Model.Enums.DtsProfiles.DtsProfileDtsHdMaXImax
-  fullName: Emby.Media.Model.Enums.DtsProfiles.DtsProfileDtsHdMaXImax
-  nameWithType: DtsProfiles.DtsProfileDtsHdMaXImax
-- uid: Emby.Media.Model.Enums.Eac3Profiles
-  name: Eac3Profiles
-  href: reference/pluginapi/Emby.Media.Model.Enums.Eac3Profiles.html
-  commentId: T:Emby.Media.Model.Enums.Eac3Profiles
-  fullName: Emby.Media.Model.Enums.Eac3Profiles
-  nameWithType: Eac3Profiles
-- uid: Emby.Media.Model.Enums.Eac3Profiles.Eac3ProfileDdpAtmos
-  name: Eac3ProfileDdpAtmos
-  href: reference/pluginapi/Emby.Media.Model.Enums.Eac3Profiles.html#Emby_Media_Model_Enums_Eac3Profiles_Eac3ProfileDdpAtmos
-  commentId: F:Emby.Media.Model.Enums.Eac3Profiles.Eac3ProfileDdpAtmos
-  fullName: Emby.Media.Model.Enums.Eac3Profiles.Eac3ProfileDdpAtmos
-  nameWithType: Eac3Profiles.Eac3ProfileDdpAtmos
 - uid: Emby.Media.Model.Enums.Endian
   name: Endian
   href: reference/pluginapi/Emby.Media.Model.Enums.Endian.html
@@ -7510,18 +7414,6 @@ references:
   commentId: F:Emby.Media.Model.Enums.SubtitleMediaTypes.xsub
   fullName: Emby.Media.Model.Enums.SubtitleMediaTypes.xsub
   nameWithType: SubtitleMediaTypes.xsub
-- uid: Emby.Media.Model.Enums.TrueHdProfiles
-  name: TrueHdProfiles
-  href: reference/pluginapi/Emby.Media.Model.Enums.TrueHdProfiles.html
-  commentId: T:Emby.Media.Model.Enums.TrueHdProfiles
-  fullName: Emby.Media.Model.Enums.TrueHdProfiles
-  nameWithType: TrueHdProfiles
-- uid: Emby.Media.Model.Enums.TrueHdProfiles.TrueHdProfileAtmos
-  name: TrueHdProfileAtmos
-  href: reference/pluginapi/Emby.Media.Model.Enums.TrueHdProfiles.html#Emby_Media_Model_Enums_TrueHdProfiles_TrueHdProfileAtmos
-  commentId: F:Emby.Media.Model.Enums.TrueHdProfiles.TrueHdProfileAtmos
-  fullName: Emby.Media.Model.Enums.TrueHdProfiles.TrueHdProfileAtmos
-  nameWithType: TrueHdProfiles.TrueHdProfileAtmos
 - uid: Emby.Media.Model.Enums.Vc1Levels
   name: Vc1Levels
   href: reference/pluginapi/Emby.Media.Model.Enums.Vc1Levels.html
@@ -11161,6 +11053,12 @@ references:
   commentId: P:Emby.Media.Model.Streams.AudioStream.AudioCodec
   fullName: Emby.Media.Model.Streams.AudioStream.AudioCodec
   nameWithType: AudioStream.AudioCodec
+- uid: Emby.Media.Model.Streams.AudioStream.AudioProfile
+  name: AudioProfile
+  href: reference/pluginapi/Emby.Media.Model.Streams.AudioStream.html#Emby_Media_Model_Streams_AudioStream_AudioProfile
+  commentId: P:Emby.Media.Model.Streams.AudioStream.AudioProfile
+  fullName: Emby.Media.Model.Streams.AudioStream.AudioProfile
+  nameWithType: AudioStream.AudioProfile
 - uid: Emby.Media.Model.Streams.AudioStream.BitRate
   name: BitRate
   href: reference/pluginapi/Emby.Media.Model.Streams.AudioStream.html#Emby_Media_Model_Streams_AudioStream_BitRate
@@ -11635,6 +11533,12 @@ references:
   commentId: P:Emby.Media.Model.Streams.VideoStream.ColorTransfer
   fullName: Emby.Media.Model.Streams.VideoStream.ColorTransfer
   nameWithType: VideoStream.ColorTransfer
+- uid: Emby.Media.Model.Streams.VideoStream.DolbyVisionLevel
+  name: DolbyVisionLevel
+  href: reference/pluginapi/Emby.Media.Model.Streams.VideoStream.html#Emby_Media_Model_Streams_VideoStream_DolbyVisionLevel
+  commentId: P:Emby.Media.Model.Streams.VideoStream.DolbyVisionLevel
+  fullName: Emby.Media.Model.Streams.VideoStream.DolbyVisionLevel
+  nameWithType: VideoStream.DolbyVisionLevel
 - uid: Emby.Media.Model.Streams.VideoStream.ExtendedVideoSubtype
   name: ExtendedVideoSubtype
   href: reference/pluginapi/Emby.Media.Model.Streams.VideoStream.html#Emby_Media_Model_Streams_VideoStream_ExtendedVideoSubtype
@@ -37479,6 +37383,18 @@ references:
   commentId: P:MediaBrowser.Common.Net.HttpRequestOptions.Progress
   fullName: MediaBrowser.Common.Net.HttpRequestOptions.Progress
   nameWithType: HttpRequestOptions.Progress
+- uid: MediaBrowser.Common.Net.HttpRequestOptions.RateLimitRequests
+  name: RateLimitRequests
+  href: reference/pluginapi/MediaBrowser.Common.Net.HttpRequestOptions.html#MediaBrowser_Common_Net_HttpRequestOptions_RateLimitRequests
+  commentId: P:MediaBrowser.Common.Net.HttpRequestOptions.RateLimitRequests
+  fullName: MediaBrowser.Common.Net.HttpRequestOptions.RateLimitRequests
+  nameWithType: HttpRequestOptions.RateLimitRequests
+- uid: MediaBrowser.Common.Net.HttpRequestOptions.RateLimitWindow
+  name: RateLimitWindow
+  href: reference/pluginapi/MediaBrowser.Common.Net.HttpRequestOptions.html#MediaBrowser_Common_Net_HttpRequestOptions_RateLimitWindow
+  commentId: P:MediaBrowser.Common.Net.HttpRequestOptions.RateLimitWindow
+  fullName: MediaBrowser.Common.Net.HttpRequestOptions.RateLimitWindow
+  nameWithType: HttpRequestOptions.RateLimitWindow
 - uid: MediaBrowser.Common.Net.HttpRequestOptions.Referer
   name: Referer
   href: reference/pluginapi/MediaBrowser.Common.Net.HttpRequestOptions.html#MediaBrowser_Common_Net_HttpRequestOptions_Referer
@@ -38354,6 +38270,12 @@ references:
   commentId: P:MediaBrowser.Common.Updates.GithubUpdater.Asset.created_at
   fullName: MediaBrowser.Common.Updates.GithubUpdater.Asset.created_at
   nameWithType: GithubUpdater.Asset.created_at
+- uid: MediaBrowser.Common.Updates.GithubUpdater.Asset.digest
+  name: digest
+  href: reference/pluginapi/MediaBrowser.Common.Updates.GithubUpdater.Asset.html#MediaBrowser_Common_Updates_GithubUpdater_Asset_digest
+  commentId: P:MediaBrowser.Common.Updates.GithubUpdater.Asset.digest
+  fullName: MediaBrowser.Common.Updates.GithubUpdater.Asset.digest
+  nameWithType: GithubUpdater.Asset.digest
 - uid: MediaBrowser.Common.Updates.GithubUpdater.Asset.download_count
   name: download_count
   href: reference/pluginapi/MediaBrowser.Common.Updates.GithubUpdater.Asset.html#MediaBrowser_Common_Updates_GithubUpdater_Asset_download_count
@@ -39269,6 +39191,27 @@ references:
   commentId: P:MediaBrowser.Controller.Api.BaseApiService.UserManager
   fullName: MediaBrowser.Controller.Api.BaseApiService.UserManager
   nameWithType: BaseApiService.UserManager
+- uid: MediaBrowser.Controller.Api.BaseContentService
+  name: BaseContentService
+  href: reference/pluginapi/MediaBrowser.Controller.Api.BaseContentService.html
+  commentId: T:MediaBrowser.Controller.Api.BaseContentService
+  fullName: MediaBrowser.Controller.Api.BaseContentService
+  nameWithType: BaseContentService
+- uid: MediaBrowser.Controller.Api.BaseContentService.GetResumeItems(MediaBrowser.Controller.Api.BaseItemsRequest,System.Int64[],System.String[],System.Boolean,MediaBrowser.Controller.Entities.User,MediaBrowser.Controller.Dto.DtoOptions,MediaBrowser.Model.Data.IDataContext,System.Threading.CancellationToken)
+  name: GetResumeItems(BaseItemsRequest, Int64[], String[], Boolean, User, DtoOptions, IDataContext, CancellationToken)
+  href: reference/pluginapi/MediaBrowser.Controller.Api.BaseContentService.html#MediaBrowser_Controller_Api_BaseContentService_GetResumeItems_MediaBrowser_Controller_Api_BaseItemsRequest_System_Int64___System_String___System_Boolean_MediaBrowser_Controller_Entities_User_MediaBrowser_Controller_Dto_DtoOptions_MediaBrowser_Model_Data_IDataContext_System_Threading_CancellationToken_
+  commentId: M:MediaBrowser.Controller.Api.BaseContentService.GetResumeItems(MediaBrowser.Controller.Api.BaseItemsRequest,System.Int64[],System.String[],System.Boolean,MediaBrowser.Controller.Entities.User,MediaBrowser.Controller.Dto.DtoOptions,MediaBrowser.Model.Data.IDataContext,System.Threading.CancellationToken)
+  name.vb: GetResumeItems(BaseItemsRequest, Int64(), String(), Boolean, User, DtoOptions, IDataContext, CancellationToken)
+  fullName: MediaBrowser.Controller.Api.BaseContentService.GetResumeItems(MediaBrowser.Controller.Api.BaseItemsRequest, System.Int64[], System.String[], System.Boolean, MediaBrowser.Controller.Entities.User, MediaBrowser.Controller.Dto.DtoOptions, MediaBrowser.Model.Data.IDataContext, System.Threading.CancellationToken)
+  fullName.vb: MediaBrowser.Controller.Api.BaseContentService.GetResumeItems(MediaBrowser.Controller.Api.BaseItemsRequest, System.Int64(), System.String(), System.Boolean, MediaBrowser.Controller.Entities.User, MediaBrowser.Controller.Dto.DtoOptions, MediaBrowser.Model.Data.IDataContext, System.Threading.CancellationToken)
+  nameWithType: BaseContentService.GetResumeItems(BaseItemsRequest, Int64[], String[], Boolean, User, DtoOptions, IDataContext, CancellationToken)
+  nameWithType.vb: BaseContentService.GetResumeItems(BaseItemsRequest, Int64(), String(), Boolean, User, DtoOptions, IDataContext, CancellationToken)
+- uid: MediaBrowser.Controller.Api.BaseContentService.GetUserViewQuery(MediaBrowser.Controller.Entities.User,MediaBrowser.Model.Entities.ContentSection,MediaBrowser.Model.Data.IDataContext,System.Threading.CancellationToken)
+  name: GetUserViewQuery(User, ContentSection, IDataContext, CancellationToken)
+  href: reference/pluginapi/MediaBrowser.Controller.Api.BaseContentService.html#MediaBrowser_Controller_Api_BaseContentService_GetUserViewQuery_MediaBrowser_Controller_Entities_User_MediaBrowser_Model_Entities_ContentSection_MediaBrowser_Model_Data_IDataContext_System_Threading_CancellationToken_
+  commentId: M:MediaBrowser.Controller.Api.BaseContentService.GetUserViewQuery(MediaBrowser.Controller.Entities.User,MediaBrowser.Model.Entities.ContentSection,MediaBrowser.Model.Data.IDataContext,System.Threading.CancellationToken)
+  fullName: MediaBrowser.Controller.Api.BaseContentService.GetUserViewQuery(MediaBrowser.Controller.Entities.User, MediaBrowser.Model.Entities.ContentSection, MediaBrowser.Model.Data.IDataContext, System.Threading.CancellationToken)
+  nameWithType: BaseContentService.GetUserViewQuery(User, ContentSection, IDataContext, CancellationToken)
 - uid: MediaBrowser.Controller.Api.BaseItemsRequest
   name: BaseItemsRequest
   href: reference/pluginapi/MediaBrowser.Controller.Api.BaseItemsRequest.html
@@ -41666,12 +41609,6 @@ references:
   commentId: P:MediaBrowser.Controller.Channels.InternalChannelItemQuery.FolderId
   fullName: MediaBrowser.Controller.Channels.InternalChannelItemQuery.FolderId
   nameWithType: InternalChannelItemQuery.FolderId
-- uid: MediaBrowser.Controller.Channels.InternalChannelItemQuery.Limit
-  name: Limit
-  href: reference/pluginapi/MediaBrowser.Controller.Channels.InternalChannelItemQuery.html#MediaBrowser_Controller_Channels_InternalChannelItemQuery_Limit
-  commentId: P:MediaBrowser.Controller.Channels.InternalChannelItemQuery.Limit
-  fullName: MediaBrowser.Controller.Channels.InternalChannelItemQuery.Limit
-  nameWithType: InternalChannelItemQuery.Limit
 - uid: MediaBrowser.Controller.Channels.InternalChannelItemQuery.SortBy
   name: SortBy
   href: reference/pluginapi/MediaBrowser.Controller.Channels.InternalChannelItemQuery.html#MediaBrowser_Controller_Channels_InternalChannelItemQuery_SortBy
@@ -41684,12 +41621,6 @@ references:
   commentId: P:MediaBrowser.Controller.Channels.InternalChannelItemQuery.SortDescending
   fullName: MediaBrowser.Controller.Channels.InternalChannelItemQuery.SortDescending
   nameWithType: InternalChannelItemQuery.SortDescending
-- uid: MediaBrowser.Controller.Channels.InternalChannelItemQuery.StartIndex
-  name: StartIndex
-  href: reference/pluginapi/MediaBrowser.Controller.Channels.InternalChannelItemQuery.html#MediaBrowser_Controller_Channels_InternalChannelItemQuery_StartIndex
-  commentId: P:MediaBrowser.Controller.Channels.InternalChannelItemQuery.StartIndex
-  fullName: MediaBrowser.Controller.Channels.InternalChannelItemQuery.StartIndex
-  nameWithType: InternalChannelItemQuery.StartIndex
 - uid: MediaBrowser.Controller.Channels.InternalChannelItemQuery.UserId
   name: UserId
   href: reference/pluginapi/MediaBrowser.Controller.Channels.InternalChannelItemQuery.html#MediaBrowser_Controller_Channels_InternalChannelItemQuery_UserId
@@ -49006,12 +48937,6 @@ references:
   commentId: P:MediaBrowser.Controller.Entities.InternalItemsQuery.ItemLinkLevel
   fullName: MediaBrowser.Controller.Entities.InternalItemsQuery.ItemLinkLevel
   nameWithType: InternalItemsQuery.ItemLinkLevel
-- uid: MediaBrowser.Controller.Entities.InternalItemsQuery.Limit
-  name: Limit
-  href: reference/pluginapi/MediaBrowser.Controller.Entities.InternalItemsQuery.html#MediaBrowser_Controller_Entities_InternalItemsQuery_Limit
-  commentId: P:MediaBrowser.Controller.Entities.InternalItemsQuery.Limit
-  fullName: MediaBrowser.Controller.Entities.InternalItemsQuery.Limit
-  nameWithType: InternalItemsQuery.Limit
 - uid: MediaBrowser.Controller.Entities.InternalItemsQuery.ListIds
   name: ListIds
   href: reference/pluginapi/MediaBrowser.Controller.Entities.InternalItemsQuery.html#MediaBrowser_Controller_Entities_InternalItemsQuery_ListIds
@@ -49492,12 +49417,6 @@ references:
   commentId: P:MediaBrowser.Controller.Entities.InternalItemsQuery.SortParentIndexNumberOrAlbumWithPresentationUniqueKey
   fullName: MediaBrowser.Controller.Entities.InternalItemsQuery.SortParentIndexNumberOrAlbumWithPresentationUniqueKey
   nameWithType: InternalItemsQuery.SortParentIndexNumberOrAlbumWithPresentationUniqueKey
-- uid: MediaBrowser.Controller.Entities.InternalItemsQuery.StartIndex
-  name: StartIndex
-  href: reference/pluginapi/MediaBrowser.Controller.Entities.InternalItemsQuery.html#MediaBrowser_Controller_Entities_InternalItemsQuery_StartIndex
-  commentId: P:MediaBrowser.Controller.Entities.InternalItemsQuery.StartIndex
-  fullName: MediaBrowser.Controller.Entities.InternalItemsQuery.StartIndex
-  nameWithType: InternalItemsQuery.StartIndex
 - uid: MediaBrowser.Controller.Entities.InternalItemsQuery.StartItem
   name: StartItem
   href: reference/pluginapi/MediaBrowser.Controller.Entities.InternalItemsQuery.html#MediaBrowser_Controller_Entities_InternalItemsQuery_StartItem
@@ -53101,6 +53020,12 @@ references:
   commentId: M:MediaBrowser.Controller.Library.ILibraryManager.GetItemPeople(MediaBrowser.Controller.Entities.InternalPeopleQuery)
   fullName: MediaBrowser.Controller.Library.ILibraryManager.GetItemPeople(MediaBrowser.Controller.Entities.InternalPeopleQuery)
   nameWithType: ILibraryManager.GetItemPeople(InternalPeopleQuery)
+- uid: MediaBrowser.Controller.Library.ILibraryManager.GetItems(MediaBrowser.Controller.Entities.User,MediaBrowser.Controller.Api.BaseItemsRequest,MediaBrowser.Controller.Dto.DtoOptions,MediaBrowser.Model.Entities.ContentSection,MediaBrowser.Model.Data.IDataContext,System.Threading.CancellationToken)
+  name: GetItems(User, BaseItemsRequest, DtoOptions, ContentSection, IDataContext, CancellationToken)
+  href: reference/pluginapi/MediaBrowser.Controller.Library.ILibraryManager.html#MediaBrowser_Controller_Library_ILibraryManager_GetItems_MediaBrowser_Controller_Entities_User_MediaBrowser_Controller_Api_BaseItemsRequest_MediaBrowser_Controller_Dto_DtoOptions_MediaBrowser_Model_Entities_ContentSection_MediaBrowser_Model_Data_IDataContext_System_Threading_CancellationToken_
+  commentId: M:MediaBrowser.Controller.Library.ILibraryManager.GetItems(MediaBrowser.Controller.Entities.User,MediaBrowser.Controller.Api.BaseItemsRequest,MediaBrowser.Controller.Dto.DtoOptions,MediaBrowser.Model.Entities.ContentSection,MediaBrowser.Model.Data.IDataContext,System.Threading.CancellationToken)
+  fullName: MediaBrowser.Controller.Library.ILibraryManager.GetItems(MediaBrowser.Controller.Entities.User, MediaBrowser.Controller.Api.BaseItemsRequest, MediaBrowser.Controller.Dto.DtoOptions, MediaBrowser.Model.Entities.ContentSection, MediaBrowser.Model.Data.IDataContext, System.Threading.CancellationToken)
+  nameWithType: ILibraryManager.GetItems(User, BaseItemsRequest, DtoOptions, ContentSection, IDataContext, CancellationToken)
 - uid: MediaBrowser.Controller.Library.ILibraryManager.GetItemsResult(MediaBrowser.Controller.Entities.InternalItemsQuery)
   name: GetItemsResult(InternalItemsQuery)
   href: reference/pluginapi/MediaBrowser.Controller.Library.ILibraryManager.html#MediaBrowser_Controller_Library_ILibraryManager_GetItemsResult_MediaBrowser_Controller_Entities_InternalItemsQuery_
@@ -58837,6 +58762,12 @@ references:
   fullName.vb: MediaBrowser.Controller.MediaEncoding.HlsHelper.GetCodecsValue(System.String, System.String, System.Nullable(Of System.Double), System.String, System.String, System.Boolean)
   nameWithType: HlsHelper.GetCodecsValue(String, String, Nullable<Double>, String, String, Boolean)
   nameWithType.vb: HlsHelper.GetCodecsValue(String, String, Nullable(Of Double), String, String, Boolean)
+- uid: MediaBrowser.Controller.MediaEncoding.HlsHelper.GetFmp4VideoCodecTag(System.String,MediaBrowser.Model.Entities.ExtendedVideoTypes,MediaBrowser.Model.Entities.ExtendedVideoSubTypes)
+  name: GetFmp4VideoCodecTag(String, ExtendedVideoTypes, ExtendedVideoSubTypes)
+  href: reference/pluginapi/MediaBrowser.Controller.MediaEncoding.HlsHelper.html#MediaBrowser_Controller_MediaEncoding_HlsHelper_GetFmp4VideoCodecTag_System_String_MediaBrowser_Model_Entities_ExtendedVideoTypes_MediaBrowser_Model_Entities_ExtendedVideoSubTypes_
+  commentId: M:MediaBrowser.Controller.MediaEncoding.HlsHelper.GetFmp4VideoCodecTag(System.String,MediaBrowser.Model.Entities.ExtendedVideoTypes,MediaBrowser.Model.Entities.ExtendedVideoSubTypes)
+  fullName: MediaBrowser.Controller.MediaEncoding.HlsHelper.GetFmp4VideoCodecTag(System.String, MediaBrowser.Model.Entities.ExtendedVideoTypes, MediaBrowser.Model.Entities.ExtendedVideoSubTypes)
+  nameWithType: HlsHelper.GetFmp4VideoCodecTag(String, ExtendedVideoTypes, ExtendedVideoSubTypes)
 - uid: MediaBrowser.Controller.MediaEncoding.HlsHelper.GetVariantHeader(MediaBrowser.Model.Entities.MediaStream,MediaBrowser.Model.Entities.MediaStream,System.Nullable{System.Int32})
   name: GetVariantHeader(MediaStream, MediaStream, Nullable<Int32>)
   href: reference/pluginapi/MediaBrowser.Controller.MediaEncoding.HlsHelper.html#MediaBrowser_Controller_MediaEncoding_HlsHelper_GetVariantHeader_MediaBrowser_Model_Entities_MediaStream_MediaBrowser_Model_Entities_MediaStream_System_Nullable_System_Int32__
@@ -65669,12 +65600,6 @@ references:
   commentId: P:MediaBrowser.Controller.Security.AuthenticationInfoQuery.IsActive
   fullName: MediaBrowser.Controller.Security.AuthenticationInfoQuery.IsActive
   nameWithType: AuthenticationInfoQuery.IsActive
-- uid: MediaBrowser.Controller.Security.AuthenticationInfoQuery.Limit
-  name: Limit
-  href: reference/pluginapi/MediaBrowser.Controller.Security.AuthenticationInfoQuery.html#MediaBrowser_Controller_Security_AuthenticationInfoQuery_Limit
-  commentId: P:MediaBrowser.Controller.Security.AuthenticationInfoQuery.Limit
-  fullName: MediaBrowser.Controller.Security.AuthenticationInfoQuery.Limit
-  nameWithType: AuthenticationInfoQuery.Limit
 - uid: MediaBrowser.Controller.Security.AuthenticationInfoQuery.OrderBy
   name: OrderBy
   href: reference/pluginapi/MediaBrowser.Controller.Security.AuthenticationInfoQuery.html#MediaBrowser_Controller_Security_AuthenticationInfoQuery_OrderBy
@@ -65687,12 +65612,6 @@ references:
   commentId: P:MediaBrowser.Controller.Security.AuthenticationInfoQuery.ReportedDeviceId
   fullName: MediaBrowser.Controller.Security.AuthenticationInfoQuery.ReportedDeviceId
   nameWithType: AuthenticationInfoQuery.ReportedDeviceId
-- uid: MediaBrowser.Controller.Security.AuthenticationInfoQuery.StartIndex
-  name: StartIndex
-  href: reference/pluginapi/MediaBrowser.Controller.Security.AuthenticationInfoQuery.html#MediaBrowser_Controller_Security_AuthenticationInfoQuery_StartIndex
-  commentId: P:MediaBrowser.Controller.Security.AuthenticationInfoQuery.StartIndex
-  fullName: MediaBrowser.Controller.Security.AuthenticationInfoQuery.StartIndex
-  nameWithType: AuthenticationInfoQuery.StartIndex
 - uid: MediaBrowser.Controller.Security.AuthenticationInfoQuery.SupportsSync
   name: SupportsSync
   href: reference/pluginapi/MediaBrowser.Controller.Security.AuthenticationInfoQuery.html#MediaBrowser_Controller_Security_AuthenticationInfoQuery_SupportsSync
@@ -76547,6 +76466,42 @@ references:
   commentId: T:MediaBrowser.Model.Entities.EmptyRequestResult
   fullName: MediaBrowser.Model.Entities.EmptyRequestResult
   nameWithType: EmptyRequestResult
+- uid: MediaBrowser.Model.Entities.ExtendedAudioTypes
+  name: ExtendedAudioTypes
+  href: reference/pluginapi/MediaBrowser.Model.Entities.ExtendedAudioTypes.html
+  commentId: T:MediaBrowser.Model.Entities.ExtendedAudioTypes
+  fullName: MediaBrowser.Model.Entities.ExtendedAudioTypes
+  nameWithType: ExtendedAudioTypes
+- uid: MediaBrowser.Model.Entities.ExtendedAudioTypes.DtsProfileDtsHdMaX
+  name: DtsProfileDtsHdMaX
+  href: reference/pluginapi/MediaBrowser.Model.Entities.ExtendedAudioTypes.html#MediaBrowser_Model_Entities_ExtendedAudioTypes_DtsProfileDtsHdMaX
+  commentId: F:MediaBrowser.Model.Entities.ExtendedAudioTypes.DtsProfileDtsHdMaX
+  fullName: MediaBrowser.Model.Entities.ExtendedAudioTypes.DtsProfileDtsHdMaX
+  nameWithType: ExtendedAudioTypes.DtsProfileDtsHdMaX
+- uid: MediaBrowser.Model.Entities.ExtendedAudioTypes.DtsProfileDtsHdMaXImax
+  name: DtsProfileDtsHdMaXImax
+  href: reference/pluginapi/MediaBrowser.Model.Entities.ExtendedAudioTypes.html#MediaBrowser_Model_Entities_ExtendedAudioTypes_DtsProfileDtsHdMaXImax
+  commentId: F:MediaBrowser.Model.Entities.ExtendedAudioTypes.DtsProfileDtsHdMaXImax
+  fullName: MediaBrowser.Model.Entities.ExtendedAudioTypes.DtsProfileDtsHdMaXImax
+  nameWithType: ExtendedAudioTypes.DtsProfileDtsHdMaXImax
+- uid: MediaBrowser.Model.Entities.ExtendedAudioTypes.Eac3ProfileDdpAtmos
+  name: Eac3ProfileDdpAtmos
+  href: reference/pluginapi/MediaBrowser.Model.Entities.ExtendedAudioTypes.html#MediaBrowser_Model_Entities_ExtendedAudioTypes_Eac3ProfileDdpAtmos
+  commentId: F:MediaBrowser.Model.Entities.ExtendedAudioTypes.Eac3ProfileDdpAtmos
+  fullName: MediaBrowser.Model.Entities.ExtendedAudioTypes.Eac3ProfileDdpAtmos
+  nameWithType: ExtendedAudioTypes.Eac3ProfileDdpAtmos
+- uid: MediaBrowser.Model.Entities.ExtendedAudioTypes.None
+  name: None
+  href: reference/pluginapi/MediaBrowser.Model.Entities.ExtendedAudioTypes.html#MediaBrowser_Model_Entities_ExtendedAudioTypes_None
+  commentId: F:MediaBrowser.Model.Entities.ExtendedAudioTypes.None
+  fullName: MediaBrowser.Model.Entities.ExtendedAudioTypes.None
+  nameWithType: ExtendedAudioTypes.None
+- uid: MediaBrowser.Model.Entities.ExtendedAudioTypes.TrueHdProfileAtmos
+  name: TrueHdProfileAtmos
+  href: reference/pluginapi/MediaBrowser.Model.Entities.ExtendedAudioTypes.html#MediaBrowser_Model_Entities_ExtendedAudioTypes_TrueHdProfileAtmos
+  commentId: F:MediaBrowser.Model.Entities.ExtendedAudioTypes.TrueHdProfileAtmos
+  fullName: MediaBrowser.Model.Entities.ExtendedAudioTypes.TrueHdProfileAtmos
+  nameWithType: ExtendedAudioTypes.TrueHdProfileAtmos
 - uid: MediaBrowser.Model.Entities.ExtendedVideoSubTypes
   name: ExtendedVideoSubTypes
   href: reference/pluginapi/MediaBrowser.Model.Entities.ExtendedVideoSubTypes.html
@@ -77653,6 +77608,12 @@ references:
   commentId: P:MediaBrowser.Model.Entities.MediaStream.DisplayTitle
   fullName: MediaBrowser.Model.Entities.MediaStream.DisplayTitle
   nameWithType: MediaStream.DisplayTitle
+- uid: MediaBrowser.Model.Entities.MediaStream.DolbyVisionLevel
+  name: DolbyVisionLevel
+  href: reference/pluginapi/MediaBrowser.Model.Entities.MediaStream.html#MediaBrowser_Model_Entities_MediaStream_DolbyVisionLevel
+  commentId: P:MediaBrowser.Model.Entities.MediaStream.DolbyVisionLevel
+  fullName: MediaBrowser.Model.Entities.MediaStream.DolbyVisionLevel
+  nameWithType: MediaStream.DolbyVisionLevel
 - uid: MediaBrowser.Model.Entities.MediaStream.ExtendedVideoSubType
   name: ExtendedVideoSubType
   href: reference/pluginapi/MediaBrowser.Model.Entities.MediaStream.html#MediaBrowser_Model_Entities_MediaStream_ExtendedVideoSubType
@@ -85530,6 +85491,24 @@ references:
   commentId: P:MediaBrowser.Model.Querying.AllThemeMediaResult.ThemeVideosResult
   fullName: MediaBrowser.Model.Querying.AllThemeMediaResult.ThemeVideosResult
   nameWithType: AllThemeMediaResult.ThemeVideosResult
+- uid: MediaBrowser.Model.Querying.BaseQuery
+  name: BaseQuery
+  href: reference/pluginapi/MediaBrowser.Model.Querying.BaseQuery.html
+  commentId: T:MediaBrowser.Model.Querying.BaseQuery
+  fullName: MediaBrowser.Model.Querying.BaseQuery
+  nameWithType: BaseQuery
+- uid: MediaBrowser.Model.Querying.BaseQuery.Limit
+  name: Limit
+  href: reference/pluginapi/MediaBrowser.Model.Querying.BaseQuery.html#MediaBrowser_Model_Querying_BaseQuery_Limit
+  commentId: P:MediaBrowser.Model.Querying.BaseQuery.Limit
+  fullName: MediaBrowser.Model.Querying.BaseQuery.Limit
+  nameWithType: BaseQuery.Limit
+- uid: MediaBrowser.Model.Querying.BaseQuery.StartIndex
+  name: StartIndex
+  href: reference/pluginapi/MediaBrowser.Model.Querying.BaseQuery.html#MediaBrowser_Model_Querying_BaseQuery_StartIndex
+  commentId: P:MediaBrowser.Model.Querying.BaseQuery.StartIndex
+  fullName: MediaBrowser.Model.Querying.BaseQuery.StartIndex
+  nameWithType: BaseQuery.StartIndex
 - uid: MediaBrowser.Model.Querying.ItemCountsQuery
   name: ItemCountsQuery
   href: reference/pluginapi/MediaBrowser.Model.Querying.ItemCountsQuery.html
@@ -86634,12 +86613,6 @@ references:
   commentId: P:MediaBrowser.Model.Querying.LatestItemsQuery.IsPlayed
   fullName: MediaBrowser.Model.Querying.LatestItemsQuery.IsPlayed
   nameWithType: LatestItemsQuery.IsPlayed
-- uid: MediaBrowser.Model.Querying.LatestItemsQuery.Limit
-  name: Limit
-  href: reference/pluginapi/MediaBrowser.Model.Querying.LatestItemsQuery.html#MediaBrowser_Model_Querying_LatestItemsQuery_Limit
-  commentId: P:MediaBrowser.Model.Querying.LatestItemsQuery.Limit
-  fullName: MediaBrowser.Model.Querying.LatestItemsQuery.Limit
-  nameWithType: LatestItemsQuery.Limit
 - uid: MediaBrowser.Model.Querying.LatestItemsQuery.MediaTypes
   name: MediaTypes
   href: reference/pluginapi/MediaBrowser.Model.Querying.LatestItemsQuery.html#MediaBrowser_Model_Querying_LatestItemsQuery_MediaTypes
@@ -86652,12 +86625,6 @@ references:
   commentId: P:MediaBrowser.Model.Querying.LatestItemsQuery.ParentId
   fullName: MediaBrowser.Model.Querying.LatestItemsQuery.ParentId
   nameWithType: LatestItemsQuery.ParentId
-- uid: MediaBrowser.Model.Querying.LatestItemsQuery.StartIndex
-  name: StartIndex
-  href: reference/pluginapi/MediaBrowser.Model.Querying.LatestItemsQuery.html#MediaBrowser_Model_Querying_LatestItemsQuery_StartIndex
-  commentId: P:MediaBrowser.Model.Querying.LatestItemsQuery.StartIndex
-  fullName: MediaBrowser.Model.Querying.LatestItemsQuery.StartIndex
-  nameWithType: LatestItemsQuery.StartIndex
 - uid: MediaBrowser.Model.Querying.LatestItemsQuery.StartItem
   name: StartItem
   href: reference/pluginapi/MediaBrowser.Model.Querying.LatestItemsQuery.html#MediaBrowser_Model_Querying_LatestItemsQuery_StartItem
@@ -86760,12 +86727,6 @@ references:
   commentId: P:MediaBrowser.Model.Querying.NextUpQuery.ImageTypeLimit
   fullName: MediaBrowser.Model.Querying.NextUpQuery.ImageTypeLimit
   nameWithType: NextUpQuery.ImageTypeLimit
-- uid: MediaBrowser.Model.Querying.NextUpQuery.Limit
-  name: Limit
-  href: reference/pluginapi/MediaBrowser.Model.Querying.NextUpQuery.html#MediaBrowser_Model_Querying_NextUpQuery_Limit
-  commentId: P:MediaBrowser.Model.Querying.NextUpQuery.Limit
-  fullName: MediaBrowser.Model.Querying.NextUpQuery.Limit
-  nameWithType: NextUpQuery.Limit
 - uid: MediaBrowser.Model.Querying.NextUpQuery.NotSyncedToTargetId
   name: NotSyncedToTargetId
   href: reference/pluginapi/MediaBrowser.Model.Querying.NextUpQuery.html#MediaBrowser_Model_Querying_NextUpQuery_NotSyncedToTargetId
@@ -86784,12 +86745,6 @@ references:
   commentId: P:MediaBrowser.Model.Querying.NextUpQuery.SeriesId
   fullName: MediaBrowser.Model.Querying.NextUpQuery.SeriesId
   nameWithType: NextUpQuery.SeriesId
-- uid: MediaBrowser.Model.Querying.NextUpQuery.StartIndex
-  name: StartIndex
-  href: reference/pluginapi/MediaBrowser.Model.Querying.NextUpQuery.html#MediaBrowser_Model_Querying_NextUpQuery_StartIndex
-  commentId: P:MediaBrowser.Model.Querying.NextUpQuery.StartIndex
-  fullName: MediaBrowser.Model.Querying.NextUpQuery.StartIndex
-  nameWithType: NextUpQuery.StartIndex
 - uid: MediaBrowser.Model.Querying.NextUpQuery.UserId
   name: UserId
   href: reference/pluginapi/MediaBrowser.Model.Querying.NextUpQuery.html#MediaBrowser_Model_Querying_NextUpQuery_UserId
@@ -86935,24 +86890,12 @@ references:
   commentId: P:MediaBrowser.Model.Querying.UpcomingEpisodesQuery.ImageTypeLimit
   fullName: MediaBrowser.Model.Querying.UpcomingEpisodesQuery.ImageTypeLimit
   nameWithType: UpcomingEpisodesQuery.ImageTypeLimit
-- uid: MediaBrowser.Model.Querying.UpcomingEpisodesQuery.Limit
-  name: Limit
-  href: reference/pluginapi/MediaBrowser.Model.Querying.UpcomingEpisodesQuery.html#MediaBrowser_Model_Querying_UpcomingEpisodesQuery_Limit
-  commentId: P:MediaBrowser.Model.Querying.UpcomingEpisodesQuery.Limit
-  fullName: MediaBrowser.Model.Querying.UpcomingEpisodesQuery.Limit
-  nameWithType: UpcomingEpisodesQuery.Limit
 - uid: MediaBrowser.Model.Querying.UpcomingEpisodesQuery.ParentId
   name: ParentId
   href: reference/pluginapi/MediaBrowser.Model.Querying.UpcomingEpisodesQuery.html#MediaBrowser_Model_Querying_UpcomingEpisodesQuery_ParentId
   commentId: P:MediaBrowser.Model.Querying.UpcomingEpisodesQuery.ParentId
   fullName: MediaBrowser.Model.Querying.UpcomingEpisodesQuery.ParentId
   nameWithType: UpcomingEpisodesQuery.ParentId
-- uid: MediaBrowser.Model.Querying.UpcomingEpisodesQuery.StartIndex
-  name: StartIndex
-  href: reference/pluginapi/MediaBrowser.Model.Querying.UpcomingEpisodesQuery.html#MediaBrowser_Model_Querying_UpcomingEpisodesQuery_StartIndex
-  commentId: P:MediaBrowser.Model.Querying.UpcomingEpisodesQuery.StartIndex
-  fullName: MediaBrowser.Model.Querying.UpcomingEpisodesQuery.StartIndex
-  nameWithType: UpcomingEpisodesQuery.StartIndex
 - uid: MediaBrowser.Model.Querying.UpcomingEpisodesQuery.UserId
   name: UserId
   href: reference/pluginapi/MediaBrowser.Model.Querying.UpcomingEpisodesQuery.html#MediaBrowser_Model_Querying_UpcomingEpisodesQuery_UserId
@@ -88501,6 +88444,12 @@ references:
   commentId: F:MediaBrowser.Model.Session.GeneralCommandType.SendString
   fullName: MediaBrowser.Model.Session.GeneralCommandType.SendString
   nameWithType: GeneralCommandType.SendString
+- uid: MediaBrowser.Model.Session.GeneralCommandType.SetAspectRatio
+  name: SetAspectRatio
+  href: reference/pluginapi/MediaBrowser.Model.Session.GeneralCommandType.html#MediaBrowser_Model_Session_GeneralCommandType_SetAspectRatio
+  commentId: F:MediaBrowser.Model.Session.GeneralCommandType.SetAspectRatio
+  fullName: MediaBrowser.Model.Session.GeneralCommandType.SetAspectRatio
+  nameWithType: GeneralCommandType.SetAspectRatio
 - uid: MediaBrowser.Model.Session.GeneralCommandType.SetAudioStreamIndex
   name: SetAudioStreamIndex
   href: reference/pluginapi/MediaBrowser.Model.Session.GeneralCommandType.html#MediaBrowser_Model_Session_GeneralCommandType_SetAudioStreamIndex
@@ -88711,6 +88660,12 @@ references:
   commentId: P:MediaBrowser.Model.Session.PlaybackProgressInfo.CanSeek
   fullName: MediaBrowser.Model.Session.PlaybackProgressInfo.CanSeek
   nameWithType: PlaybackProgressInfo.CanSeek
+- uid: MediaBrowser.Model.Session.PlaybackProgressInfo.CustomZoom
+  name: CustomZoom
+  href: reference/pluginapi/MediaBrowser.Model.Session.PlaybackProgressInfo.html#MediaBrowser_Model_Session_PlaybackProgressInfo_CustomZoom
+  commentId: P:MediaBrowser.Model.Session.PlaybackProgressInfo.CustomZoom
+  fullName: MediaBrowser.Model.Session.PlaybackProgressInfo.CustomZoom
+  nameWithType: PlaybackProgressInfo.CustomZoom
 - uid: MediaBrowser.Model.Session.PlaybackProgressInfo.EventName
   name: EventName
   href: reference/pluginapi/MediaBrowser.Model.Session.PlaybackProgressInfo.html#MediaBrowser_Model_Session_PlaybackProgressInfo_EventName
@@ -88939,6 +88894,12 @@ references:
   commentId: T:MediaBrowser.Model.Session.PlayerStateInfo
   fullName: MediaBrowser.Model.Session.PlayerStateInfo
   nameWithType: PlayerStateInfo
+- uid: MediaBrowser.Model.Session.PlayerStateInfo.AspectRatio
+  name: AspectRatio
+  href: reference/pluginapi/MediaBrowser.Model.Session.PlayerStateInfo.html#MediaBrowser_Model_Session_PlayerStateInfo_AspectRatio
+  commentId: P:MediaBrowser.Model.Session.PlayerStateInfo.AspectRatio
+  fullName: MediaBrowser.Model.Session.PlayerStateInfo.AspectRatio
+  nameWithType: PlayerStateInfo.AspectRatio
 - uid: MediaBrowser.Model.Session.PlayerStateInfo.AudioStreamIndex
   name: AudioStreamIndex
   href: reference/pluginapi/MediaBrowser.Model.Session.PlayerStateInfo.html#MediaBrowser_Model_Session_PlayerStateInfo_AudioStreamIndex
@@ -88951,6 +88912,12 @@ references:
   commentId: P:MediaBrowser.Model.Session.PlayerStateInfo.CanSeek
   fullName: MediaBrowser.Model.Session.PlayerStateInfo.CanSeek
   nameWithType: PlayerStateInfo.CanSeek
+- uid: MediaBrowser.Model.Session.PlayerStateInfo.CustomZoom
+  name: CustomZoom
+  href: reference/pluginapi/MediaBrowser.Model.Session.PlayerStateInfo.html#MediaBrowser_Model_Session_PlayerStateInfo_CustomZoom
+  commentId: P:MediaBrowser.Model.Session.PlayerStateInfo.CustomZoom
+  fullName: MediaBrowser.Model.Session.PlayerStateInfo.CustomZoom
+  nameWithType: PlayerStateInfo.CustomZoom
 - uid: MediaBrowser.Model.Session.PlayerStateInfo.IsMuted
   name: IsMuted
   href: reference/pluginapi/MediaBrowser.Model.Session.PlayerStateInfo.html#MediaBrowser_Model_Session_PlayerStateInfo_IsMuted
@@ -89227,6 +89194,12 @@ references:
   commentId: T:MediaBrowser.Model.Session.ProgressEvent
   fullName: MediaBrowser.Model.Session.ProgressEvent
   nameWithType: ProgressEvent
+- uid: MediaBrowser.Model.Session.ProgressEvent.AspectRatioChanged
+  name: AspectRatioChanged
+  href: reference/pluginapi/MediaBrowser.Model.Session.ProgressEvent.html#MediaBrowser_Model_Session_ProgressEvent_AspectRatioChanged
+  commentId: F:MediaBrowser.Model.Session.ProgressEvent.AspectRatioChanged
+  fullName: MediaBrowser.Model.Session.ProgressEvent.AspectRatioChanged
+  nameWithType: ProgressEvent.AspectRatioChanged
 - uid: MediaBrowser.Model.Session.ProgressEvent.AudioTrackChange
   name: AudioTrackChange
   href: reference/pluginapi/MediaBrowser.Model.Session.ProgressEvent.html#MediaBrowser_Model_Session_ProgressEvent_AudioTrackChange

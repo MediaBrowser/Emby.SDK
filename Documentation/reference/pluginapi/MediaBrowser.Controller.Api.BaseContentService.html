@@ -1,0 +1,502 @@
+﻿<!DOCTYPE html>
+<!--[if IE]><![endif]-->
+<html>
+  
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <title>Class BaseContentService
+   </title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="title" content="Class BaseContentService
+   ">
+    <meta name="generator" content="docfx 2.59.2.0">
+    <meta name="theme-color" content="#090d0f">
+    
+    <link rel="shortcut icon" href="../../favicon.ico">
+    <script type="text/javascript" src="../../styles/theme-config.js"></script>
+    <link rel="stylesheet" href="../../styles/docfx.vendor.css">
+    <link rel="stylesheet" href="../../styles/docfx.css">
+    <link rel="stylesheet" href="../../styles/main.css">
+    <link rel="stylesheet" href="../../styles/header.css">
+    <link rel="stylesheet" href="../../styles/version.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="../../styles/theme.css">
+    <meta property="docfx:navrel" content="../../toc.html">
+    <meta property="docfx:tocrel" content="../toc.html">
+    <meta property="docfx:uid" content="MediaBrowser.Controller.Api.BaseContentService">
+    
+    <meta property="docfx:rel" content="../../">
+    
+    <script type="text/javascript" src="../../nav.js"></script>
+    <script type="text/javascript" src="../toc.js"></script>
+  
+  </head>  <body data-spy="scroll" data-target="#affix" data-offset="120">
+    <div id="wrapper">
+      
+      <header class="site-header">
+        <nav class="nav container" aria-label="Primary navigation">
+          <a class="brand" href="https://emby.media/" aria-label="Emby home">
+            
+            <img class="logo-on-dark" src="../../images/emby-logo-dark-beta.png" alt="Emby">
+            <img class="logo-on-light" src="../../images/emby-logo-beta.png" alt="Emby">
+          </a>
+          <a class="site-title-link" href="../../index.html"><span class="site-title">Emby <strong>BetaDev</strong></span></a>
+          <button class="menu-button" type="button" aria-expanded="false" aria-controls="navbar" aria-label="Open menu">&#9776;</button>
+          <div class="nav-links" id="navbar">
+            <ul class="nav-links-list">
+                
+                    <li><a href="https://emby.media/" title="Emby Home">Emby Home</a></li>
+                    <li><a href="../../index.html" title="Dev Home">Dev Home</a></li>
+                    <li><a href="../../doc/index.html" title="Documentation">Documentation</a></li>
+                    <li><a href="../../reference/index.html" title="Reference">Reference</a></li>
+                    <li><a href="../../download/index.html" title="Download">Download</a></li>
+            </ul>
+          </div>
+        </nav>
+      </header>
+      <script>
+        (function () {
+          var button = document.querySelector('.site-header .menu-button');
+          var links = document.querySelector('.site-header .nav-links');
+          if (!button || !links) { return; }
+          button.addEventListener('click', function () {
+            var isOpen = links.classList.toggle('open');
+            button.setAttribute('aria-expanded', String(isOpen));
+            button.setAttribute('aria-label', isOpen ? 'Close menu' : 'Open menu');
+          });
+        }());
+      </script>
+      
+      <div class="subnav navbar navbar-default">
+        <div class="container">
+          <div class="hide-when-search" id="breadcrumb">
+      	  <ul class="breadcrumb">
+      		<li></li>
+      	  </ul>
+      	</div>
+      
+      	<div class="breadcrumpsearch">
+      	  <form class="navbar-form navbar-right" role="search" id="search">
+      		<div class="form-group">
+      		  <i class="fa fa-search" aria-hidden="true"></i>
+      		  <input type="text" class="form-control" id="search-query" placeholder="Search" autocomplete="off">
+      		</div>
+      	  </form>
+      	</div>
+        </div>
+      </div>
+      <div class="container body-content">
+        
+        <div id="search-results">
+          <div class="search-list">Search Results for <span></span></div>
+          <div class="sr-items">
+            <p><i class="glyphicon glyphicon-refresh index-loading"></i></p>
+          </div>
+          <ul id="pagination" data-first="First" data-prev="Previous" data-next="Next" data-last="Last"></ul>
+        </div>
+      </div>
+      <div role="main" class="container body-content hide-when-search">
+        
+        <div class="sidenav hide-when-search">
+          <a class="btn toc-toggle collapse" data-toggle="collapse" href="#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
+          <div class="sidetoggle collapse" id="sidetoggle">
+            <div id="sidetoc"></div>
+          </div>
+        </div>
+        <div class="article row grid-right">
+          <div class="col-md-10">
+            <article class="content wrap" id="_content" data-uid="MediaBrowser.Controller.Api.BaseContentService">
+<div class="refdoc">
+  
+  
+  <h1 id="MediaBrowser_Controller_Api_BaseContentService" data-uid="MediaBrowser.Controller.Api.BaseContentService" class="text-break">Class BaseContentService
+  </h1>
+  <div class="markdown level0 summary"></div>
+  <div class="markdown level0 conceptual"></div>
+  <div class="inheritance">
+    <h5>Inheritance</h5>
+    <div class="level0"><span class="xref">System.Object</span></div>
+    <div class="level1"><a class="xref" href="MediaBrowser.Controller.Api.BaseApiService.html">BaseApiService</a></div>
+    <div class="level2"><span class="xref">BaseContentService</span></div>
+  </div>
+  <div classs="implements">
+    <h5>Implements</h5>
+    <div><a class="xref" href="MediaBrowser.Model.Services.IService.html">IService</a></div>
+    <div><a class="xref" href="MediaBrowser.Model.Services.IRequiresRequest.html">IRequiresRequest</a></div>
+  </div>
+  <div class="inheritedMembers">
+    <h5>Inherited Members</h5>
+    <div>
+      <a class="xref" href="MediaBrowser.Controller.Api.BaseApiService.html#MediaBrowser_Controller_Api_BaseApiService_Logger">BaseApiService.Logger</a>
+    </div>
+    <div>
+      <a class="xref" href="MediaBrowser.Controller.Api.BaseApiService.html#MediaBrowser_Controller_Api_BaseApiService_ResultFactory">BaseApiService.ResultFactory</a>
+    </div>
+    <div>
+      <a class="xref" href="MediaBrowser.Controller.Api.BaseApiService.html#MediaBrowser_Controller_Api_BaseApiService_AuthorizationContext">BaseApiService.AuthorizationContext</a>
+    </div>
+    <div>
+      <a class="xref" href="MediaBrowser.Controller.Api.BaseApiService.html#MediaBrowser_Controller_Api_BaseApiService_UserManager">BaseApiService.UserManager</a>
+    </div>
+    <div>
+      <a class="xref" href="MediaBrowser.Controller.Api.BaseApiService.html#MediaBrowser_Controller_Api_BaseApiService_LibraryManager">BaseApiService.LibraryManager</a>
+    </div>
+    <div>
+      <a class="xref" href="MediaBrowser.Controller.Api.BaseApiService.html#MediaBrowser_Controller_Api_BaseApiService_LocalizationManager">BaseApiService.LocalizationManager</a>
+    </div>
+    <div>
+      <a class="xref" href="MediaBrowser.Controller.Api.BaseApiService.html#MediaBrowser_Controller_Api_BaseApiService_ConfigurationManager">BaseApiService.ConfigurationManager</a>
+    </div>
+    <div>
+      <a class="xref" href="MediaBrowser.Controller.Api.BaseApiService.html#MediaBrowser_Controller_Api_BaseApiService_ApplicationHost">BaseApiService.ApplicationHost</a>
+    </div>
+    <div>
+      <a class="xref" href="MediaBrowser.Controller.Api.BaseApiService.html#MediaBrowser_Controller_Api_BaseApiService_AssertAPIAvailable_MediaBrowser_Controller_Entities_User_">BaseApiService.AssertAPIAvailable(User)</a>
+    </div>
+    <div>
+      <a class="xref" href="MediaBrowser.Controller.Api.BaseApiService.html#MediaBrowser_Controller_Api_BaseApiService_AssertAPIAvailable_MediaBrowser_Controller_Entities_User_System_Boolean_">BaseApiService.AssertAPIAvailable(User, Boolean)</a>
+    </div>
+    <div>
+      <a class="xref" href="MediaBrowser.Controller.Api.BaseApiService.html#MediaBrowser_Controller_Api_BaseApiService_GetUserIdForRequest_System_String_">BaseApiService.GetUserIdForRequest(String)</a>
+    </div>
+    <div>
+      <a class="xref" href="MediaBrowser.Controller.Api.BaseApiService.html#MediaBrowser_Controller_Api_BaseApiService_GetUserIdForRequest_MediaBrowser_Controller_Net_AuthorizationInfo_System_String_System_Boolean_">BaseApiService.GetUserIdForRequest(AuthorizationInfo, String, Boolean)</a>
+    </div>
+    <div>
+      <a class="xref" href="MediaBrowser.Controller.Api.BaseApiService.html#MediaBrowser_Controller_Api_BaseApiService_GetUserForRequest_System_Guid_System_Boolean_">BaseApiService.GetUserForRequest(Guid, Boolean)</a>
+    </div>
+    <div>
+      <a class="xref" href="MediaBrowser.Controller.Api.BaseApiService.html#MediaBrowser_Controller_Api_BaseApiService_GetUserForRequest_System_String_System_Boolean_">BaseApiService.GetUserForRequest(String, Boolean)</a>
+    </div>
+    <div>
+      <a class="xref" href="MediaBrowser.Controller.Api.BaseApiService.html#MediaBrowser_Controller_Api_BaseApiService_GetUserForRequest_MediaBrowser_Controller_Net_AuthorizationInfo_System_String_System_Boolean_">BaseApiService.GetUserForRequest(AuthorizationInfo, String, Boolean)</a>
+    </div>
+    <div>
+      <a class="xref" href="MediaBrowser.Controller.Api.BaseApiService.html#MediaBrowser_Controller_Api_BaseApiService_GetUserGuidForRequest_MediaBrowser_Controller_Net_AuthorizationInfo_System_ReadOnlySpan_System_Char__System_Boolean_">BaseApiService.GetUserGuidForRequest(AuthorizationInfo, ReadOnlySpan&lt;Char&gt;, Boolean)</a>
+    </div>
+    <div>
+      <a class="xref" href="MediaBrowser.Controller.Api.BaseApiService.html#MediaBrowser_Controller_Api_BaseApiService_ParseUserIds_System_String_">BaseApiService.ParseUserIds(String)</a>
+    </div>
+    <div>
+      <a class="xref" href="MediaBrowser.Controller.Api.BaseApiService.html#MediaBrowser_Controller_Api_BaseApiService_ParseLibraryIds_System_String_">BaseApiService.ParseLibraryIds(String)</a>
+    </div>
+    <div>
+      <a class="xref" href="MediaBrowser.Controller.Api.BaseApiService.html#MediaBrowser_Controller_Api_BaseApiService_ParseLibraryIds_System_String_MediaBrowser_Model_Data_IDataContext_">BaseApiService.ParseLibraryIds(String, IDataContext)</a>
+    </div>
+    <div>
+      <a class="xref" href="MediaBrowser.Controller.Api.BaseApiService.html#MediaBrowser_Controller_Api_BaseApiService_ParseIds_System_String_">BaseApiService.ParseIds(String)</a>
+    </div>
+    <div>
+      <a class="xref" href="MediaBrowser.Controller.Api.BaseApiService.html#MediaBrowser_Controller_Api_BaseApiService_Request">BaseApiService.Request</a>
+    </div>
+    <div>
+      <a class="xref" href="MediaBrowser.Controller.Api.BaseApiService.html#MediaBrowser_Controller_Api_BaseApiService_GetHeader_System_String_">BaseApiService.GetHeader(String)</a>
+    </div>
+    <div>
+      <a class="xref" href="MediaBrowser.Controller.Api.BaseApiService.html#MediaBrowser_Controller_Api_BaseApiService_SplitValue_System_String_System_Char_">BaseApiService.SplitValue(String, Char)</a>
+    </div>
+    <div>
+      <a class="xref" href="MediaBrowser.Controller.Api.BaseApiService.html#MediaBrowser_Controller_Api_BaseApiService_ToOptimizedResult__1___0_">BaseApiService.ToOptimizedResult&lt;T&gt;(T)</a>
+    </div>
+    <div>
+      <a class="xref" href="MediaBrowser.Controller.Api.BaseApiService.html#MediaBrowser_Controller_Api_BaseApiService_AssertCanEditItem_MediaBrowser_Controller_Entities_User_MediaBrowser_Controller_Entities_BaseItem_System_Threading_CancellationToken_">BaseApiService.AssertCanEditItem(User, BaseItem, CancellationToken)</a>
+    </div>
+    <div>
+      <a class="xref" href="MediaBrowser.Controller.Api.BaseApiService.html#MediaBrowser_Controller_Api_BaseApiService_AssertCanManageUser_System_String_">BaseApiService.AssertCanManageUser(String)</a>
+    </div>
+    <div>
+      <a class="xref" href="MediaBrowser.Controller.Api.BaseApiService.html#MediaBrowser_Controller_Api_BaseApiService_AssertCanManageUser_System_Int64_">BaseApiService.AssertCanManageUser(Int64)</a>
+    </div>
+    <div>
+      <a class="xref" href="MediaBrowser.Controller.Api.BaseApiService.html#MediaBrowser_Controller_Api_BaseApiService_AssertCanManageUser_System_Int64_System_Boolean_">BaseApiService.AssertCanManageUser(Int64, Boolean)</a>
+    </div>
+    <div>
+      <a class="xref" href="MediaBrowser.Controller.Api.BaseApiService.html#MediaBrowser_Controller_Api_BaseApiService_GetSession_MediaBrowser_Controller_Net_ISessionContext_">BaseApiService.GetSession(ISessionContext)</a>
+    </div>
+    <div>
+      <a class="xref" href="MediaBrowser.Controller.Api.BaseApiService.html#MediaBrowser_Controller_Api_BaseApiService_GetDtoOptions_MediaBrowser_Controller_Net_IAuthorizationContext_System_Object_">BaseApiService.GetDtoOptions(IAuthorizationContext, Object)</a>
+    </div>
+    <div>
+      <a class="xref" href="MediaBrowser.Controller.Api.BaseApiService.html#MediaBrowser_Controller_Api_BaseApiService_GetArtist_System_String_">BaseApiService.GetArtist(String)</a>
+    </div>
+    <div>
+      <a class="xref" href="MediaBrowser.Controller.Api.BaseApiService.html#MediaBrowser_Controller_Api_BaseApiService_GetArtist_System_String_MediaBrowser_Model_Data_IDataContext_">BaseApiService.GetArtist(String, IDataContext)</a>
+    </div>
+    <div>
+      <a class="xref" href="MediaBrowser.Controller.Api.BaseApiService.html#MediaBrowser_Controller_Api_BaseApiService_GetStudio_System_String_">BaseApiService.GetStudio(String)</a>
+    </div>
+    <div>
+      <a class="xref" href="MediaBrowser.Controller.Api.BaseApiService.html#MediaBrowser_Controller_Api_BaseApiService_GetStudio_System_String_MediaBrowser_Model_Data_IDataContext_">BaseApiService.GetStudio(String, IDataContext)</a>
+    </div>
+    <div>
+      <a class="xref" href="MediaBrowser.Controller.Api.BaseApiService.html#MediaBrowser_Controller_Api_BaseApiService_GetGenre_System_String_">BaseApiService.GetGenre(String)</a>
+    </div>
+    <div>
+      <a class="xref" href="MediaBrowser.Controller.Api.BaseApiService.html#MediaBrowser_Controller_Api_BaseApiService_GetGenre_System_String_MediaBrowser_Model_Data_IDataContext_">BaseApiService.GetGenre(String, IDataContext)</a>
+    </div>
+    <div>
+      <a class="xref" href="MediaBrowser.Controller.Api.BaseApiService.html#MediaBrowser_Controller_Api_BaseApiService_GetMusicGenre_System_String_">BaseApiService.GetMusicGenre(String)</a>
+    </div>
+    <div>
+      <a class="xref" href="MediaBrowser.Controller.Api.BaseApiService.html#MediaBrowser_Controller_Api_BaseApiService_GetMusicGenre_System_String_MediaBrowser_Model_Data_IDataContext_">BaseApiService.GetMusicGenre(String, IDataContext)</a>
+    </div>
+    <div>
+      <a class="xref" href="MediaBrowser.Controller.Api.BaseApiService.html#MediaBrowser_Controller_Api_BaseApiService_GetGameGenre_System_String_">BaseApiService.GetGameGenre(String)</a>
+    </div>
+    <div>
+      <a class="xref" href="MediaBrowser.Controller.Api.BaseApiService.html#MediaBrowser_Controller_Api_BaseApiService_GetGameGenre_System_String_MediaBrowser_Model_Data_IDataContext_">BaseApiService.GetGameGenre(String, IDataContext)</a>
+    </div>
+    <div>
+      <a class="xref" href="MediaBrowser.Controller.Api.BaseApiService.html#MediaBrowser_Controller_Api_BaseApiService_GetPerson_System_String_">BaseApiService.GetPerson(String)</a>
+    </div>
+    <div>
+      <a class="xref" href="MediaBrowser.Controller.Api.BaseApiService.html#MediaBrowser_Controller_Api_BaseApiService_GetPerson_System_String_MediaBrowser_Model_Data_IDataContext_">BaseApiService.GetPerson(String, IDataContext)</a>
+    </div>
+    <div>
+      <a class="xref" href="MediaBrowser.Controller.Api.BaseApiService.html#MediaBrowser_Controller_Api_BaseApiService_GetPathValue_System_Int32_">BaseApiService.GetPathValue(Int32)</a>
+    </div>
+    <div>
+      <a class="xref" href="MediaBrowser.Controller.Api.BaseApiService.html#MediaBrowser_Controller_Api_BaseApiService_GetItemByName_System_String_System_String_">BaseApiService.GetItemByName(String, String)</a>
+    </div>
+    <div>
+      <a class="xref" href="MediaBrowser.Controller.Api.BaseApiService.html#MediaBrowser_Controller_Api_BaseApiService_GetItemByName_System_String_System_String_MediaBrowser_Model_Data_IDataContext_">BaseApiService.GetItemByName(String, String, IDataContext)</a>
+    </div>
+    <div>
+      <a class="xref" href="MediaBrowser.Controller.Api.BaseApiService.html#MediaBrowser_Controller_Api_BaseApiService_AddRecordingKeywordsToQuery_MediaBrowser_Controller_Entities_InternalItemsQuery_MediaBrowser_Model_LiveTv_KeywordInfo___">BaseApiService.AddRecordingKeywordsToQuery(InternalItemsQuery, KeywordInfo[])</a>
+    </div>
+    <div>
+      <a class="xref" href="MediaBrowser.Controller.Api.BaseApiService.html#MediaBrowser_Controller_Api_BaseApiService_GetQueryParentFolder_System_String_MediaBrowser_Controller_Entities_User_System_Boolean_">BaseApiService.GetQueryParentFolder(String, User, Boolean)</a>
+    </div>
+    <div>
+      <a class="xref" href="MediaBrowser.Controller.Api.BaseApiService.html#MediaBrowser_Controller_Api_BaseApiService_GetQueryParentFolder_System_String_MediaBrowser_Controller_Entities_User_MediaBrowser_Model_Data_IDataContext_System_Boolean_">BaseApiService.GetQueryParentFolder(String, User, IDataContext, Boolean)</a>
+    </div>
+    <div>
+      <a class="xref" href="MediaBrowser.Controller.Api.BaseApiService.html#MediaBrowser_Controller_Api_BaseApiService_GetQueryParent_System_String_MediaBrowser_Controller_Entities_User_">BaseApiService.GetQueryParent(String, User)</a>
+    </div>
+    <div>
+      <a class="xref" href="MediaBrowser.Controller.Api.BaseApiService.html#MediaBrowser_Controller_Api_BaseApiService_GetQueryParent_System_String_MediaBrowser_Controller_Entities_User_MediaBrowser_Model_Data_IDataContext_">BaseApiService.GetQueryParent(String, User, IDataContext)</a>
+    </div>
+    <div>
+      <a class="xref" href="MediaBrowser.Controller.Api.BaseApiService.html#MediaBrowser_Controller_Api_BaseApiService_GetItemsQuery_MediaBrowser_Controller_Entities_BaseItem_MediaBrowser_Controller_Api_BaseItemsRequest_MediaBrowser_Controller_Dto_DtoOptions_MediaBrowser_Controller_Entities_User_MediaBrowser_Controller_Library_ILibraryManager_MediaBrowser_Model_Globalization_ILocalizationManager_">BaseApiService.GetItemsQuery(BaseItem, BaseItemsRequest, DtoOptions, User, ILibraryManager, ILocalizationManager)</a>
+    </div>
+    <div>
+      <a class="xref" href="MediaBrowser.Controller.Api.BaseApiService.html#MediaBrowser_Controller_Api_BaseApiService_GetItemsQuery_MediaBrowser_Controller_Entities_BaseItem_MediaBrowser_Controller_Api_BaseItemsRequest_MediaBrowser_Controller_Dto_DtoOptions_MediaBrowser_Controller_Entities_User_MediaBrowser_Model_Data_IDataContext_">BaseApiService.GetItemsQuery(BaseItem, BaseItemsRequest, DtoOptions, User, IDataContext)</a>
+    </div>
+    <div>
+      <a class="xref" href="MediaBrowser.Controller.Api.BaseApiService.html#MediaBrowser_Controller_Api_BaseApiService_TryParseEnums__1_System_String_">BaseApiService.TryParseEnums&lt;T&gt;(String)</a>
+    </div>
+    <div>
+      <a class="xref" href="MediaBrowser.Controller.Api.BaseApiService.html#MediaBrowser_Controller_Api_BaseApiService_TryParseEnums__1_System_String___">BaseApiService.TryParseEnums&lt;T&gt;(String[])</a>
+    </div>
+    <div>
+      <a class="xref" href="MediaBrowser.Controller.Api.BaseApiService.html#MediaBrowser_Controller_Api_BaseApiService_SetContentDisposition_System_Collections_Generic_IDictionary_System_String_System_String__System_String_">BaseApiService.SetContentDisposition(IDictionary&lt;String, String&gt;, String)</a>
+    </div>
+    <div>
+      <a class="xref" href="MediaBrowser.Controller.Api.BaseApiService.html#MediaBrowser_Controller_Api_BaseApiService_GetFileNotFoundException_System_String_">BaseApiService.GetFileNotFoundException(String)</a>
+    </div>
+    <div>
+      <a class="xref" href="MediaBrowser.Controller.Api.BaseApiService.html#MediaBrowser_Controller_Api_BaseApiService_GetDirectoryNotFoundException_System_String_">BaseApiService.GetDirectoryNotFoundException(String)</a>
+    </div>
+  </div>
+  <h6><strong>Namespace</strong>: <a class="xref" href="MediaBrowser.Controller.Api.html">MediaBrowser.Controller.Api</a></h6>
+  <h6><strong>Assembly</strong>: MediaBrowser.Controller.dll</h6>
+  <h5 id="MediaBrowser_Controller_Api_BaseContentService_syntax">Syntax</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Obfuscation(Exclude = false, Feature = &quot;-ctrl flow;-ref proxy&quot;)]
+public abstract class BaseContentService : BaseApiService, IService, IRequiresRequest</code></pre>
+  </div>
+  <h3 id="methods">Methods
+  </h3>
+  
+  
+  <a id="MediaBrowser_Controller_Api_BaseContentService_GetResumeItems_" data-uid="MediaBrowser.Controller.Api.BaseContentService.GetResumeItems*"></a>
+  <h4 id="MediaBrowser_Controller_Api_BaseContentService_GetResumeItems_MediaBrowser_Controller_Api_BaseItemsRequest_System_Int64___System_String___System_Boolean_MediaBrowser_Controller_Entities_User_MediaBrowser_Controller_Dto_DtoOptions_MediaBrowser_Model_Data_IDataContext_System_Threading_CancellationToken_" data-uid="MediaBrowser.Controller.Api.BaseContentService.GetResumeItems(MediaBrowser.Controller.Api.BaseItemsRequest,System.Int64[],System.String[],System.Boolean,MediaBrowser.Controller.Entities.User,MediaBrowser.Controller.Dto.DtoOptions,MediaBrowser.Model.Data.IDataContext,System.Threading.CancellationToken)">GetResumeItems(BaseItemsRequest, Int64[], String[], Boolean, User, DtoOptions, IDataContext, CancellationToken)</h4>
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected QueryResult&lt;BaseItem&gt; GetResumeItems(BaseItemsRequest request, long[] excludeFolderIds, string[] excludeFolderIdStrings, bool isNextUpQuery, User user, DtoOptions options, IDataContext dataContext, CancellationToken cancellationToken)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="MediaBrowser.Controller.Api.BaseItemsRequest.html">BaseItemsRequest</a></td>
+        <td><span class="parametername">request</span></td>
+        <td></td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Int64</span>[]</td>
+        <td><span class="parametername">excludeFolderIds</span></td>
+        <td></td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.String</span>[]</td>
+        <td><span class="parametername">excludeFolderIdStrings</span></td>
+        <td></td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Boolean</span></td>
+        <td><span class="parametername">isNextUpQuery</span></td>
+        <td></td>
+      </tr>
+      <tr>
+        <td><a class="xref" href="MediaBrowser.Controller.Entities.User.html">User</a></td>
+        <td><span class="parametername">user</span></td>
+        <td></td>
+      </tr>
+      <tr>
+        <td><a class="xref" href="MediaBrowser.Controller.Dto.DtoOptions.html">DtoOptions</a></td>
+        <td><span class="parametername">options</span></td>
+        <td></td>
+      </tr>
+      <tr>
+        <td><a class="xref" href="MediaBrowser.Model.Data.IDataContext.html">IDataContext</a></td>
+        <td><span class="parametername">dataContext</span></td>
+        <td></td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Threading.CancellationToken</span></td>
+        <td><span class="parametername">cancellationToken</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 class="returns">Returns</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="MediaBrowser.Model.Querying.QueryResult-1.html">QueryResult</a>&lt;<a class="xref" href="MediaBrowser.Controller.Entities.BaseItem.html">BaseItem</a>&gt;</td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  
+  
+  <a id="MediaBrowser_Controller_Api_BaseContentService_GetUserViewQuery_" data-uid="MediaBrowser.Controller.Api.BaseContentService.GetUserViewQuery*"></a>
+  <h4 id="MediaBrowser_Controller_Api_BaseContentService_GetUserViewQuery_MediaBrowser_Controller_Entities_User_MediaBrowser_Model_Entities_ContentSection_MediaBrowser_Model_Data_IDataContext_System_Threading_CancellationToken_" data-uid="MediaBrowser.Controller.Api.BaseContentService.GetUserViewQuery(MediaBrowser.Controller.Entities.User,MediaBrowser.Model.Entities.ContentSection,MediaBrowser.Model.Data.IDataContext,System.Threading.CancellationToken)">GetUserViewQuery(User, ContentSection, IDataContext, CancellationToken)</h4>
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected UserViewQuery GetUserViewQuery(User user, ContentSection section, IDataContext dataContext, CancellationToken cancellationToken)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="MediaBrowser.Controller.Entities.User.html">User</a></td>
+        <td><span class="parametername">user</span></td>
+        <td></td>
+      </tr>
+      <tr>
+        <td><a class="xref" href="MediaBrowser.Model.Entities.ContentSection.html">ContentSection</a></td>
+        <td><span class="parametername">section</span></td>
+        <td></td>
+      </tr>
+      <tr>
+        <td><a class="xref" href="MediaBrowser.Model.Data.IDataContext.html">IDataContext</a></td>
+        <td><span class="parametername">dataContext</span></td>
+        <td></td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Threading.CancellationToken</span></td>
+        <td><span class="parametername">cancellationToken</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 class="returns">Returns</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="MediaBrowser.Model.Library.UserViewQuery.html">UserViewQuery</a></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h3 id="implements">Implements</h3>
+  <div>
+      <a class="xref" href="MediaBrowser.Model.Services.IService.html">IService</a>
+  </div>
+  <div>
+      <a class="xref" href="MediaBrowser.Model.Services.IRequiresRequest.html">IRequiresRequest</a>
+  </div>
+  <h3 id="extensionmethods">Extension Methods</h3>
+  <div>
+      <a class="xref" href="Emby.Media.Common.Extensions.Extensions.html#Emby_Media_Common_Extensions_Extensions_JsonClone__1___0_MediaBrowser_Model_Serialization_IJsonSerializer_">Extensions.JsonClone&lt;T&gt;(T, IJsonSerializer)</a>
+  </div>
+  <div>
+      <a class="xref" href="Emby.Media.Common.Extensions.Extensions.html#Emby_Media_Common_Extensions_Extensions_JsonClone__1___0_System_Type_MediaBrowser_Model_Serialization_IJsonSerializer_">Extensions.JsonClone&lt;T&gt;(T, Type, IJsonSerializer)</a>
+  </div>
+</div>
+</article>
+          </div>
+          
+          <div class="hidden-sm col-md-2" role="complementary">
+            <div class="sideaffix">
+              <div class="contribution">
+                <ul class="nav">
+                </ul>
+              </div>
+              <div class="sdkversion Beta">
+                  SDK <span class="sdkVersionSpan"></span>
+              </div>
+              <nav class="bs-docs-sidebar hidden-print hidden-xs hidden-sm affix" id="affix">
+                <h5>On this Page</h5>
+                <div></div>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <footer>
+        <div class="grad-bottom"></div>
+        <div class="footer">
+          <div class="container">
+            <span class="pull-right">
+              <a href="#top">Back to Top</a>
+            </span>
+            Copyright 2022 © EMBY LLC.  Please see our <a class="lnk" href="https://emby.media/terms.html">terms of use</a> and <a class="lnk" href="https://emby.media/privacy.html">privacy policy</a>.
+            
+          </div>
+        </div>
+      </footer>
+    </div>
+    
+    <script type="text/javascript" src="../../styles/docfx.vendor.js"></script>
+    <script type="text/javascript" src="../../searchIndex.js"></script>
+    <script type="text/javascript" src="../../styles/lunr.min.js"></script>
+    <script type="text/javascript" src="../../styles/docfx.js"></script>
+    <script type="text/javascript" src="../../styles/main.js"></script>
+    <script src="https://emby.media/resources/site-switcher.js" data-site-switcher=".site-title-link" data-current-site="betadev"></script>
+  </body>
+</html>

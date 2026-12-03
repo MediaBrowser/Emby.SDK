@@ -77,6 +77,12 @@ public class PlayerStateInfo {
   @SerializedName("PlaybackRate")
   private Double playbackRate = null;
 
+  @SerializedName("AspectRatio")
+  private String aspectRatio = null;
+
+  @SerializedName("CustomZoom")
+  private Double customZoom = null;
+
   public PlayerStateInfo positionTicks(Long positionTicks) {
     this.positionTicks = positionTicks;
     return this;
@@ -383,6 +389,42 @@ public class PlayerStateInfo {
     this.playbackRate = playbackRate;
   }
 
+  public PlayerStateInfo aspectRatio(String aspectRatio) {
+    this.aspectRatio = aspectRatio;
+    return this;
+  }
+
+   /**
+   * Get aspectRatio
+   * @return aspectRatio
+  **/
+  @Schema(description = "")
+  public String getAspectRatio() {
+    return aspectRatio;
+  }
+
+  public void setAspectRatio(String aspectRatio) {
+    this.aspectRatio = aspectRatio;
+  }
+
+  public PlayerStateInfo customZoom(Double customZoom) {
+    this.customZoom = customZoom;
+    return this;
+  }
+
+   /**
+   * Get customZoom
+   * @return customZoom
+  **/
+  @Schema(description = "")
+  public Double getCustomZoom() {
+    return customZoom;
+  }
+
+  public void setCustomZoom(Double customZoom) {
+    this.customZoom = customZoom;
+  }
+
 
   @Override
   public boolean equals(java.lang.Object o) {
@@ -409,12 +451,14 @@ public class PlayerStateInfo {
         Objects.equals(this.sleepTimerEndTime, playerStateInfo.sleepTimerEndTime) &&
         Objects.equals(this.subtitleOffset, playerStateInfo.subtitleOffset) &&
         Objects.equals(this.shuffle, playerStateInfo.shuffle) &&
-        Objects.equals(this.playbackRate, playerStateInfo.playbackRate);
+        Objects.equals(this.playbackRate, playerStateInfo.playbackRate) &&
+        Objects.equals(this.aspectRatio, playerStateInfo.aspectRatio) &&
+        Objects.equals(this.customZoom, playerStateInfo.customZoom);
   }
 
   @Override
   public int hashCode() {
-    return Objects.hash(positionTicks, canSeek, isPaused, isMuted, volumeLevel, audioStreamIndex, subtitleStreamIndex, subtitleEnableReason, mediaSourceId, mediaSource, playMethod, repeatMode, sleepTimerMode, sleepTimerEndTime, subtitleOffset, shuffle, playbackRate);
+    return Objects.hash(positionTicks, canSeek, isPaused, isMuted, volumeLevel, audioStreamIndex, subtitleStreamIndex, subtitleEnableReason, mediaSourceId, mediaSource, playMethod, repeatMode, sleepTimerMode, sleepTimerEndTime, subtitleOffset, shuffle, playbackRate, aspectRatio, customZoom);
   }
 
 
@@ -440,6 +484,8 @@ public class PlayerStateInfo {
     sb.append("    subtitleOffset: ").append(toIndentedString(subtitleOffset)).append("\n");
     sb.append("    shuffle: ").append(toIndentedString(shuffle)).append("\n");
     sb.append("    playbackRate: ").append(toIndentedString(playbackRate)).append("\n");
+    sb.append("    aspectRatio: ").append(toIndentedString(aspectRatio)).append("\n");
+    sb.append("    customZoom: ").append(toIndentedString(customZoom)).append("\n");
     sb.append("}");
     return sb.toString();
   }

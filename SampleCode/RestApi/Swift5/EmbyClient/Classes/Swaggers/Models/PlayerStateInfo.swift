@@ -36,8 +36,10 @@ public struct PlayerStateInfo: Codable {
     public var subtitleOffset: Int?
     public var shuffle: Bool?
     public var playbackRate: Double?
+    public var aspectRatio: String?
+    public var customZoom: Double?
 
-    public init(positionTicks: Int64? = nil, canSeek: Bool? = nil, isPaused: Bool? = nil, isMuted: Bool? = nil, volumeLevel: Int? = nil, audioStreamIndex: Int? = nil, subtitleStreamIndex: Int? = nil, subtitleEnableReason: SubtitleEnableReason? = nil, mediaSourceId: String? = nil, mediaSource: MediaSourceInfo? = nil, playMethod: PlayMethod? = nil, repeatMode: RepeatMode? = nil, sleepTimerMode: SleepTimerMode? = nil, sleepTimerEndTime: Date? = nil, subtitleOffset: Int? = nil, shuffle: Bool? = nil, playbackRate: Double? = nil) {
+    public init(positionTicks: Int64? = nil, canSeek: Bool? = nil, isPaused: Bool? = nil, isMuted: Bool? = nil, volumeLevel: Int? = nil, audioStreamIndex: Int? = nil, subtitleStreamIndex: Int? = nil, subtitleEnableReason: SubtitleEnableReason? = nil, mediaSourceId: String? = nil, mediaSource: MediaSourceInfo? = nil, playMethod: PlayMethod? = nil, repeatMode: RepeatMode? = nil, sleepTimerMode: SleepTimerMode? = nil, sleepTimerEndTime: Date? = nil, subtitleOffset: Int? = nil, shuffle: Bool? = nil, playbackRate: Double? = nil, aspectRatio: String? = nil, customZoom: Double? = nil) {
         self.positionTicks = positionTicks
         self.canSeek = canSeek
         self.isPaused = isPaused
@@ -55,6 +57,8 @@ public struct PlayerStateInfo: Codable {
         self.subtitleOffset = subtitleOffset
         self.shuffle = shuffle
         self.playbackRate = playbackRate
+        self.aspectRatio = aspectRatio
+        self.customZoom = customZoom
     }
 
     public enum CodingKeys: String, CodingKey { 
@@ -75,6 +79,8 @@ public struct PlayerStateInfo: Codable {
         case subtitleOffset = "SubtitleOffset"
         case shuffle = "Shuffle"
         case playbackRate = "PlaybackRate"
+        case aspectRatio = "AspectRatio"
+        case customZoom = "CustomZoom"
     }
 
 }

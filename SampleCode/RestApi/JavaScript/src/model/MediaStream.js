@@ -20,7 +20,7 @@ import SubtitleLocationType from './SubtitleLocationType';
 /**
 * The MediaStream model module.
 * @module model/MediaStream
-* @version 4.11.0.21
+* @version 4.11.0.22
 */
 export default class MediaStream {
     /**
@@ -197,6 +197,9 @@ export default class MediaStream {
             }
             if (data.hasOwnProperty('ExtendedVideoSubType')) {
                 obj['ExtendedVideoSubType'] = ExtendedVideoSubTypes.constructFromObject(data['ExtendedVideoSubType']);
+            }
+            if (data.hasOwnProperty('DolbyVisionLevel')) {
+                obj['DolbyVisionLevel'] = ApiClient.convertToType(data['DolbyVisionLevel'], 'Number');
             }
             if (data.hasOwnProperty('ExtendedVideoSubTypeDescription')) {
                 obj['ExtendedVideoSubTypeDescription'] = ApiClient.convertToType(data['ExtendedVideoSubTypeDescription'], 'String');
@@ -458,6 +461,11 @@ export default class MediaStream {
     * @member {module:model/ExtendedVideoSubTypes} ExtendedVideoSubType
     */
     'ExtendedVideoSubType' = undefined;
+    /**
+    * The Dolby Vision level from the DOVI configuration record, independent of the base codec level.
+    * @member {Number} DolbyVisionLevel
+    */
+    'DolbyVisionLevel' = undefined;
     /**
     * The extended video sub\\-type description.
     * @member {String} ExtendedVideoSubTypeDescription

@@ -57,6 +57,18 @@ namespace Emby.ApiClient.Model
         public DateTimeOffset? SleepTimerEndTime { get; set; }
 
         /// <summary>
+        /// Gets or Sets AspectRatio
+        /// </summary>
+        /// <value>The AspectRatio.</value>
+        public string AspectRatio { get; set; }
+
+        /// <summary>
+        /// Gets or Sets CustomZoom
+        /// </summary>
+        /// <value>The CustomZoom.</value>
+        public double? CustomZoom { get; set; }
+
+        /// <summary>
         /// Gets or Sets EventName
         /// </summary>
         /// <value>The EventName.</value>
@@ -75,6 +87,8 @@ namespace Emby.ApiClient.Model
             sb.Append("  Shuffle: ").Append(Shuffle).Append("\n");
             sb.Append("  SleepTimerMode: ").Append(SleepTimerMode).Append("\n");
             sb.Append("  SleepTimerEndTime: ").Append(SleepTimerEndTime).Append("\n");
+            sb.Append("  AspectRatio: ").Append(AspectRatio).Append("\n");
+            sb.Append("  CustomZoom: ").Append(CustomZoom).Append("\n");
             sb.Append("  EventName: ").Append(EventName).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
@@ -127,6 +141,16 @@ namespace Emby.ApiClient.Model
                     this.SleepTimerEndTime.Equals(input.SleepTimerEndTime))
                 ) && 
                 (
+                    this.AspectRatio == input.AspectRatio ||
+                    (this.AspectRatio != null &&
+                    this.AspectRatio.Equals(input.AspectRatio))
+                ) && 
+                (
+                    this.CustomZoom == input.CustomZoom ||
+                    (this.CustomZoom != null &&
+                    this.CustomZoom.Equals(input.CustomZoom))
+                ) && 
+                (
                     this.EventName == input.EventName ||
                     (this.EventName != null &&
                     this.EventName.Equals(input.EventName))
@@ -152,6 +176,10 @@ namespace Emby.ApiClient.Model
                     hashCode = hashCode * 59 + this.SleepTimerMode.GetHashCode();
                 if (this.SleepTimerEndTime != null)
                     hashCode = hashCode * 59 + this.SleepTimerEndTime.GetHashCode();
+                if (this.AspectRatio != null)
+                    hashCode = hashCode * 59 + this.AspectRatio.GetHashCode();
+                if (this.CustomZoom != null)
+                    hashCode = hashCode * 59 + this.CustomZoom.GetHashCode();
                 if (this.EventName != null)
                     hashCode = hashCode * 59 + this.EventName.GetHashCode();
                 return hashCode;

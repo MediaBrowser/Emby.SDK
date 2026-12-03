@@ -312,6 +312,34 @@ public AudioMediaTypes AudioCodec { get; set; }</code></pre>
   </table>
   
   
+  <a id="Emby_Media_Model_Streams_AudioStream_AudioProfile_" data-uid="Emby.Media.Model.Streams.AudioStream.AudioProfile*"></a>
+  <h4 id="Emby_Media_Model_Streams_AudioStream_AudioProfile" data-uid="Emby.Media.Model.Streams.AudioStream.AudioProfile">AudioProfile</h4>
+  <div class="markdown level1 summary"><p>Gets or sets the profile.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Display(Name = &quot;Profile&quot;, Description = &quot;The audio codec profile&quot;)]
+public AudioCodecProfiles? AudioProfile { get; set; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Nullable</span>&lt;<a class="xref" href="Emby.Media.Model.Enums.AudioCodecProfiles.html">AudioCodecProfiles</a>&gt;</td>
+        <td><p>The profile.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  
+  
   <a id="Emby_Media_Model_Streams_AudioStream_BitRate_" data-uid="Emby.Media.Model.Streams.AudioStream.BitRate*"></a>
   <h4 id="Emby_Media_Model_Streams_AudioStream_BitRate" data-uid="Emby.Media.Model.Streams.AudioStream.BitRate">BitRate</h4>
   <div class="markdown level1 summary"><p>Gets or sets the bit rate.</p>
@@ -458,7 +486,7 @@ public int? Channels { get; set; }</code></pre>
   <div class="markdown level1 conceptual"></div>
   <h5 class="decalaration">Declaration</h5>
   <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">[Display(Name = &quot;Profile&quot;, Description = &quot;The video encoding profile&quot;)]
+    <pre><code class="lang-csharp hljs">[Browsable(false)]
 public string Profile { get; set; }</code></pre>
   </div>
   <h5 class="propertyValue">Property Value</h5>

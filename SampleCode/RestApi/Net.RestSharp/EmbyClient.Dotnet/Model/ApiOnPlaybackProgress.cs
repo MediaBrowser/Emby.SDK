@@ -31,14 +31,18 @@ namespace EmbyClient.Dotnet.Model
         /// <param name="shuffle">shuffle.</param>
         /// <param name="sleepTimerMode">sleepTimerMode.</param>
         /// <param name="sleepTimerEndTime">sleepTimerEndTime.</param>
+        /// <param name="aspectRatio">aspectRatio.</param>
+        /// <param name="customZoom">customZoom.</param>
         /// <param name="eventName">eventName.</param>
-        public ApiOnPlaybackProgress(int? playlistIndex = default(int?), int? playlistLength = default(int?), bool? shuffle = default(bool?), SleepTimerMode sleepTimerMode = default(SleepTimerMode), DateTimeOffset? sleepTimerEndTime = default(DateTimeOffset?), ProgressEvent eventName = default(ProgressEvent))
+        public ApiOnPlaybackProgress(int? playlistIndex = default(int?), int? playlistLength = default(int?), bool? shuffle = default(bool?), SleepTimerMode sleepTimerMode = default(SleepTimerMode), DateTimeOffset? sleepTimerEndTime = default(DateTimeOffset?), string aspectRatio = default(string), double? customZoom = default(double?), ProgressEvent eventName = default(ProgressEvent))
         {
             this.PlaylistIndex = playlistIndex;
             this.PlaylistLength = playlistLength;
             this.Shuffle = shuffle;
             this.SleepTimerMode = sleepTimerMode;
             this.SleepTimerEndTime = sleepTimerEndTime;
+            this.AspectRatio = aspectRatio;
+            this.CustomZoom = customZoom;
             this.EventName = eventName;
         }
         
@@ -73,6 +77,18 @@ namespace EmbyClient.Dotnet.Model
         public DateTimeOffset? SleepTimerEndTime { get; set; }
 
         /// <summary>
+        /// Gets or Sets AspectRatio
+        /// </summary>
+        [DataMember(Name="AspectRatio", EmitDefaultValue=false)]
+        public string AspectRatio { get; set; }
+
+        /// <summary>
+        /// Gets or Sets CustomZoom
+        /// </summary>
+        [DataMember(Name="CustomZoom", EmitDefaultValue=false)]
+        public double? CustomZoom { get; set; }
+
+        /// <summary>
         /// Gets or Sets EventName
         /// </summary>
         [DataMember(Name="EventName", EmitDefaultValue=false)]
@@ -91,6 +107,8 @@ namespace EmbyClient.Dotnet.Model
             sb.Append("  Shuffle: ").Append(Shuffle).Append("\n");
             sb.Append("  SleepTimerMode: ").Append(SleepTimerMode).Append("\n");
             sb.Append("  SleepTimerEndTime: ").Append(SleepTimerEndTime).Append("\n");
+            sb.Append("  AspectRatio: ").Append(AspectRatio).Append("\n");
+            sb.Append("  CustomZoom: ").Append(CustomZoom).Append("\n");
             sb.Append("  EventName: ").Append(EventName).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
@@ -152,6 +170,16 @@ namespace EmbyClient.Dotnet.Model
                     this.SleepTimerEndTime.Equals(input.SleepTimerEndTime))
                 ) && 
                 (
+                    this.AspectRatio == input.AspectRatio ||
+                    (this.AspectRatio != null &&
+                    this.AspectRatio.Equals(input.AspectRatio))
+                ) && 
+                (
+                    this.CustomZoom == input.CustomZoom ||
+                    (this.CustomZoom != null &&
+                    this.CustomZoom.Equals(input.CustomZoom))
+                ) && 
+                (
                     this.EventName == input.EventName ||
                     (this.EventName != null &&
                     this.EventName.Equals(input.EventName))
@@ -177,6 +205,10 @@ namespace EmbyClient.Dotnet.Model
                     hashCode = hashCode * 59 + this.SleepTimerMode.GetHashCode();
                 if (this.SleepTimerEndTime != null)
                     hashCode = hashCode * 59 + this.SleepTimerEndTime.GetHashCode();
+                if (this.AspectRatio != null)
+                    hashCode = hashCode * 59 + this.AspectRatio.GetHashCode();
+                if (this.CustomZoom != null)
+                    hashCode = hashCode * 59 + this.CustomZoom.GetHashCode();
                 if (this.EventName != null)
                     hashCode = hashCode * 59 + this.EventName.GetHashCode();
                 return hashCode;

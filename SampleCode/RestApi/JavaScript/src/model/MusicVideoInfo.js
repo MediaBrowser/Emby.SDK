@@ -16,7 +16,7 @@ import ProviderIdDictionary from './ProviderIdDictionary';
 /**
 * The MusicVideoInfo model module.
 * @module model/MusicVideoInfo
-* @version 4.11.0.21
+* @version 4.11.0.22
 */
 export default class MusicVideoInfo {
     /**

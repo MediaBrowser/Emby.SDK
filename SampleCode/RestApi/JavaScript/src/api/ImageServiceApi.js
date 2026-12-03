@@ -16,7 +16,7 @@ import ImageType from '../model/ImageType';
 /**
 * ImageService service.
 * @module api/ImageServiceApi
-* @version 4.11.0.21
+* @version 4.11.0.22
 */
 export default class ImageServiceApi {
 

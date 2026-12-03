@@ -123,6 +123,12 @@ namespace Emby.ApiClient.Model
         public string AspectRatio { get; set; }
 
         /// <summary>
+        /// Gets or Sets CustomZoom
+        /// </summary>
+        /// <value>The CustomZoom.</value>
+        public double? CustomZoom { get; set; }
+
+        /// <summary>
         /// Gets or Sets EventName
         /// </summary>
         /// <value>The EventName.</value>
@@ -236,6 +242,7 @@ namespace Emby.ApiClient.Model
             sb.Append("  VolumeLevel: ").Append(VolumeLevel).Append("\n");
             sb.Append("  Brightness: ").Append(Brightness).Append("\n");
             sb.Append("  AspectRatio: ").Append(AspectRatio).Append("\n");
+            sb.Append("  CustomZoom: ").Append(CustomZoom).Append("\n");
             sb.Append("  EventName: ").Append(EventName).Append("\n");
             sb.Append("  PlayMethod: ").Append(PlayMethod).Append("\n");
             sb.Append("  RepeatMode: ").Append(RepeatMode).Append("\n");
@@ -358,6 +365,11 @@ namespace Emby.ApiClient.Model
                     this.AspectRatio.Equals(input.AspectRatio))
                 ) && 
                 (
+                    this.CustomZoom == input.CustomZoom ||
+                    (this.CustomZoom != null &&
+                    this.CustomZoom.Equals(input.CustomZoom))
+                ) && 
+                (
                     this.EventName == input.EventName ||
                     (this.EventName != null &&
                     this.EventName.Equals(input.EventName))
@@ -476,6 +488,8 @@ namespace Emby.ApiClient.Model
                     hashCode = hashCode * 59 + this.Brightness.GetHashCode();
                 if (this.AspectRatio != null)
                     hashCode = hashCode * 59 + this.AspectRatio.GetHashCode();
+                if (this.CustomZoom != null)
+                    hashCode = hashCode * 59 + this.CustomZoom.GetHashCode();
                 if (this.EventName != null)
                     hashCode = hashCode * 59 + this.EventName.GetHashCode();
                 if (this.PlayMethod != null)

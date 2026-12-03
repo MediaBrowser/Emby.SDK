@@ -34,6 +34,7 @@ type PlaybackStartInfo struct {
 	VolumeLevel int32 `json:"VolumeLevel,omitempty"`
 	Brightness int32 `json:"Brightness,omitempty"`
 	AspectRatio string `json:"AspectRatio,omitempty"`
+	CustomZoom float64 `json:"CustomZoom,omitempty"`
 	EventName *ProgressEvent `json:"EventName,omitempty"`
 	PlayMethod *PlayMethod `json:"PlayMethod,omitempty"`
 	RepeatMode *RepeatMode `json:"RepeatMode,omitempty"`

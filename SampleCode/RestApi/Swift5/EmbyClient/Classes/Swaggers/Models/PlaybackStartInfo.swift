@@ -35,6 +35,7 @@ public struct PlaybackStartInfo: Codable {
     public var volumeLevel: Int?
     public var brightness: Int?
     public var aspectRatio: String?
+    public var customZoom: Double?
     public var eventName: ProgressEvent?
     public var playMethod: PlayMethod?
     public var repeatMode: RepeatMode?
@@ -56,7 +57,7 @@ public struct PlaybackStartInfo: Codable {
     /** The position ticks. */
     public var positionTicks: Int64?
 
-    public init(canSeek: Bool? = nil, nowPlayingQueue: [QueueItem]? = nil, playlistItemId: String? = nil, sessionId: String? = nil, audioStreamIndex: Int? = nil, subtitleStreamIndex: Int? = nil, subtitleEnableReason: SubtitleEnableReason? = nil, isPaused: Bool? = nil, playlistIndex: Int? = nil, playlistLength: Int? = nil, isMuted: Bool? = nil, runTimeTicks: Int64? = nil, playbackStartTimeTicks: Int64? = nil, volumeLevel: Int? = nil, brightness: Int? = nil, aspectRatio: String? = nil, eventName: ProgressEvent? = nil, playMethod: PlayMethod? = nil, repeatMode: RepeatMode? = nil, sleepTimerMode: SleepTimerMode? = nil, sleepTimerEndTime: Date? = nil, shuffle: Bool? = nil, subtitleOffset: Int? = nil, playbackRate: Double? = nil, playlistItemIds: [String]? = nil, playSessionId: String? = nil, itemId: String? = nil, liveStreamId: String? = nil, mediaSourceId: String? = nil, item: BaseItemDto? = nil, positionTicks: Int64? = nil) {
+    public init(canSeek: Bool? = nil, nowPlayingQueue: [QueueItem]? = nil, playlistItemId: String? = nil, sessionId: String? = nil, audioStreamIndex: Int? = nil, subtitleStreamIndex: Int? = nil, subtitleEnableReason: SubtitleEnableReason? = nil, isPaused: Bool? = nil, playlistIndex: Int? = nil, playlistLength: Int? = nil, isMuted: Bool? = nil, runTimeTicks: Int64? = nil, playbackStartTimeTicks: Int64? = nil, volumeLevel: Int? = nil, brightness: Int? = nil, aspectRatio: String? = nil, customZoom: Double? = nil, eventName: ProgressEvent? = nil, playMethod: PlayMethod? = nil, repeatMode: RepeatMode? = nil, sleepTimerMode: SleepTimerMode? = nil, sleepTimerEndTime: Date? = nil, shuffle: Bool? = nil, subtitleOffset: Int? = nil, playbackRate: Double? = nil, playlistItemIds: [String]? = nil, playSessionId: String? = nil, itemId: String? = nil, liveStreamId: String? = nil, mediaSourceId: String? = nil, item: BaseItemDto? = nil, positionTicks: Int64? = nil) {
         self.canSeek = canSeek
         self.nowPlayingQueue = nowPlayingQueue
         self.playlistItemId = playlistItemId
@@ -73,6 +74,7 @@ public struct PlaybackStartInfo: Codable {
         self.volumeLevel = volumeLevel
         self.brightness = brightness
         self.aspectRatio = aspectRatio
+        self.customZoom = customZoom
         self.eventName = eventName
         self.playMethod = playMethod
         self.repeatMode = repeatMode
@@ -107,6 +109,7 @@ public struct PlaybackStartInfo: Codable {
         case volumeLevel = "VolumeLevel"
         case brightness = "Brightness"
         case aspectRatio = "AspectRatio"
+        case customZoom = "CustomZoom"
         case eventName = "EventName"
         case playMethod = "PlayMethod"
         case repeatMode = "RepeatMode"

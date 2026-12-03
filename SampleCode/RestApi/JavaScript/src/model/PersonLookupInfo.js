@@ -16,7 +16,7 @@ import ProviderIdDictionary from './ProviderIdDictionary';
 /**
 * The PersonLookupInfo model module.
 * @module model/PersonLookupInfo
-* @version 4.11.0.21
+* @version 4.11.0.22
 */
 export default class PersonLookupInfo {
     /**

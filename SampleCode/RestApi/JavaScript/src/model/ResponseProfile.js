@@ -16,7 +16,7 @@ import ProfileCondition from './ProfileCondition';
 /**
 * The ResponseProfile model module.
 * @module model/ResponseProfile
-* @version 4.11.0.21
+* @version 4.11.0.22
 */
 export default class ResponseProfile {
     /**

@@ -35,7 +35,8 @@ public enum ProgressEvent {
   PLAYBACKRATECHANGE("PlaybackRateChange"),
   SHUFFLECHANGE("ShuffleChange"),
   SLEEPTIMERCHANGE("SleepTimerChange"),
-  SEEKED("Seeked");
+  SEEKED("Seeked"),
+  ASPECTRATIOCHANGED("AspectRatioChanged");
 
   private String value;
 

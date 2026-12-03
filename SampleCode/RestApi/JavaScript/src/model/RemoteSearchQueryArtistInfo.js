@@ -15,7 +15,7 @@ import ArtistInfo from './ArtistInfo';
 /**
 * The RemoteSearchQueryArtistInfo model module.
 * @module model/RemoteSearchQueryArtistInfo
-* @version 4.11.0.21
+* @version 4.11.0.22
 */
 export default class RemoteSearchQueryArtistInfo {
     /**

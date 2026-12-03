@@ -117,13 +117,23 @@
   <div class="inheritance">
     <h5>Inheritance</h5>
     <div class="level0"><span class="xref">System.Object</span></div>
-    <div class="level1"><span class="xref">NextUpQuery</span></div>
+    <div class="level1"><a class="xref" href="MediaBrowser.Model.Querying.BaseQuery.html">BaseQuery</a></div>
+    <div class="level2"><span class="xref">NextUpQuery</span></div>
+  </div>
+  <div class="inheritedMembers">
+    <h5>Inherited Members</h5>
+    <div>
+      <a class="xref" href="MediaBrowser.Model.Querying.BaseQuery.html#MediaBrowser_Model_Querying_BaseQuery_StartIndex">BaseQuery.StartIndex</a>
+    </div>
+    <div>
+      <a class="xref" href="MediaBrowser.Model.Querying.BaseQuery.html#MediaBrowser_Model_Querying_BaseQuery_Limit">BaseQuery.Limit</a>
+    </div>
   </div>
   <h6><strong>Namespace</strong>: <a class="xref" href="MediaBrowser.Model.Querying.html">MediaBrowser.Model.Querying</a></h6>
   <h6><strong>Assembly</strong>: MediaBrowser.Model.dll</h6>
   <h5 id="MediaBrowser_Model_Querying_NextUpQuery_syntax">Syntax</h5>
   <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public class NextUpQuery</code></pre>
+    <pre><code class="lang-csharp hljs">public class NextUpQuery : BaseQuery</code></pre>
   </div>
   <h3 id="properties">Properties
   </h3>
@@ -312,33 +322,6 @@
   </table>
   
   
-  <a id="MediaBrowser_Model_Querying_NextUpQuery_Limit_" data-uid="MediaBrowser.Model.Querying.NextUpQuery.Limit*"></a>
-  <h4 id="MediaBrowser_Model_Querying_NextUpQuery_Limit" data-uid="MediaBrowser.Model.Querying.NextUpQuery.Limit">Limit</h4>
-  <div class="markdown level1 summary"><p>The maximum number of items to return</p>
-</div>
-  <div class="markdown level1 conceptual"></div>
-  <h5 class="decalaration">Declaration</h5>
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public int? Limit { get; set; }</code></pre>
-  </div>
-  <h5 class="propertyValue">Property Value</h5>
-  <table class="table table-bordered table-striped table-condensed">
-    <thead>
-      <tr>
-        <th>Type</th>
-        <th>Description</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><span class="xref">System.Nullable</span>&lt;<span class="xref">System.Int32</span>&gt;</td>
-        <td><p>The limit.</p>
-</td>
-      </tr>
-    </tbody>
-  </table>
-  
-  
   <a id="MediaBrowser_Model_Querying_NextUpQuery_NotSyncedToTargetId_" data-uid="MediaBrowser.Model.Querying.NextUpQuery.NotSyncedToTargetId*"></a>
   <h4 id="MediaBrowser_Model_Querying_NextUpQuery_NotSyncedToTargetId" data-uid="MediaBrowser.Model.Querying.NextUpQuery.NotSyncedToTargetId">NotSyncedToTargetId</h4>
   <div class="markdown level1 summary"></div>
@@ -412,33 +395,6 @@
       <tr>
         <td><span class="xref">System.Int64</span></td>
         <td><p>The series id.</p>
-</td>
-      </tr>
-    </tbody>
-  </table>
-  
-  
-  <a id="MediaBrowser_Model_Querying_NextUpQuery_StartIndex_" data-uid="MediaBrowser.Model.Querying.NextUpQuery.StartIndex*"></a>
-  <h4 id="MediaBrowser_Model_Querying_NextUpQuery_StartIndex" data-uid="MediaBrowser.Model.Querying.NextUpQuery.StartIndex">StartIndex</h4>
-  <div class="markdown level1 summary"><p>Skips over a given number of items within the results. Use for paging.</p>
-</div>
-  <div class="markdown level1 conceptual"></div>
-  <h5 class="decalaration">Declaration</h5>
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public int? StartIndex { get; set; }</code></pre>
-  </div>
-  <h5 class="propertyValue">Property Value</h5>
-  <table class="table table-bordered table-striped table-condensed">
-    <thead>
-      <tr>
-        <th>Type</th>
-        <th>Description</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><span class="xref">System.Nullable</span>&lt;<span class="xref">System.Int32</span>&gt;</td>
-        <td><p>The start index.</p>
 </td>
       </tr>
     </tbody>

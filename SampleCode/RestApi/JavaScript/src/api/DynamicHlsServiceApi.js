@@ -15,7 +15,7 @@ import SubtitleDeliveryMethod from '../model/SubtitleDeliveryMethod';
 /**
 * DynamicHlsService service.
 * @module api/DynamicHlsServiceApi
-* @version 4.11.0.21
+* @version 4.11.0.22
 */
 export default class DynamicHlsServiceApi {
 

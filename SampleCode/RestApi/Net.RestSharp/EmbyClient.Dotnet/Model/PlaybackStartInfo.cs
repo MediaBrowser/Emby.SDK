@@ -42,6 +42,7 @@ namespace EmbyClient.Dotnet.Model
         /// <param name="volumeLevel">The volume level..</param>
         /// <param name="brightness">brightness.</param>
         /// <param name="aspectRatio">aspectRatio.</param>
+        /// <param name="customZoom">customZoom.</param>
         /// <param name="eventName">eventName.</param>
         /// <param name="playMethod">playMethod.</param>
         /// <param name="repeatMode">repeatMode.</param>
@@ -57,7 +58,7 @@ namespace EmbyClient.Dotnet.Model
         /// <param name="mediaSourceId">The media version identifier..</param>
         /// <param name="item">item.</param>
         /// <param name="positionTicks">The position ticks..</param>
-        public PlaybackStartInfo(bool? canSeek = default(bool?), List<QueueItem> nowPlayingQueue = default(List<QueueItem>), string playlistItemId = default(string), string sessionId = default(string), int? audioStreamIndex = default(int?), int? subtitleStreamIndex = default(int?), SubtitleEnableReason subtitleEnableReason = default(SubtitleEnableReason), bool? isPaused = default(bool?), int? playlistIndex = default(int?), int? playlistLength = default(int?), bool? isMuted = default(bool?), long? runTimeTicks = default(long?), long? playbackStartTimeTicks = default(long?), int? volumeLevel = default(int?), int? brightness = default(int?), string aspectRatio = default(string), ProgressEvent eventName = default(ProgressEvent), PlayMethod playMethod = default(PlayMethod), RepeatMode repeatMode = default(RepeatMode), SleepTimerMode sleepTimerMode = default(SleepTimerMode), DateTimeOffset? sleepTimerEndTime = default(DateTimeOffset?), bool? shuffle = default(bool?), int? subtitleOffset = default(int?), double? playbackRate = default(double?), List<string> playlistItemIds = default(List<string>), string playSessionId = default(string), string itemId = default(string), string liveStreamId = default(string), string mediaSourceId = default(string), BaseItemDto item = default(BaseItemDto), long? positionTicks = default(long?))
+        public PlaybackStartInfo(bool? canSeek = default(bool?), List<QueueItem> nowPlayingQueue = default(List<QueueItem>), string playlistItemId = default(string), string sessionId = default(string), int? audioStreamIndex = default(int?), int? subtitleStreamIndex = default(int?), SubtitleEnableReason subtitleEnableReason = default(SubtitleEnableReason), bool? isPaused = default(bool?), int? playlistIndex = default(int?), int? playlistLength = default(int?), bool? isMuted = default(bool?), long? runTimeTicks = default(long?), long? playbackStartTimeTicks = default(long?), int? volumeLevel = default(int?), int? brightness = default(int?), string aspectRatio = default(string), double? customZoom = default(double?), ProgressEvent eventName = default(ProgressEvent), PlayMethod playMethod = default(PlayMethod), RepeatMode repeatMode = default(RepeatMode), SleepTimerMode sleepTimerMode = default(SleepTimerMode), DateTimeOffset? sleepTimerEndTime = default(DateTimeOffset?), bool? shuffle = default(bool?), int? subtitleOffset = default(int?), double? playbackRate = default(double?), List<string> playlistItemIds = default(List<string>), string playSessionId = default(string), string itemId = default(string), string liveStreamId = default(string), string mediaSourceId = default(string), BaseItemDto item = default(BaseItemDto), long? positionTicks = default(long?))
         {
             this.CanSeek = canSeek;
             this.NowPlayingQueue = nowPlayingQueue;
@@ -75,6 +76,7 @@ namespace EmbyClient.Dotnet.Model
             this.VolumeLevel = volumeLevel;
             this.Brightness = brightness;
             this.AspectRatio = aspectRatio;
+            this.CustomZoom = customZoom;
             this.EventName = eventName;
             this.PlayMethod = playMethod;
             this.RepeatMode = repeatMode;
@@ -196,6 +198,12 @@ namespace EmbyClient.Dotnet.Model
         public string AspectRatio { get; set; }
 
         /// <summary>
+        /// Gets or Sets CustomZoom
+        /// </summary>
+        [DataMember(Name="CustomZoom", EmitDefaultValue=false)]
+        public double? CustomZoom { get; set; }
+
+        /// <summary>
         /// Gets or Sets EventName
         /// </summary>
         [DataMember(Name="EventName", EmitDefaultValue=false)]
@@ -314,6 +322,7 @@ namespace EmbyClient.Dotnet.Model
             sb.Append("  VolumeLevel: ").Append(VolumeLevel).Append("\n");
             sb.Append("  Brightness: ").Append(Brightness).Append("\n");
             sb.Append("  AspectRatio: ").Append(AspectRatio).Append("\n");
+            sb.Append("  CustomZoom: ").Append(CustomZoom).Append("\n");
             sb.Append("  EventName: ").Append(EventName).Append("\n");
             sb.Append("  PlayMethod: ").Append(PlayMethod).Append("\n");
             sb.Append("  RepeatMode: ").Append(RepeatMode).Append("\n");
@@ -445,6 +454,11 @@ namespace EmbyClient.Dotnet.Model
                     this.AspectRatio.Equals(input.AspectRatio))
                 ) && 
                 (
+                    this.CustomZoom == input.CustomZoom ||
+                    (this.CustomZoom != null &&
+                    this.CustomZoom.Equals(input.CustomZoom))
+                ) && 
+                (
                     this.EventName == input.EventName ||
                     (this.EventName != null &&
                     this.EventName.Equals(input.EventName))
@@ -563,6 +577,8 @@ namespace EmbyClient.Dotnet.Model
                     hashCode = hashCode * 59 + this.Brightness.GetHashCode();
                 if (this.AspectRatio != null)
                     hashCode = hashCode * 59 + this.AspectRatio.GetHashCode();
+                if (this.CustomZoom != null)
+                    hashCode = hashCode * 59 + this.CustomZoom.GetHashCode();
                 if (this.EventName != null)
                     hashCode = hashCode * 59 + this.EventName.GetHashCode();
                 if (this.PlayMethod != null)

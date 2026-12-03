@@ -27,6 +27,8 @@ class ApiOnPlaybackProgress(object):
         'shuffle': 'bool',
         'sleep_timer_mode': 'SleepTimerMode',
         'sleep_timer_end_time': 'datetime',
+        'aspect_ratio': 'str',
+        'custom_zoom': 'float',
         'event_name': 'ProgressEvent'
     }
 
@@ -36,16 +38,20 @@ class ApiOnPlaybackProgress(object):
         'shuffle': 'Shuffle',
         'sleep_timer_mode': 'SleepTimerMode',
         'sleep_timer_end_time': 'SleepTimerEndTime',
+        'aspect_ratio': 'AspectRatio',
+        'custom_zoom': 'CustomZoom',
         'event_name': 'EventName'
     }
 
-    def __init__(self, playlist_index=None, playlist_length=None, shuffle=None, sleep_timer_mode=None, sleep_timer_end_time=None, event_name=None):  # noqa: E501
+    def __init__(self, playlist_index=None, playlist_length=None, shuffle=None, sleep_timer_mode=None, sleep_timer_end_time=None, aspect_ratio=None, custom_zoom=None, event_name=None):  # noqa: E501
         """ApiOnPlaybackProgress - a model defined in Swagger"""  # noqa: E501
         self._playlist_index = None
         self._playlist_length = None
         self._shuffle = None
         self._sleep_timer_mode = None
         self._sleep_timer_end_time = None
+        self._aspect_ratio = None
+        self._custom_zoom = None
         self._event_name = None
         self.discriminator = None
         if playlist_index is not None:
@@ -58,6 +64,10 @@ class ApiOnPlaybackProgress(object):
             self.sleep_timer_mode = sleep_timer_mode
         if sleep_timer_end_time is not None:
             self.sleep_timer_end_time = sleep_timer_end_time
+        if aspect_ratio is not None:
+            self.aspect_ratio = aspect_ratio
+        if custom_zoom is not None:
+            self.custom_zoom = custom_zoom
         if event_name is not None:
             self.event_name = event_name
 
@@ -165,6 +175,48 @@ class ApiOnPlaybackProgress(object):
         """
 
         self._sleep_timer_end_time = sleep_timer_end_time
+
+    @property
+    def aspect_ratio(self):
+        """Gets the aspect_ratio of this ApiOnPlaybackProgress.  # noqa: E501
+
+
+        :return: The aspect_ratio of this ApiOnPlaybackProgress.  # noqa: E501
+        :rtype: str
+        """
+        return self._aspect_ratio
+
+    @aspect_ratio.setter
+    def aspect_ratio(self, aspect_ratio):
+        """Sets the aspect_ratio of this ApiOnPlaybackProgress.
+
+
+        :param aspect_ratio: The aspect_ratio of this ApiOnPlaybackProgress.  # noqa: E501
+        :type: str
+        """
+
+        self._aspect_ratio = aspect_ratio
+
+    @property
+    def custom_zoom(self):
+        """Gets the custom_zoom of this ApiOnPlaybackProgress.  # noqa: E501
+
+
+        :return: The custom_zoom of this ApiOnPlaybackProgress.  # noqa: E501
+        :rtype: float
+        """
+        return self._custom_zoom
+
+    @custom_zoom.setter
+    def custom_zoom(self, custom_zoom):
+        """Sets the custom_zoom of this ApiOnPlaybackProgress.
+
+
+        :param custom_zoom: The custom_zoom of this ApiOnPlaybackProgress.  # noqa: E501
+        :type: float
+        """
+
+        self._custom_zoom = custom_zoom
 
     @property
     def event_name(self):

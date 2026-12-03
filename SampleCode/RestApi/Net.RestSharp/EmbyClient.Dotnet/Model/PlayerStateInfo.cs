@@ -43,7 +43,9 @@ namespace EmbyClient.Dotnet.Model
         /// <param name="subtitleOffset">subtitleOffset.</param>
         /// <param name="shuffle">shuffle.</param>
         /// <param name="playbackRate">playbackRate.</param>
-        public PlayerStateInfo(long? positionTicks = default(long?), bool? canSeek = default(bool?), bool? isPaused = default(bool?), bool? isMuted = default(bool?), int? volumeLevel = default(int?), int? audioStreamIndex = default(int?), int? subtitleStreamIndex = default(int?), SubtitleEnableReason subtitleEnableReason = default(SubtitleEnableReason), string mediaSourceId = default(string), MediaSourceInfo mediaSource = default(MediaSourceInfo), PlayMethod playMethod = default(PlayMethod), RepeatMode repeatMode = default(RepeatMode), SleepTimerMode sleepTimerMode = default(SleepTimerMode), DateTimeOffset? sleepTimerEndTime = default(DateTimeOffset?), int? subtitleOffset = default(int?), bool? shuffle = default(bool?), double? playbackRate = default(double?))
+        /// <param name="aspectRatio">aspectRatio.</param>
+        /// <param name="customZoom">customZoom.</param>
+        public PlayerStateInfo(long? positionTicks = default(long?), bool? canSeek = default(bool?), bool? isPaused = default(bool?), bool? isMuted = default(bool?), int? volumeLevel = default(int?), int? audioStreamIndex = default(int?), int? subtitleStreamIndex = default(int?), SubtitleEnableReason subtitleEnableReason = default(SubtitleEnableReason), string mediaSourceId = default(string), MediaSourceInfo mediaSource = default(MediaSourceInfo), PlayMethod playMethod = default(PlayMethod), RepeatMode repeatMode = default(RepeatMode), SleepTimerMode sleepTimerMode = default(SleepTimerMode), DateTimeOffset? sleepTimerEndTime = default(DateTimeOffset?), int? subtitleOffset = default(int?), bool? shuffle = default(bool?), double? playbackRate = default(double?), string aspectRatio = default(string), double? customZoom = default(double?))
         {
             this.PositionTicks = positionTicks;
             this.CanSeek = canSeek;
@@ -62,6 +64,8 @@ namespace EmbyClient.Dotnet.Model
             this.SubtitleOffset = subtitleOffset;
             this.Shuffle = shuffle;
             this.PlaybackRate = playbackRate;
+            this.AspectRatio = aspectRatio;
+            this.CustomZoom = customZoom;
         }
         
         /// <summary>
@@ -175,6 +179,18 @@ namespace EmbyClient.Dotnet.Model
         public double? PlaybackRate { get; set; }
 
         /// <summary>
+        /// Gets or Sets AspectRatio
+        /// </summary>
+        [DataMember(Name="AspectRatio", EmitDefaultValue=false)]
+        public string AspectRatio { get; set; }
+
+        /// <summary>
+        /// Gets or Sets CustomZoom
+        /// </summary>
+        [DataMember(Name="CustomZoom", EmitDefaultValue=false)]
+        public double? CustomZoom { get; set; }
+
+        /// <summary>
         /// Returns the string presentation of the object
         /// </summary>
         /// <returns>String presentation of the object</returns>
@@ -199,6 +215,8 @@ namespace EmbyClient.Dotnet.Model
             sb.Append("  SubtitleOffset: ").Append(SubtitleOffset).Append("\n");
             sb.Append("  Shuffle: ").Append(Shuffle).Append("\n");
             sb.Append("  PlaybackRate: ").Append(PlaybackRate).Append("\n");
+            sb.Append("  AspectRatio: ").Append(AspectRatio).Append("\n");
+            sb.Append("  CustomZoom: ").Append(CustomZoom).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
         }
@@ -317,6 +335,16 @@ namespace EmbyClient.Dotnet.Model
                     this.PlaybackRate == input.PlaybackRate ||
                     (this.PlaybackRate != null &&
                     this.PlaybackRate.Equals(input.PlaybackRate))
+                ) && 
+                (
+                    this.AspectRatio == input.AspectRatio ||
+                    (this.AspectRatio != null &&
+                    this.AspectRatio.Equals(input.AspectRatio))
+                ) && 
+                (
+                    this.CustomZoom == input.CustomZoom ||
+                    (this.CustomZoom != null &&
+                    this.CustomZoom.Equals(input.CustomZoom))
                 );
         }
 
@@ -363,6 +391,10 @@ namespace EmbyClient.Dotnet.Model
                     hashCode = hashCode * 59 + this.Shuffle.GetHashCode();
                 if (this.PlaybackRate != null)
                     hashCode = hashCode * 59 + this.PlaybackRate.GetHashCode();
+                if (this.AspectRatio != null)
+                    hashCode = hashCode * 59 + this.AspectRatio.GetHashCode();
+                if (this.CustomZoom != null)
+                    hashCode = hashCode * 59 + this.CustomZoom.GetHashCode();
                 return hashCode;
             }
         }

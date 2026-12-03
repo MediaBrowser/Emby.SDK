@@ -38,6 +38,7 @@ class PlaybackStartInfo(object):
         'volume_level': 'int',
         'brightness': 'int',
         'aspect_ratio': 'str',
+        'custom_zoom': 'float',
         'event_name': 'ProgressEvent',
         'play_method': 'PlayMethod',
         'repeat_mode': 'RepeatMode',
@@ -72,6 +73,7 @@ class PlaybackStartInfo(object):
         'volume_level': 'VolumeLevel',
         'brightness': 'Brightness',
         'aspect_ratio': 'AspectRatio',
+        'custom_zoom': 'CustomZoom',
         'event_name': 'EventName',
         'play_method': 'PlayMethod',
         'repeat_mode': 'RepeatMode',
@@ -89,7 +91,7 @@ class PlaybackStartInfo(object):
         'position_ticks': 'PositionTicks'
     }
 
-    def __init__(self, can_seek=None, now_playing_queue=None, playlist_item_id=None, session_id=None, audio_stream_index=None, subtitle_stream_index=None, subtitle_enable_reason=None, is_paused=None, playlist_index=None, playlist_length=None, is_muted=None, run_time_ticks=None, playback_start_time_ticks=None, volume_level=None, brightness=None, aspect_ratio=None, event_name=None, play_method=None, repeat_mode=None, sleep_timer_mode=None, sleep_timer_end_time=None, shuffle=None, subtitle_offset=None, playback_rate=None, playlist_item_ids=None, play_session_id=None, item_id=None, live_stream_id=None, media_source_id=None, item=None, position_ticks=None):  # noqa: E501
+    def __init__(self, can_seek=None, now_playing_queue=None, playlist_item_id=None, session_id=None, audio_stream_index=None, subtitle_stream_index=None, subtitle_enable_reason=None, is_paused=None, playlist_index=None, playlist_length=None, is_muted=None, run_time_ticks=None, playback_start_time_ticks=None, volume_level=None, brightness=None, aspect_ratio=None, custom_zoom=None, event_name=None, play_method=None, repeat_mode=None, sleep_timer_mode=None, sleep_timer_end_time=None, shuffle=None, subtitle_offset=None, playback_rate=None, playlist_item_ids=None, play_session_id=None, item_id=None, live_stream_id=None, media_source_id=None, item=None, position_ticks=None):  # noqa: E501
         """PlaybackStartInfo - a model defined in Swagger"""  # noqa: E501
         self._can_seek = None
         self._now_playing_queue = None
@@ -107,6 +109,7 @@ class PlaybackStartInfo(object):
         self._volume_level = None
         self._brightness = None
         self._aspect_ratio = None
+        self._custom_zoom = None
         self._event_name = None
         self._play_method = None
         self._repeat_mode = None
@@ -155,6 +158,8 @@ class PlaybackStartInfo(object):
             self.brightness = brightness
         if aspect_ratio is not None:
             self.aspect_ratio = aspect_ratio
+        if custom_zoom is not None:
+            self.custom_zoom = custom_zoom
         if event_name is not None:
             self.event_name = event_name
         if play_method is not None:
@@ -535,6 +540,27 @@ class PlaybackStartInfo(object):
         """
 
         self._aspect_ratio = aspect_ratio
+
+    @property
+    def custom_zoom(self):
+        """Gets the custom_zoom of this PlaybackStartInfo.  # noqa: E501
+
+
+        :return: The custom_zoom of this PlaybackStartInfo.  # noqa: E501
+        :rtype: float
+        """
+        return self._custom_zoom
+
+    @custom_zoom.setter
+    def custom_zoom(self, custom_zoom):
+        """Sets the custom_zoom of this PlaybackStartInfo.
+
+
+        :param custom_zoom: The custom_zoom of this PlaybackStartInfo.  # noqa: E501
+        :type: float
+        """
+
+        self._custom_zoom = custom_zoom
 
     @property
     def event_name(self):

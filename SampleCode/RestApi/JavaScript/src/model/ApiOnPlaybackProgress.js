@@ -16,7 +16,7 @@ import SleepTimerMode from './SleepTimerMode';
 /**
 * The ApiOnPlaybackProgress model module.
 * @module model/ApiOnPlaybackProgress
-* @version 4.11.0.21
+* @version 4.11.0.22
 */
 export default class ApiOnPlaybackProgress {
     /**
@@ -58,6 +58,12 @@ export default class ApiOnPlaybackProgress {
             if (data.hasOwnProperty('SleepTimerEndTime')) {
                 obj['SleepTimerEndTime'] = ApiClient.convertToType(data['SleepTimerEndTime'], 'Date');
             }
+            if (data.hasOwnProperty('AspectRatio')) {
+                obj['AspectRatio'] = ApiClient.convertToType(data['AspectRatio'], 'String');
+            }
+            if (data.hasOwnProperty('CustomZoom')) {
+                obj['CustomZoom'] = ApiClient.convertToType(data['CustomZoom'], 'Number');
+            }
             if (data.hasOwnProperty('EventName')) {
                 obj['EventName'] = ProgressEvent.constructFromObject(data['EventName']);
             }
@@ -85,6 +91,14 @@ export default class ApiOnPlaybackProgress {
     * @member {Date} SleepTimerEndTime
     */
     'SleepTimerEndTime' = undefined;
+    /**
+    * @member {String} AspectRatio
+    */
+    'AspectRatio' = undefined;
+    /**
+    * @member {Number} CustomZoom
+    */
+    'CustomZoom' = undefined;
     /**
     * @member {module:model/ProgressEvent} EventName
     */

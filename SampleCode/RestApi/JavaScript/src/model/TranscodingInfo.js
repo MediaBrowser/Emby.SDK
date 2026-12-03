@@ -18,7 +18,7 @@ import TupleDoubleDouble from './TupleDoubleDouble';
 /**
 * The TranscodingInfo model module.
 * @module model/TranscodingInfo
-* @version 4.11.0.21
+* @version 4.11.0.22
 */
 export default class TranscodingInfo {
     /**

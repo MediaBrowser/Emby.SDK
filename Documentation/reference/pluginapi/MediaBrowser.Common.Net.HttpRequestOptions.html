@@ -905,6 +905,64 @@ public string LogUrl { get; set; }</code></pre>
   </table>
   
   
+  <a id="MediaBrowser_Common_Net_HttpRequestOptions_RateLimitRequests_" data-uid="MediaBrowser.Common.Net.HttpRequestOptions.RateLimitRequests*"></a>
+  <h4 id="MediaBrowser_Common_Net_HttpRequestOptions_RateLimitRequests" data-uid="MediaBrowser.Common.Net.HttpRequestOptions.RateLimitRequests">RateLimitRequests</h4>
+  <div class="markdown level1 summary"><p>Gets or sets the maximum number of network requests in each rolling <a class="xref" href="MediaBrowser.Common.Net.HttpRequestOptions.html#MediaBrowser_Common_Net_HttpRequestOptions_RateLimitWindow">RateLimitWindow</a>.
+Requests with the same host and rate limit share an allowance, regardless of connection settings.
+Cached responses do not consume the allowance. Redirects followed by the HTTP handler share the original request's slot.
+Set both rate limit properties to zero to disable limiting.
+A slot remains occupied until the network response or its content stream is disposed, even after the window expires.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int RateLimitRequests { get; set; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Int32</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  
+  
+  <a id="MediaBrowser_Common_Net_HttpRequestOptions_RateLimitWindow_" data-uid="MediaBrowser.Common.Net.HttpRequestOptions.RateLimitWindow*"></a>
+  <h4 id="MediaBrowser_Common_Net_HttpRequestOptions_RateLimitWindow" data-uid="MediaBrowser.Common.Net.HttpRequestOptions.RateLimitWindow">RateLimitWindow</h4>
+  <div class="markdown level1 summary"><p>Gets or sets the rolling window for <a class="xref" href="MediaBrowser.Common.Net.HttpRequestOptions.html#MediaBrowser_Common_Net_HttpRequestOptions_RateLimitRequests">RateLimitRequests</a>.
+Both values must be positive when rate limiting is enabled. Waiting respects <a class="xref" href="MediaBrowser.Common.Net.HttpRequestOptions.html#MediaBrowser_Common_Net_HttpRequestOptions_CancellationToken">CancellationToken</a>
+and does not count toward <a class="xref" href="MediaBrowser.Common.Net.HttpRequestOptions.html#MediaBrowser_Common_Net_HttpRequestOptions_TimeoutMs">TimeoutMs</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public TimeSpan RateLimitWindow { get; set; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.TimeSpan</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  
+  
   <a id="MediaBrowser_Common_Net_HttpRequestOptions_Referer_" data-uid="MediaBrowser.Common.Net.HttpRequestOptions.Referer*"></a>
   <h4 id="MediaBrowser_Common_Net_HttpRequestOptions_Referer" data-uid="MediaBrowser.Common.Net.HttpRequestOptions.Referer">Referer</h4>
   <div class="markdown level1 summary"><p>Gets or sets the referrer.</p>
