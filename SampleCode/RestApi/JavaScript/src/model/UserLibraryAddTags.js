@@ -15,7 +15,7 @@ import NameIdPair from './NameIdPair';
 /**
 * The UserLibraryAddTags model module.
 * @module model/UserLibraryAddTags
-* @version 4.11.0.22
+* @version 4.11.0.24
 */
 export default class UserLibraryAddTags {
     /**

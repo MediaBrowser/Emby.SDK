@@ -16,7 +16,7 @@ import SleepTimerMode from './SleepTimerMode';
 /**
 * The ApiOnPlaybackProgress model module.
 * @module model/ApiOnPlaybackProgress
-* @version 4.11.0.22
+* @version 4.11.0.24
 */
 export default class ApiOnPlaybackProgress {
     /**

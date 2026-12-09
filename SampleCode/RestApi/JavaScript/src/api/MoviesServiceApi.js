@@ -15,7 +15,7 @@ import RecommendationDto from '../model/RecommendationDto';
 /**
 * MoviesService service.
 * @module api/MoviesServiceApi
-* @version 4.11.0.22
+* @version 4.11.0.24
 */
 export default class MoviesServiceApi {
 

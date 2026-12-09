@@ -15,7 +15,7 @@ import UserDto from './UserDto';
 /**
 * The QueryResultUserDto model module.
 * @module model/QueryResultUserDto
-* @version 4.11.0.22
+* @version 4.11.0.24
 */
 export default class QueryResultUserDto {
     /**

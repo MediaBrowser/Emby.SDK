@@ -12,4 +12,5 @@ public enum PlaybackErrorCode: String, Codable {
     case notAllowed = "NotAllowed"
     case noCompatibleStream = "NoCompatibleStream"
     case rateLimitExceeded = "RateLimitExceeded"
+    case planLimitExceeded = "PlanLimitExceeded"
 }

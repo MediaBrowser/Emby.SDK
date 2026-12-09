@@ -18,7 +18,7 @@ import ParentalRating from './ParentalRating';
 /**
 * The MetadataEditorInfo model module.
 * @module model/MetadataEditorInfo
-* @version 4.11.0.22
+* @version 4.11.0.24
 */
 export default class MetadataEditorInfo {
     /**

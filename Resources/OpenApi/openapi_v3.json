@@ -8,7 +8,7 @@
       "name": "Emby Developer Forum",
       "url": "https://emby.media/community/index.php?/forum/47-developer-api"
     },
-    "version": "4.11.0.22"
+    "version": "4.11.0.24"
   },
   "servers": [
     {
@@ -118956,7 +118956,8 @@
         "enum": [
           "NotAllowed",
           "NoCompatibleStream",
-          "RateLimitExceeded"
+          "RateLimitExceeded",
+          "PlanLimitExceeded"
         ],
         "type": "string",
         "x-internal-ref-name": "MediaBrowser.Model.Dlna.PlaybackErrorCode"

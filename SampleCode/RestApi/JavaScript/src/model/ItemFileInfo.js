@@ -16,7 +16,7 @@ import ItemFileType from './ItemFileType';
 /**
 * The ItemFileInfo model module.
 * @module model/ItemFileInfo
-* @version 4.11.0.22
+* @version 4.11.0.24
 */
 export default class ItemFileInfo {
     /**

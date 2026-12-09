@@ -6,7 +6,7 @@ info:
   contact:
     name: Emby Developer Forum
     url: https://emby.media/community/index.php?/forum/47-developer-api
-  version: 4.11.0.22
+  version: 4.11.0.24
 externalDocs:
   description: embyDEV - REST API Documentation
   url: https://dev.emby.media/doc/restapi/index.html
@@ -116303,6 +116303,7 @@ components:
       - NotAllowed
       - NoCompatibleStream
       - RateLimitExceeded
+      - PlanLimitExceeded
       x-internal-ref-name: MediaBrowser.Model.Dlna.PlaybackErrorCode
     Library.PostUpdatedMedia:
       type: object

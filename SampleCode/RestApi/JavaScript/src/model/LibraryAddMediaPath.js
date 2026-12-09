@@ -15,7 +15,7 @@ import MediaPathInfo from './MediaPathInfo';
 /**
 * The LibraryAddMediaPath model module.
 * @module model/LibraryAddMediaPath
-* @version 4.11.0.22
+* @version 4.11.0.24
 */
 export default class LibraryAddMediaPath {
     /**

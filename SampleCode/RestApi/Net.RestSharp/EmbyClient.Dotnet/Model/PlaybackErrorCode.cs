@@ -37,5 +37,10 @@ namespace EmbyClient.Dotnet.Model
         /// Enum RateLimitExceeded for value: RateLimitExceeded
         /// </summary>
         [EnumMember(Value = "RateLimitExceeded")]
-        RateLimitExceeded = 3    }
+        RateLimitExceeded = 3,
+        /// <summary>
+        /// Enum PlanLimitExceeded for value: PlanLimitExceeded
+        /// </summary>
+        [EnumMember(Value = "PlanLimitExceeded")]
+        PlanLimitExceeded = 4    }
 }

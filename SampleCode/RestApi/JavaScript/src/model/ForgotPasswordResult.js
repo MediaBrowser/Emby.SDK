@@ -15,7 +15,7 @@ import ForgotPasswordAction from './ForgotPasswordAction';
 /**
 * The ForgotPasswordResult model module.
 * @module model/ForgotPasswordResult
-* @version 4.11.0.22
+* @version 4.11.0.24
 */
 export default class ForgotPasswordResult {
     /**

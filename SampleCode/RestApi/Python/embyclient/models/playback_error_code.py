@@ -21,6 +21,7 @@ class PlaybackErrorCode(object):
     NOTALLOWED = "NotAllowed"
     NOCOMPATIBLESTREAM = "NoCompatibleStream"
     RATELIMITEXCEEDED = "RateLimitExceeded"
+    PLANLIMITEXCEEDED = "PlanLimitExceeded"
     """
     Attributes:
       swagger_types (dict): The key is attribute name

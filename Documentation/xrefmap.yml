@@ -2164,6 +2164,12 @@ references:
   commentId: P:Emby.Media.Model.DiagnosticsModel.TranscodingDiagnosticsInfo.ReleaseCode
   fullName: Emby.Media.Model.DiagnosticsModel.TranscodingDiagnosticsInfo.ReleaseCode
   nameWithType: TranscodingDiagnosticsInfo.ReleaseCode
+- uid: Emby.Media.Model.DiagnosticsModel.TranscodingDiagnosticsInfo.Timestamp
+  name: Timestamp
+  href: reference/pluginapi/Emby.Media.Model.DiagnosticsModel.TranscodingDiagnosticsInfo.html#Emby_Media_Model_DiagnosticsModel_TranscodingDiagnosticsInfo_Timestamp
+  commentId: P:Emby.Media.Model.DiagnosticsModel.TranscodingDiagnosticsInfo.Timestamp
+  fullName: Emby.Media.Model.DiagnosticsModel.TranscodingDiagnosticsInfo.Timestamp
+  nameWithType: TranscodingDiagnosticsInfo.Timestamp
 - uid: Emby.Media.Model.DiagnosticsModel.TranscodingDiagnosticsInfo.VaInfo
   name: VaInfo
   href: reference/pluginapi/Emby.Media.Model.DiagnosticsModel.TranscodingDiagnosticsInfo.html#Emby_Media_Model_DiagnosticsModel_TranscodingDiagnosticsInfo_VaInfo
@@ -53020,12 +53026,12 @@ references:
   commentId: M:MediaBrowser.Controller.Library.ILibraryManager.GetItemPeople(MediaBrowser.Controller.Entities.InternalPeopleQuery)
   fullName: MediaBrowser.Controller.Library.ILibraryManager.GetItemPeople(MediaBrowser.Controller.Entities.InternalPeopleQuery)
   nameWithType: ILibraryManager.GetItemPeople(InternalPeopleQuery)
-- uid: MediaBrowser.Controller.Library.ILibraryManager.GetItems(MediaBrowser.Controller.Entities.User,MediaBrowser.Controller.Api.BaseItemsRequest,MediaBrowser.Controller.Dto.DtoOptions,MediaBrowser.Model.Entities.ContentSection,MediaBrowser.Model.Data.IDataContext,System.Threading.CancellationToken)
-  name: GetItems(User, BaseItemsRequest, DtoOptions, ContentSection, IDataContext, CancellationToken)
-  href: reference/pluginapi/MediaBrowser.Controller.Library.ILibraryManager.html#MediaBrowser_Controller_Library_ILibraryManager_GetItems_MediaBrowser_Controller_Entities_User_MediaBrowser_Controller_Api_BaseItemsRequest_MediaBrowser_Controller_Dto_DtoOptions_MediaBrowser_Model_Entities_ContentSection_MediaBrowser_Model_Data_IDataContext_System_Threading_CancellationToken_
-  commentId: M:MediaBrowser.Controller.Library.ILibraryManager.GetItems(MediaBrowser.Controller.Entities.User,MediaBrowser.Controller.Api.BaseItemsRequest,MediaBrowser.Controller.Dto.DtoOptions,MediaBrowser.Model.Entities.ContentSection,MediaBrowser.Model.Data.IDataContext,System.Threading.CancellationToken)
-  fullName: MediaBrowser.Controller.Library.ILibraryManager.GetItems(MediaBrowser.Controller.Entities.User, MediaBrowser.Controller.Api.BaseItemsRequest, MediaBrowser.Controller.Dto.DtoOptions, MediaBrowser.Model.Entities.ContentSection, MediaBrowser.Model.Data.IDataContext, System.Threading.CancellationToken)
-  nameWithType: ILibraryManager.GetItems(User, BaseItemsRequest, DtoOptions, ContentSection, IDataContext, CancellationToken)
+- uid: MediaBrowser.Controller.Library.ILibraryManager.GetItems(MediaBrowser.Controller.Entities.User,MediaBrowser.Controller.Api.BaseItemsRequest,MediaBrowser.Model.Services.IRequest,MediaBrowser.Controller.Dto.DtoOptions,MediaBrowser.Model.Entities.ContentSection,MediaBrowser.Model.Data.IDataContext,System.Threading.CancellationToken)
+  name: GetItems(User, BaseItemsRequest, IRequest, DtoOptions, ContentSection, IDataContext, CancellationToken)
+  href: reference/pluginapi/MediaBrowser.Controller.Library.ILibraryManager.html#MediaBrowser_Controller_Library_ILibraryManager_GetItems_MediaBrowser_Controller_Entities_User_MediaBrowser_Controller_Api_BaseItemsRequest_MediaBrowser_Model_Services_IRequest_MediaBrowser_Controller_Dto_DtoOptions_MediaBrowser_Model_Entities_ContentSection_MediaBrowser_Model_Data_IDataContext_System_Threading_CancellationToken_
+  commentId: M:MediaBrowser.Controller.Library.ILibraryManager.GetItems(MediaBrowser.Controller.Entities.User,MediaBrowser.Controller.Api.BaseItemsRequest,MediaBrowser.Model.Services.IRequest,MediaBrowser.Controller.Dto.DtoOptions,MediaBrowser.Model.Entities.ContentSection,MediaBrowser.Model.Data.IDataContext,System.Threading.CancellationToken)
+  fullName: MediaBrowser.Controller.Library.ILibraryManager.GetItems(MediaBrowser.Controller.Entities.User, MediaBrowser.Controller.Api.BaseItemsRequest, MediaBrowser.Model.Services.IRequest, MediaBrowser.Controller.Dto.DtoOptions, MediaBrowser.Model.Entities.ContentSection, MediaBrowser.Model.Data.IDataContext, System.Threading.CancellationToken)
+  nameWithType: ILibraryManager.GetItems(User, BaseItemsRequest, IRequest, DtoOptions, ContentSection, IDataContext, CancellationToken)
 - uid: MediaBrowser.Controller.Library.ILibraryManager.GetItemsResult(MediaBrowser.Controller.Entities.InternalItemsQuery)
   name: GetItemsResult(InternalItemsQuery)
   href: reference/pluginapi/MediaBrowser.Controller.Library.ILibraryManager.html#MediaBrowser_Controller_Library_ILibraryManager_GetItemsResult_MediaBrowser_Controller_Entities_InternalItemsQuery_
@@ -60863,6 +60869,12 @@ references:
   commentId: F:MediaBrowser.Controller.Net.SecurityExceptionFeature.ReadServerConfiguration
   fullName: MediaBrowser.Controller.Net.SecurityExceptionFeature.ReadServerConfiguration
   nameWithType: SecurityExceptionFeature.ReadServerConfiguration
+- uid: MediaBrowser.Controller.Net.SecurityExceptionFeature.RemoteControl
+  name: RemoteControl
+  href: reference/pluginapi/MediaBrowser.Controller.Net.SecurityExceptionFeature.html#MediaBrowser_Controller_Net_SecurityExceptionFeature_RemoteControl
+  commentId: F:MediaBrowser.Controller.Net.SecurityExceptionFeature.RemoteControl
+  fullName: MediaBrowser.Controller.Net.SecurityExceptionFeature.RemoteControl
+  nameWithType: SecurityExceptionFeature.RemoteControl
 - uid: MediaBrowser.Controller.Net.SecurityExceptionFeature.ShareContent
   name: ShareContent
   href: reference/pluginapi/MediaBrowser.Controller.Net.SecurityExceptionFeature.html#MediaBrowser_Controller_Net_SecurityExceptionFeature_ShareContent
@@ -68792,6 +68804,12 @@ references:
   commentId: P:MediaBrowser.Model.Configuration.EncodingOptions.DeinterlaceMethod
   fullName: MediaBrowser.Model.Configuration.EncodingOptions.DeinterlaceMethod
   nameWithType: EncodingOptions.DeinterlaceMethod
+- uid: MediaBrowser.Model.Configuration.EncodingOptions.DisabledToneMappingFormats
+  name: DisabledToneMappingFormats
+  href: reference/pluginapi/MediaBrowser.Model.Configuration.EncodingOptions.html#MediaBrowser_Model_Configuration_EncodingOptions_DisabledToneMappingFormats
+  commentId: P:MediaBrowser.Model.Configuration.EncodingOptions.DisabledToneMappingFormats
+  fullName: MediaBrowser.Model.Configuration.EncodingOptions.DisabledToneMappingFormats
+  nameWithType: EncodingOptions.DisabledToneMappingFormats
 - uid: MediaBrowser.Model.Configuration.EncodingOptions.DownMixAudioBoost
   name: DownMixAudioBoost
   href: reference/pluginapi/MediaBrowser.Model.Configuration.EncodingOptions.html#MediaBrowser_Model_Configuration_EncodingOptions_DownMixAudioBoost
@@ -72338,6 +72356,12 @@ references:
   commentId: F:MediaBrowser.Model.Dlna.PlaybackErrorCode.NotAllowed
   fullName: MediaBrowser.Model.Dlna.PlaybackErrorCode.NotAllowed
   nameWithType: PlaybackErrorCode.NotAllowed
+- uid: MediaBrowser.Model.Dlna.PlaybackErrorCode.PlanLimitExceeded
+  name: PlanLimitExceeded
+  href: reference/pluginapi/MediaBrowser.Model.Dlna.PlaybackErrorCode.html#MediaBrowser_Model_Dlna_PlaybackErrorCode_PlanLimitExceeded
+  commentId: F:MediaBrowser.Model.Dlna.PlaybackErrorCode.PlanLimitExceeded
+  fullName: MediaBrowser.Model.Dlna.PlaybackErrorCode.PlanLimitExceeded
+  nameWithType: PlaybackErrorCode.PlanLimitExceeded
 - uid: MediaBrowser.Model.Dlna.PlaybackErrorCode.RateLimitExceeded
   name: RateLimitExceeded
   href: reference/pluginapi/MediaBrowser.Model.Dlna.PlaybackErrorCode.html#MediaBrowser_Model_Dlna_PlaybackErrorCode_RateLimitExceeded

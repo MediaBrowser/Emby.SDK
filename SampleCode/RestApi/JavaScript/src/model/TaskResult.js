@@ -15,7 +15,7 @@ import TaskCompletionStatus from './TaskCompletionStatus';
 /**
 * The TaskResult model module.
 * @module model/TaskResult
-* @version 4.11.0.22
+* @version 4.11.0.24
 */
 export default class TaskResult {
     /**

@@ -21,7 +21,8 @@ import com.google.gson.stream.JsonWriter;
 public enum PlaybackErrorCode {
   NOTALLOWED("NotAllowed"),
   NOCOMPATIBLESTREAM("NoCompatibleStream"),
-  RATELIMITEXCEEDED("RateLimitExceeded");
+  RATELIMITEXCEEDED("RateLimitExceeded"),
+  PLANLIMITEXCEEDED("PlanLimitExceeded");
 
   private String value;
 

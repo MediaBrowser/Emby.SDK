@@ -15,7 +15,7 @@ import EditObjectContainer from '../model/EditObjectContainer';
 /**
 * FfmpegOptionsService service.
 * @module api/FfmpegOptionsServiceApi
-* @version 4.11.0.22
+* @version 4.11.0.24
 */
 export default class FfmpegOptionsServiceApi {
 

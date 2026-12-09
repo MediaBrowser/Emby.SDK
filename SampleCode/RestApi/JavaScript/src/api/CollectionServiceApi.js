@@ -15,7 +15,7 @@ import CollectionsCollectionCreationResult from '../model/CollectionsCollectionC
 /**
 * CollectionService service.
 * @module api/CollectionServiceApi
-* @version 4.11.0.22
+* @version 4.11.0.24
 */
 export default class CollectionServiceApi {
 

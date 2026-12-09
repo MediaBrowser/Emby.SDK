@@ -15,7 +15,7 @@ import LibraryMediaUpdateInfo from './LibraryMediaUpdateInfo';
 /**
 * The LibraryPostUpdatedMedia model module.
 * @module model/LibraryPostUpdatedMedia
-* @version 4.11.0.22
+* @version 4.11.0.24
 */
 export default class LibraryPostUpdatedMedia {
     /**

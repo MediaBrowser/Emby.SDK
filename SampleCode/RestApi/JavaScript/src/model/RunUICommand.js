@@ -14,7 +14,7 @@ import ApiClient from '../ApiClient';
 /**
 * The RunUICommand model module.
 * @module model/RunUICommand
-* @version 4.11.0.22
+* @version 4.11.0.24
 */
 export default class RunUICommand {
     /**

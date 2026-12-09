@@ -17,7 +17,7 @@ import TranscodeSeekInfo from './TranscodeSeekInfo';
 /**
 * The TranscodingProfile model module.
 * @module model/TranscodingProfile
-* @version 4.11.0.22
+* @version 4.11.0.24
 */
 export default class TranscodingProfile {
     /**

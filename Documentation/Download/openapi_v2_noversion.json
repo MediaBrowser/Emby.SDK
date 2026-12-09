@@ -85516,7 +85516,8 @@
       "enum": [
         "NotAllowed",
         "NoCompatibleStream",
-        "RateLimitExceeded"
+        "RateLimitExceeded",
+        "PlanLimitExceeded"
       ],
       "type": "string",
       "x-internal-ref-name": "MediaBrowser.Model.Dlna.PlaybackErrorCode"

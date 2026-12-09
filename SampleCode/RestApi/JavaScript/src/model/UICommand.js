@@ -15,7 +15,7 @@ import EnumsUICommandType from './EnumsUICommandType';
 /**
 * The UICommand model module.
 * @module model/UICommand
-* @version 4.11.0.22
+* @version 4.11.0.24
 */
 export default class UICommand {
     /**

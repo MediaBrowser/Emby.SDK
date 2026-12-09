@@ -17,7 +17,7 @@ import ProviderIdDictionary from './ProviderIdDictionary';
 /**
 * The SeriesInfo model module.
 * @module model/SeriesInfo
-* @version 4.11.0.22
+* @version 4.11.0.24
 */
 export default class SeriesInfo {
     /**

@@ -15,7 +15,7 @@ import PersonLookupInfo from './PersonLookupInfo';
 /**
 * The RemoteSearchQueryPersonLookupInfo model module.
 * @module model/RemoteSearchQueryPersonLookupInfo
-* @version 4.11.0.22
+* @version 4.11.0.24
 */
 export default class RemoteSearchQueryPersonLookupInfo {
     /**

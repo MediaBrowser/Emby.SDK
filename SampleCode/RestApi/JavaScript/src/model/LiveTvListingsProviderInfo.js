@@ -15,7 +15,7 @@ import NameValuePair from './NameValuePair';
 /**
 * The LiveTvListingsProviderInfo model module.
 * @module model/LiveTvListingsProviderInfo
-* @version 4.11.0.22
+* @version 4.11.0.24
 */
 export default class LiveTvListingsProviderInfo {
     /**

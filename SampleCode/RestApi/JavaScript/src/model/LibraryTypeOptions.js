@@ -17,7 +17,7 @@ import LibraryOptionInfo from './LibraryOptionInfo';
 /**
 * The LibraryTypeOptions model module.
 * @module model/LibraryTypeOptions
-* @version 4.11.0.22
+* @version 4.11.0.24
 */
 export default class LibraryTypeOptions {
     /**

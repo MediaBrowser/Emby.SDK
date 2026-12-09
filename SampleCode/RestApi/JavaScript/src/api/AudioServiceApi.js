@@ -15,7 +15,7 @@ import SubtitleDeliveryMethod from '../model/SubtitleDeliveryMethod';
 /**
 * AudioService service.
 * @module api/AudioServiceApi
-* @version 4.11.0.22
+* @version 4.11.0.24
 */
 export default class AudioServiceApi {
 

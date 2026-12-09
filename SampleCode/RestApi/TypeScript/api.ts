@@ -4,7 +4,7 @@
  * Emby Server REST API (BETA)
  * Explore the Emby Server API
  *
- * OpenAPI spec version: 4.11.0.22
+ * OpenAPI spec version: 4.11.0.24
  * 
  *
  * NOTE: This file is auto generated.
@@ -11482,7 +11482,8 @@ export interface PlayRequest {
 export enum PlaybackErrorCode {
     NotAllowed = <any> 'NotAllowed',
     NoCompatibleStream = <any> 'NoCompatibleStream',
-    RateLimitExceeded = <any> 'RateLimitExceeded'
+    RateLimitExceeded = <any> 'RateLimitExceeded',
+    PlanLimitExceeded = <any> 'PlanLimitExceeded'
 }
 /**
  * 

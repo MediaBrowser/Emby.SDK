@@ -34,6 +34,12 @@ export default class PlaybackErrorCode {
          */
         RateLimitExceeded = "RateLimitExceeded";
 
+        /**
+         * value: "PlanLimitExceeded"
+         * @const
+         */
+        PlanLimitExceeded = "PlanLimitExceeded";
+
 
     /**
     * Returns a <code>PlaybackErrorCode</code> enum value from a Javascript object name.

@@ -14,7 +14,7 @@ import ApiClient from "../ApiClient";
 /**
 * LiveStreamService service.
 * @module api/LiveStreamServiceApi
-* @version 4.11.0.22
+* @version 4.11.0.24
 */
 export default class LiveStreamServiceApi {
 

@@ -14,7 +14,7 @@ import ApiClient from '../ApiClient';
 /**
 * The LibraryRenameVirtualFolder model module.
 * @module model/LibraryRenameVirtualFolder
-* @version 4.11.0.22
+* @version 4.11.0.24
 */
 export default class LibraryRenameVirtualFolder {
     /**
