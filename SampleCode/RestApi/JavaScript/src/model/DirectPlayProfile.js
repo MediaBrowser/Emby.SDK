@@ -15,7 +15,7 @@ import DlnaProfileType from './DlnaProfileType';
 /**
 * The DirectPlayProfile model module.
 * @module model/DirectPlayProfile
-* @version 4.11.0.24
+* @version 4.11.0.26
 */
 export default class DirectPlayProfile {
     /**

@@ -31,4 +31,6 @@ const (
 	COMPOSERS_MetadataFields MetadataFields = "Composers"
 	ARTISTS_MetadataFields MetadataFields = "Artists"
 	ALBUM_ARTISTS_MetadataFields MetadataFields = "AlbumArtists"
+	PRODUCTION_YEAR_MetadataFields MetadataFields = "ProductionYear"
+	PREMIERE_DATE_MetadataFields MetadataFields = "PremiereDate"
 )

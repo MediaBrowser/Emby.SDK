@@ -16,7 +16,7 @@ import PluginsConfigurationPageType from './PluginsConfigurationPageType';
 /**
 * The ApiConfigurationPageInfo model module.
 * @module model/ApiConfigurationPageInfo
-* @version 4.11.0.24
+* @version 4.11.0.26
 */
 export default class ApiConfigurationPageInfo {
     /**
@@ -51,6 +51,9 @@ export default class ApiConfigurationPageInfo {
             }
             if (data.hasOwnProperty('EnableInUserMenu')) {
                 obj['EnableInUserMenu'] = ApiClient.convertToType(data['EnableInUserMenu'], 'Boolean');
+            }
+            if (data.hasOwnProperty('EnableInLibraryMenu')) {
+                obj['EnableInLibraryMenu'] = ApiClient.convertToType(data['EnableInLibraryMenu'], 'Boolean');
             }
             if (data.hasOwnProperty('FeatureId')) {
                 obj['FeatureId'] = ApiClient.convertToType(data['FeatureId'], 'String');
@@ -101,6 +104,10 @@ export default class ApiConfigurationPageInfo {
     * @member {Boolean} EnableInUserMenu
     */
     'EnableInUserMenu' = undefined;
+    /**
+    * @member {Boolean} EnableInLibraryMenu
+    */
+    'EnableInLibraryMenu' = undefined;
     /**
     * @member {String} FeatureId
     */

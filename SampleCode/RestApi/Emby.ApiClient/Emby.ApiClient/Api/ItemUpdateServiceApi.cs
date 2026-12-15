@@ -41,6 +41,34 @@ namespace Emby.ApiClient.Api
         public ApiClient ApiClient {get; }
 
         /// <summary>
+        /// Gets editable metadata fields and their initial values for one or more items
+        /// </summary>
+        /// <remarks>
+        /// Requires authentication as user
+        /// </remarks>
+        /// <param name="itemIds">A comma-separated list of item IDs</param>
+        /// <returns>Task of ApiResponse (BulkMetadataEditorInfo)</returns>
+        public async Task<RestResponse<BulkMetadataEditorInfo>> GetItemsBulkmetadataeditor (string itemIds)
+        {
+            // verify the required parameter 'itemIds' is set
+            if (itemIds == null)
+            {
+                throw new ApiException("Missing required parameter 'itemIds' when calling ItemUpdateServiceApi->GetItemsBulkmetadataeditor");
+            }
+            
+            var request = new RestRequest("/Items/BulkMetadataEditor", Method.Get);
+
+            if (itemIds != null)
+            {
+                request.AddQueryParameter("ItemIds", this.ApiClient.ParameterToString(itemIds));
+            }
+
+            // make the HTTP request
+            var localVarResponse = await this.ApiClient.RestClient.ExecuteAsync<BulkMetadataEditorInfo>(request).ConfigureAwait(false);
+            return localVarResponse;
+        }
+
+        /// <summary>
         /// Gets metadata editor info for an item
         /// </summary>
         /// <remarks>
@@ -65,6 +93,62 @@ namespace Emby.ApiClient.Api
 
             // make the HTTP request
             var localVarResponse = await this.ApiClient.RestClient.ExecuteAsync<MetadataEditorInfo>(request).ConfigureAwait(false);
+            return localVarResponse;
+        }
+
+        /// <summary>
+        /// Updates metadata fields for one or more items
+        /// </summary>
+        /// <remarks>
+        /// Requires authentication as user
+        /// </remarks>
+        /// <param name="body">UpdateBulkMetadata</param>
+        /// <returns>Task of ApiResponse</returns>
+        public async Task<RestResponse<Object>> PostItemsBulkmetadataeditor (UpdateBulkMetadata body)
+        {
+            // verify the required parameter 'body' is set
+            if (body == null)
+            {
+                throw new ApiException("Missing required parameter 'body' when calling ItemUpdateServiceApi->PostItemsBulkmetadataeditor");
+            }
+            
+            var request = new RestRequest("/Items/BulkMetadataEditor", Method.Post);
+
+            if (body != null)
+            {
+                request.AddJsonBody(body);
+            }
+            
+            // make the HTTP request
+            var localVarResponse = await this.ApiClient.RestClient.ExecuteAsync<Object>(request).ConfigureAwait(false);
+            return localVarResponse;
+        }
+
+        /// <summary>
+        /// Gets editable metadata for selections too large for a query string
+        /// </summary>
+        /// <remarks>
+        /// Requires authentication as user
+        /// </remarks>
+        /// <param name="body">QueryBulkMetadataEditorInfo</param>
+        /// <returns>Task of ApiResponse (BulkMetadataEditorInfo)</returns>
+        public async Task<RestResponse<BulkMetadataEditorInfo>> PostItemsBulkmetadataeditorQuery (QueryBulkMetadataEditorInfo body)
+        {
+            // verify the required parameter 'body' is set
+            if (body == null)
+            {
+                throw new ApiException("Missing required parameter 'body' when calling ItemUpdateServiceApi->PostItemsBulkmetadataeditorQuery");
+            }
+            
+            var request = new RestRequest("/Items/BulkMetadataEditor/Query", Method.Post);
+
+            if (body != null)
+            {
+                request.AddJsonBody(body);
+            }
+            
+            // make the HTTP request
+            var localVarResponse = await this.ApiClient.RestClient.ExecuteAsync<BulkMetadataEditorInfo>(request).ConfigureAwait(false);
             return localVarResponse;
         }
 

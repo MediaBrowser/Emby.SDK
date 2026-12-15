@@ -15,7 +15,7 @@ import DevicesDeviceInfo from './DevicesDeviceInfo';
 /**
 * The QueryResultDevicesDeviceInfo model module.
 * @module model/QueryResultDevicesDeviceInfo
-* @version 4.11.0.24
+* @version 4.11.0.26
 */
 export default class QueryResultDevicesDeviceInfo {
     /**

@@ -14,7 +14,7 @@ import ApiClient from '../ApiClient';
 /**
 * The CollectionsCollectionCreationResult model module.
 * @module model/CollectionsCollectionCreationResult
-* @version 4.11.0.24
+* @version 4.11.0.26
 */
 export default class CollectionsCollectionCreationResult {
     /**

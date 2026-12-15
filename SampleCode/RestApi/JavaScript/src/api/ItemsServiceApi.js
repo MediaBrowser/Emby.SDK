@@ -15,7 +15,7 @@ import QueryResultBaseItemDto from '../model/QueryResultBaseItemDto';
 /**
 * ItemsService service.
 * @module api/ItemsServiceApi
-* @version 4.11.0.24
+* @version 4.11.0.26
 */
 export default class ItemsServiceApi {
 

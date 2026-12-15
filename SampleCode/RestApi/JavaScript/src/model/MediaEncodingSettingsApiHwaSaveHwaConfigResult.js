@@ -15,7 +15,7 @@ import MediaEncodingSettingsHwaProjectionHwaConfigView from './MediaEncodingSett
 /**
 * The MediaEncodingSettingsApiHwaSaveHwaConfigResult model module.
 * @module model/MediaEncodingSettingsApiHwaSaveHwaConfigResult
-* @version 4.11.0.24
+* @version 4.11.0.26
 */
 export default class MediaEncodingSettingsApiHwaSaveHwaConfigResult {
     /**

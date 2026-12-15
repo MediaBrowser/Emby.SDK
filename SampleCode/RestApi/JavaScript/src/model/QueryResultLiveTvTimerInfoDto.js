@@ -15,7 +15,7 @@ import LiveTvTimerInfoDto from './LiveTvTimerInfoDto';
 /**
 * The QueryResultLiveTvTimerInfoDto model module.
 * @module model/QueryResultLiveTvTimerInfoDto
-* @version 4.11.0.24
+* @version 4.11.0.26
 */
 export default class QueryResultLiveTvTimerInfoDto {
     /**

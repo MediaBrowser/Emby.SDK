@@ -40,7 +40,9 @@ public enum MetadataFields {
   TAGLINE("Tagline"),
   COMPOSERS("Composers"),
   ARTISTS("Artists"),
-  ALBUMARTISTS("AlbumArtists");
+  ALBUMARTISTS("AlbumArtists"),
+  PRODUCTIONYEAR("ProductionYear"),
+  PREMIEREDATE("PremiereDate");
 
   private String value;
 

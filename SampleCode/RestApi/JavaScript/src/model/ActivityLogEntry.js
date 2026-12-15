@@ -15,7 +15,7 @@ import LoggingLogSeverity from './LoggingLogSeverity';
 /**
 * The ActivityLogEntry model module.
 * @module model/ActivityLogEntry
-* @version 4.11.0.24
+* @version 4.11.0.26
 */
 export default class ActivityLogEntry {
     /**

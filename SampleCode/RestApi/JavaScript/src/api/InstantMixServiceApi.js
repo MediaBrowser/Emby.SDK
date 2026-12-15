@@ -15,7 +15,7 @@ import QueryResultBaseItemDto from '../model/QueryResultBaseItemDto';
 /**
 * InstantMixService service.
 * @module api/InstantMixServiceApi
-* @version 4.11.0.24
+* @version 4.11.0.26
 */
 export default class InstantMixServiceApi {
 

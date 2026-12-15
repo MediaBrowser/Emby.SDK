@@ -403,17 +403,18 @@ open class SystemServiceAPI {
        - type: http
        - name: embyauth
      - examples: [{contentType=application/json, example={
+  "requiredVersionStr" : "requiredVersionStr",
+  "description" : "description",
+  "classification" : "Release",
   "sourceUrl" : "sourceUrl",
   "versionStr" : "versionStr",
+  "downloadSize" : 6,
   "runtimes" : "runtimes",
-  "requiredVersionStr" : "requiredVersionStr",
   "infoUrl" : "infoUrl",
   "targetFilename" : "targetFilename",
   "name" : "name",
   "checksum" : "checksum",
   "guid" : "guid",
-  "description" : "description",
-  "classification" : "Release",
   "timestamp" : "2000-01-23T04:56:07.000+00:00"
 }}]
 
@@ -453,30 +454,32 @@ open class SystemServiceAPI {
        - type: http
        - name: embyauth
      - examples: [{contentType=application/json, example=[ {
+  "requiredVersionStr" : "requiredVersionStr",
+  "description" : "description",
+  "classification" : "Release",
   "sourceUrl" : "sourceUrl",
   "versionStr" : "versionStr",
+  "downloadSize" : 6,
   "runtimes" : "runtimes",
-  "requiredVersionStr" : "requiredVersionStr",
   "infoUrl" : "infoUrl",
   "targetFilename" : "targetFilename",
   "name" : "name",
   "checksum" : "checksum",
   "guid" : "guid",
-  "description" : "description",
-  "classification" : "Release",
   "timestamp" : "2000-01-23T04:56:07.000+00:00"
 }, {
+  "requiredVersionStr" : "requiredVersionStr",
+  "description" : "description",
+  "classification" : "Release",
   "sourceUrl" : "sourceUrl",
   "versionStr" : "versionStr",
+  "downloadSize" : 6,
   "runtimes" : "runtimes",
-  "requiredVersionStr" : "requiredVersionStr",
   "infoUrl" : "infoUrl",
   "targetFilename" : "targetFilename",
   "name" : "name",
   "checksum" : "checksum",
   "guid" : "guid",
-  "description" : "description",
-  "classification" : "Release",
   "timestamp" : "2000-01-23T04:56:07.000+00:00"
 } ]}]
 

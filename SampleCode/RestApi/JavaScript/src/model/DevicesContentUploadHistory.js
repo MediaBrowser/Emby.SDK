@@ -15,7 +15,7 @@ import DevicesLocalFileInfo from './DevicesLocalFileInfo';
 /**
 * The DevicesContentUploadHistory model module.
 * @module model/DevicesContentUploadHistory
-* @version 4.11.0.24
+* @version 4.11.0.26
 */
 export default class DevicesContentUploadHistory {
     /**

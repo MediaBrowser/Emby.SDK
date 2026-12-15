@@ -2,7 +2,7 @@
  * Emby Server REST API (BETA)
  * Explore the Emby Server API
  *
- * OpenAPI spec version: 4.11.0.24
+ * OpenAPI spec version: 4.11.0.26
  * 
  *
  * NOTE: This file is auto generated.
@@ -3449,9 +3449,21 @@ describe("ItemUpdateServiceApi", () => {
     instance = new api.ItemUpdateServiceApi(config)
   });
 
+  test("getItemsBulkmetadataeditor", () => {
+    const ItemIds: string = "ItemIds_example"
+    return expect(instance.getItemsBulkmetadataeditor(ItemIds, {})).resolves.toBe(null)
+  })
   test("getItemsByItemidMetadataeditor", () => {
     const ItemId: string = "ItemId_example"
     return expect(instance.getItemsByItemidMetadataeditor(ItemId, {})).resolves.toBe(null)
+  })
+  test("postItemsBulkmetadataeditor", () => {
+    const body: api.UpdateBulkMetadata = undefined
+    return expect(instance.postItemsBulkmetadataeditor(body, {})).resolves.toBe(null)
+  })
+  test("postItemsBulkmetadataeditorQuery", () => {
+    const body: api.QueryBulkMetadataEditorInfo = undefined
+    return expect(instance.postItemsBulkmetadataeditorQuery(body, {})).resolves.toBe(null)
   })
   test("postItemsByItemid", () => {
     const body: api.BaseItemDto = undefined

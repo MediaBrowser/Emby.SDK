@@ -69,10 +69,16 @@ namespace Emby.ApiClient.Model
         public string sourceUrl { get; set; }
 
         /// <summary>
-        /// The source URL.
+        /// The package checksum supplied by the publisher.
         /// </summary>
         /// <value>The checksum.</value>
         public string checksum { get; set; }
+
+        /// <summary>
+        /// The expected download size in bytes, when supplied by the publisher.
+        /// </summary>
+        /// <value>The downloadSize.</value>
+        public long? downloadSize { get; set; }
 
         /// <summary>
         /// The target filename.
@@ -114,6 +120,7 @@ namespace Emby.ApiClient.Model
             sb.Append("  requiredVersionStr: ").Append(requiredVersionStr).Append("\n");
             sb.Append("  sourceUrl: ").Append(sourceUrl).Append("\n");
             sb.Append("  checksum: ").Append(checksum).Append("\n");
+            sb.Append("  downloadSize: ").Append(downloadSize).Append("\n");
             sb.Append("  targetFilename: ").Append(targetFilename).Append("\n");
             sb.Append("  infoUrl: ").Append(infoUrl).Append("\n");
             sb.Append("  runtimes: ").Append(runtimes).Append("\n");
@@ -184,6 +191,11 @@ namespace Emby.ApiClient.Model
                     this.checksum.Equals(input.checksum))
                 ) && 
                 (
+                    this.downloadSize == input.downloadSize ||
+                    (this.downloadSize != null &&
+                    this.downloadSize.Equals(input.downloadSize))
+                ) && 
+                (
                     this.targetFilename == input.targetFilename ||
                     (this.targetFilename != null &&
                     this.targetFilename.Equals(input.targetFilename))
@@ -230,6 +242,8 @@ namespace Emby.ApiClient.Model
                     hashCode = hashCode * 59 + this.sourceUrl.GetHashCode();
                 if (this.checksum != null)
                     hashCode = hashCode * 59 + this.checksum.GetHashCode();
+                if (this.downloadSize != null)
+                    hashCode = hashCode * 59 + this.downloadSize.GetHashCode();
                 if (this.targetFilename != null)
                     hashCode = hashCode * 59 + this.targetFilename.GetHashCode();
                 if (this.infoUrl != null)

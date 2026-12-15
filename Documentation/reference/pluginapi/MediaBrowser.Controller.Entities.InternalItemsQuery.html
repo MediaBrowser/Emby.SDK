@@ -353,31 +353,6 @@
   </table>
   
   
-  <a id="MediaBrowser_Controller_Entities_InternalItemsQuery_AllowAutoGlobalItemLinkTypesFromIncludeItemTypes_" data-uid="MediaBrowser.Controller.Entities.InternalItemsQuery.AllowAutoGlobalItemLinkTypesFromIncludeItemTypes*"></a>
-  <h4 id="MediaBrowser_Controller_Entities_InternalItemsQuery_AllowAutoGlobalItemLinkTypesFromIncludeItemTypes" data-uid="MediaBrowser.Controller.Entities.InternalItemsQuery.AllowAutoGlobalItemLinkTypesFromIncludeItemTypes">AllowAutoGlobalItemLinkTypesFromIncludeItemTypes</h4>
-  <div class="markdown level1 summary"></div>
-  <div class="markdown level1 conceptual"></div>
-  <h5 class="decalaration">Declaration</h5>
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public bool AllowAutoGlobalItemLinkTypesFromIncludeItemTypes { get; set; }</code></pre>
-  </div>
-  <h5 class="propertyValue">Property Value</h5>
-  <table class="table table-bordered table-striped table-condensed">
-    <thead>
-      <tr>
-        <th>Type</th>
-        <th>Description</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><span class="xref">System.Boolean</span></td>
-        <td></td>
-      </tr>
-    </tbody>
-  </table>
-  
-  
   <a id="MediaBrowser_Controller_Entities_InternalItemsQuery_AllowDynamicChildren_" data-uid="MediaBrowser.Controller.Entities.InternalItemsQuery.AllowDynamicChildren*"></a>
   <h4 id="MediaBrowser_Controller_Entities_InternalItemsQuery_AllowDynamicChildren" data-uid="MediaBrowser.Controller.Entities.InternalItemsQuery.AllowDynamicChildren">AllowDynamicChildren</h4>
   <div class="markdown level1 summary"></div>
@@ -397,31 +372,6 @@
     <tbody>
       <tr>
         <td><span class="xref">System.Boolean</span></td>
-        <td></td>
-      </tr>
-    </tbody>
-  </table>
-  
-  
-  <a id="MediaBrowser_Controller_Entities_InternalItemsQuery_AllowedGlobalItemLinkTypes_" data-uid="MediaBrowser.Controller.Entities.InternalItemsQuery.AllowedGlobalItemLinkTypes*"></a>
-  <h4 id="MediaBrowser_Controller_Entities_InternalItemsQuery_AllowedGlobalItemLinkTypes" data-uid="MediaBrowser.Controller.Entities.InternalItemsQuery.AllowedGlobalItemLinkTypes">AllowedGlobalItemLinkTypes</h4>
-  <div class="markdown level1 summary"></div>
-  <div class="markdown level1 conceptual"></div>
-  <h5 class="decalaration">Declaration</h5>
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public ItemLinkType[] AllowedGlobalItemLinkTypes { get; set; }</code></pre>
-  </div>
-  <h5 class="propertyValue">Property Value</h5>
-  <table class="table table-bordered table-striped table-condensed">
-    <thead>
-      <tr>
-        <th>Type</th>
-        <th>Description</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><a class="xref" href="MediaBrowser.Controller.Library.ItemLinkType.html">ItemLinkType</a>[]</td>
         <td></td>
       </tr>
     </tbody>
@@ -1228,6 +1178,31 @@
   </table>
   
   
+  <a id="MediaBrowser_Controller_Entities_InternalItemsQuery_EvaluateFiltersAfterGrouping_" data-uid="MediaBrowser.Controller.Entities.InternalItemsQuery.EvaluateFiltersAfterGrouping*"></a>
+  <h4 id="MediaBrowser_Controller_Entities_InternalItemsQuery_EvaluateFiltersAfterGrouping" data-uid="MediaBrowser.Controller.Entities.InternalItemsQuery.EvaluateFiltersAfterGrouping">EvaluateFiltersAfterGrouping</h4>
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ItemQueryFilterOptions[] EvaluateFiltersAfterGrouping { get; set; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="MediaBrowser.Controller.Entities.ItemQueryFilterOptions.html">ItemQueryFilterOptions</a>[]</td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  
+  
   <a id="MediaBrowser_Controller_Entities_InternalItemsQuery_ExcludeArtistIds_" data-uid="MediaBrowser.Controller.Entities.InternalItemsQuery.ExcludeArtistIds*"></a>
   <h4 id="MediaBrowser_Controller_Entities_InternalItemsQuery_ExcludeArtistIds" data-uid="MediaBrowser.Controller.Entities.InternalItemsQuery.ExcludeArtistIds">ExcludeArtistIds</h4>
   <div class="markdown level1 summary"></div>
@@ -1903,13 +1878,15 @@
   </table>
   
   
-  <a id="MediaBrowser_Controller_Entities_InternalItemsQuery_GroupItemsIntoItemLinkType_" data-uid="MediaBrowser.Controller.Entities.InternalItemsQuery.GroupItemsIntoItemLinkType*"></a>
-  <h4 id="MediaBrowser_Controller_Entities_InternalItemsQuery_GroupItemsIntoItemLinkType" data-uid="MediaBrowser.Controller.Entities.InternalItemsQuery.GroupItemsIntoItemLinkType">GroupItemsIntoItemLinkType</h4>
-  <div class="markdown level1 summary"></div>
+  <a id="MediaBrowser_Controller_Entities_InternalItemsQuery_GroupItemsInto_" data-uid="MediaBrowser.Controller.Entities.InternalItemsQuery.GroupItemsInto*"></a>
+  <h4 id="MediaBrowser_Controller_Entities_InternalItemsQuery_GroupItemsInto" data-uid="MediaBrowser.Controller.Entities.InternalItemsQuery.GroupItemsInto">GroupItemsInto</h4>
+  <div class="markdown level1 summary"><p>Gets or sets the grouping stages in the order they are applied.
+Each stage contains the item link types to group into together.</p>
+</div>
   <div class="markdown level1 conceptual"></div>
   <h5 class="decalaration">Declaration</h5>
   <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public ItemLinkType? GroupItemsIntoItemLinkType { get; set; }</code></pre>
+    <pre><code class="lang-csharp hljs">public GroupItemsIntoInfo[] GroupItemsInto { get; set; }</code></pre>
   </div>
   <h5 class="propertyValue">Property Value</h5>
   <table class="table table-bordered table-striped table-condensed">
@@ -1921,7 +1898,7 @@
     </thead>
     <tbody>
       <tr>
-        <td><span class="xref">System.Nullable</span>&lt;<a class="xref" href="MediaBrowser.Controller.Library.ItemLinkType.html">ItemLinkType</a>&gt;</td>
+        <td><a class="xref" href="MediaBrowser.Controller.Entities.GroupItemsIntoInfo.html">GroupItemsIntoInfo</a>[]</td>
         <td></td>
       </tr>
     </tbody>
@@ -2897,31 +2874,6 @@
     <tbody>
       <tr>
         <td><span class="xref">System.Nullable</span>&lt;<span class="xref">System.Int32</span>&gt;</td>
-        <td></td>
-      </tr>
-    </tbody>
-  </table>
-  
-  
-  <a id="MediaBrowser_Controller_Entities_InternalItemsQuery_InnerIncludeItemTypes_" data-uid="MediaBrowser.Controller.Entities.InternalItemsQuery.InnerIncludeItemTypes*"></a>
-  <h4 id="MediaBrowser_Controller_Entities_InternalItemsQuery_InnerIncludeItemTypes" data-uid="MediaBrowser.Controller.Entities.InternalItemsQuery.InnerIncludeItemTypes">InnerIncludeItemTypes</h4>
-  <div class="markdown level1 summary"></div>
-  <div class="markdown level1 conceptual"></div>
-  <h5 class="decalaration">Declaration</h5>
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public string[] InnerIncludeItemTypes { get; set; }</code></pre>
-  </div>
-  <h5 class="propertyValue">Property Value</h5>
-  <table class="table table-bordered table-striped table-condensed">
-    <thead>
-      <tr>
-        <th>Type</th>
-        <th>Description</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><span class="xref">System.String</span>[]</td>
         <td></td>
       </tr>
     </tbody>

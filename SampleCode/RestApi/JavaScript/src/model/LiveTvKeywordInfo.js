@@ -15,7 +15,7 @@ import LiveTvKeywordType from './LiveTvKeywordType';
 /**
 * The LiveTvKeywordInfo model module.
 * @module model/LiveTvKeywordInfo
-* @version 4.11.0.24
+* @version 4.11.0.26
 */
 export default class LiveTvKeywordInfo {
     /**

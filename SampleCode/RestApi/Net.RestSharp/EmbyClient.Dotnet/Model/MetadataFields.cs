@@ -128,5 +128,15 @@ namespace EmbyClient.Dotnet.Model
         /// Enum AlbumArtists for value: AlbumArtists
         /// </summary>
         [EnumMember(Value = "AlbumArtists")]
-        AlbumArtists = 21    }
+        AlbumArtists = 21,
+        /// <summary>
+        /// Enum ProductionYear for value: ProductionYear
+        /// </summary>
+        [EnumMember(Value = "ProductionYear")]
+        ProductionYear = 22,
+        /// <summary>
+        /// Enum PremiereDate for value: PremiereDate
+        /// </summary>
+        [EnumMember(Value = "PremiereDate")]
+        PremiereDate = 23    }
 }

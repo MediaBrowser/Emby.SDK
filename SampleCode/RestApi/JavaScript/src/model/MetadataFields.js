@@ -142,6 +142,18 @@ export default class MetadataFields {
          */
         AlbumArtists = "AlbumArtists";
 
+        /**
+         * value: "ProductionYear"
+         * @const
+         */
+        ProductionYear = "ProductionYear";
+
+        /**
+         * value: "PremiereDate"
+         * @const
+         */
+        PremiereDate = "PremiereDate";
+
 
     /**
     * Returns a <code>MetadataFields</code> enum value from a Javascript object name.

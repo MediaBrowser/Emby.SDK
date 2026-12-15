@@ -14,6 +14,7 @@ public struct ApiConfigurationPageInfo: Codable {
     public var name: String?
     public var enableInMainMenu: Bool?
     public var enableInUserMenu: Bool?
+    public var enableInLibraryMenu: Bool?
     public var featureId: String?
     public var menuSection: String?
     public var menuIcon: String?
@@ -26,10 +27,11 @@ public struct ApiConfigurationPageInfo: Codable {
     public var plugin: CommonPluginsIPlugin?
     public var translations: [String]?
 
-    public init(name: String? = nil, enableInMainMenu: Bool? = nil, enableInUserMenu: Bool? = nil, featureId: String? = nil, menuSection: String? = nil, menuIcon: String? = nil, displayName: String? = nil, order: Int? = nil, configurationPageType: PluginsConfigurationPageType? = nil, pluginId: String? = nil, href: String? = nil, navMenuId: String? = nil, plugin: CommonPluginsIPlugin? = nil, translations: [String]? = nil) {
+    public init(name: String? = nil, enableInMainMenu: Bool? = nil, enableInUserMenu: Bool? = nil, enableInLibraryMenu: Bool? = nil, featureId: String? = nil, menuSection: String? = nil, menuIcon: String? = nil, displayName: String? = nil, order: Int? = nil, configurationPageType: PluginsConfigurationPageType? = nil, pluginId: String? = nil, href: String? = nil, navMenuId: String? = nil, plugin: CommonPluginsIPlugin? = nil, translations: [String]? = nil) {
         self.name = name
         self.enableInMainMenu = enableInMainMenu
         self.enableInUserMenu = enableInUserMenu
+        self.enableInLibraryMenu = enableInLibraryMenu
         self.featureId = featureId
         self.menuSection = menuSection
         self.menuIcon = menuIcon
@@ -47,6 +49,7 @@ public struct ApiConfigurationPageInfo: Codable {
         case name = "Name"
         case enableInMainMenu = "EnableInMainMenu"
         case enableInUserMenu = "EnableInUserMenu"
+        case enableInLibraryMenu = "EnableInLibraryMenu"
         case featureId = "FeatureId"
         case menuSection = "MenuSection"
         case menuIcon = "MenuIcon"

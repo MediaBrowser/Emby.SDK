@@ -25,6 +25,7 @@ class ApiConfigurationPageInfo(object):
         'name': 'str',
         'enable_in_main_menu': 'bool',
         'enable_in_user_menu': 'bool',
+        'enable_in_library_menu': 'bool',
         'feature_id': 'str',
         'menu_section': 'str',
         'menu_icon': 'str',
@@ -42,6 +43,7 @@ class ApiConfigurationPageInfo(object):
         'name': 'Name',
         'enable_in_main_menu': 'EnableInMainMenu',
         'enable_in_user_menu': 'EnableInUserMenu',
+        'enable_in_library_menu': 'EnableInLibraryMenu',
         'feature_id': 'FeatureId',
         'menu_section': 'MenuSection',
         'menu_icon': 'MenuIcon',
@@ -55,11 +57,12 @@ class ApiConfigurationPageInfo(object):
         'translations': 'Translations'
     }
 
-    def __init__(self, name=None, enable_in_main_menu=None, enable_in_user_menu=None, feature_id=None, menu_section=None, menu_icon=None, display_name=None, order=None, configuration_page_type=None, plugin_id=None, href=None, nav_menu_id=None, plugin=None, translations=None):  # noqa: E501
+    def __init__(self, name=None, enable_in_main_menu=None, enable_in_user_menu=None, enable_in_library_menu=None, feature_id=None, menu_section=None, menu_icon=None, display_name=None, order=None, configuration_page_type=None, plugin_id=None, href=None, nav_menu_id=None, plugin=None, translations=None):  # noqa: E501
         """ApiConfigurationPageInfo - a model defined in Swagger"""  # noqa: E501
         self._name = None
         self._enable_in_main_menu = None
         self._enable_in_user_menu = None
+        self._enable_in_library_menu = None
         self._feature_id = None
         self._menu_section = None
         self._menu_icon = None
@@ -78,6 +81,8 @@ class ApiConfigurationPageInfo(object):
             self.enable_in_main_menu = enable_in_main_menu
         if enable_in_user_menu is not None:
             self.enable_in_user_menu = enable_in_user_menu
+        if enable_in_library_menu is not None:
+            self.enable_in_library_menu = enable_in_library_menu
         if feature_id is not None:
             self.feature_id = feature_id
         if menu_section is not None:
@@ -163,6 +168,27 @@ class ApiConfigurationPageInfo(object):
         """
 
         self._enable_in_user_menu = enable_in_user_menu
+
+    @property
+    def enable_in_library_menu(self):
+        """Gets the enable_in_library_menu of this ApiConfigurationPageInfo.  # noqa: E501
+
+
+        :return: The enable_in_library_menu of this ApiConfigurationPageInfo.  # noqa: E501
+        :rtype: bool
+        """
+        return self._enable_in_library_menu
+
+    @enable_in_library_menu.setter
+    def enable_in_library_menu(self, enable_in_library_menu):
+        """Sets the enable_in_library_menu of this ApiConfigurationPageInfo.
+
+
+        :param enable_in_library_menu: The enable_in_library_menu of this ApiConfigurationPageInfo.  # noqa: E501
+        :type: bool
+        """
+
+        self._enable_in_library_menu = enable_in_library_menu
 
     @property
     def feature_id(self):

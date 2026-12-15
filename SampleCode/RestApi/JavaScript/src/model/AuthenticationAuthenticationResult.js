@@ -16,7 +16,7 @@ import UserDto from './UserDto';
 /**
 * The AuthenticationAuthenticationResult model module.
 * @module model/AuthenticationAuthenticationResult
-* @version 4.11.0.24
+* @version 4.11.0.26
 */
 export default class AuthenticationAuthenticationResult {
     /**

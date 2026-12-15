@@ -15,7 +15,7 @@ import SessionPartyInfo from './SessionPartyInfo';
 /**
 * The SessionPartyInfoResult model module.
 * @module model/SessionPartyInfoResult
-* @version 4.11.0.24
+* @version 4.11.0.26
 */
 export default class SessionPartyInfoResult {
     /**

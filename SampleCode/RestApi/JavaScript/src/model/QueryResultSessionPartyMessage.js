@@ -15,7 +15,7 @@ import SessionPartyMessage from './SessionPartyMessage';
 /**
 * The QueryResultSessionPartyMessage model module.
 * @module model/QueryResultSessionPartyMessage
-* @version 4.11.0.24
+* @version 4.11.0.26
 */
 export default class QueryResultSessionPartyMessage {
     /**

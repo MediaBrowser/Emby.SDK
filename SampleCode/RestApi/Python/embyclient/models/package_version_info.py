@@ -30,6 +30,7 @@ class PackageVersionInfo(object):
         'required_version_str': 'str',
         'source_url': 'str',
         'checksum': 'str',
+        'download_size': 'int',
         'target_filename': 'str',
         'info_url': 'str',
         'runtimes': 'str',
@@ -45,13 +46,14 @@ class PackageVersionInfo(object):
         'required_version_str': 'requiredVersionStr',
         'source_url': 'sourceUrl',
         'checksum': 'checksum',
+        'download_size': 'downloadSize',
         'target_filename': 'targetFilename',
         'info_url': 'infoUrl',
         'runtimes': 'runtimes',
         'timestamp': 'timestamp'
     }
 
-    def __init__(self, name=None, guid=None, version_str=None, classification=None, description=None, required_version_str=None, source_url=None, checksum=None, target_filename=None, info_url=None, runtimes=None, timestamp=None):  # noqa: E501
+    def __init__(self, name=None, guid=None, version_str=None, classification=None, description=None, required_version_str=None, source_url=None, checksum=None, download_size=None, target_filename=None, info_url=None, runtimes=None, timestamp=None):  # noqa: E501
         """PackageVersionInfo - a model defined in Swagger"""  # noqa: E501
         self._name = None
         self._guid = None
@@ -61,6 +63,7 @@ class PackageVersionInfo(object):
         self._required_version_str = None
         self._source_url = None
         self._checksum = None
+        self._download_size = None
         self._target_filename = None
         self._info_url = None
         self._runtimes = None
@@ -82,6 +85,8 @@ class PackageVersionInfo(object):
             self.source_url = source_url
         if checksum is not None:
             self.checksum = checksum
+        if download_size is not None:
+            self.download_size = download_size
         if target_filename is not None:
             self.target_filename = target_filename
         if info_url is not None:
@@ -254,7 +259,7 @@ class PackageVersionInfo(object):
     def checksum(self):
         """Gets the checksum of this PackageVersionInfo.  # noqa: E501
 
-        The source URL.  # noqa: E501
+        The package checksum supplied by the publisher.  # noqa: E501
 
         :return: The checksum of this PackageVersionInfo.  # noqa: E501
         :rtype: str
@@ -265,13 +270,36 @@ class PackageVersionInfo(object):
     def checksum(self, checksum):
         """Sets the checksum of this PackageVersionInfo.
 
-        The source URL.  # noqa: E501
+        The package checksum supplied by the publisher.  # noqa: E501
 
         :param checksum: The checksum of this PackageVersionInfo.  # noqa: E501
         :type: str
         """
 
         self._checksum = checksum
+
+    @property
+    def download_size(self):
+        """Gets the download_size of this PackageVersionInfo.  # noqa: E501
+
+        The expected download size in bytes, when supplied by the publisher.  # noqa: E501
+
+        :return: The download_size of this PackageVersionInfo.  # noqa: E501
+        :rtype: int
+        """
+        return self._download_size
+
+    @download_size.setter
+    def download_size(self, download_size):
+        """Sets the download_size of this PackageVersionInfo.
+
+        The expected download size in bytes, when supplied by the publisher.  # noqa: E501
+
+        :param download_size: The download_size of this PackageVersionInfo.  # noqa: E501
+        :type: int
+        """
+
+        self._download_size = download_size
 
     @property
     def target_filename(self):

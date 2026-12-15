@@ -16,7 +16,7 @@ import RemoteSearchResult from './RemoteSearchResult';
 /**
 * The UserLibraryCreditsList model module.
 * @module model/UserLibraryCreditsList
-* @version 4.11.0.24
+* @version 4.11.0.26
 */
 export default class UserLibraryCreditsList {
     /**

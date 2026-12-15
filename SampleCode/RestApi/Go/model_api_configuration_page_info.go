@@ -10,6 +10,7 @@ type ApiConfigurationPageInfo struct {
 	Name string `json:"Name,omitempty"`
 	EnableInMainMenu bool `json:"EnableInMainMenu,omitempty"`
 	EnableInUserMenu bool `json:"EnableInUserMenu,omitempty"`
+	EnableInLibraryMenu bool `json:"EnableInLibraryMenu,omitempty"`
 	FeatureId string `json:"FeatureId,omitempty"`
 	MenuSection string `json:"MenuSection,omitempty"`
 	MenuIcon string `json:"MenuIcon,omitempty"`

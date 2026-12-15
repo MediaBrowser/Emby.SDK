@@ -35,6 +35,8 @@ from embyclient.models.base_item_person import BaseItemPerson
 from embyclient.models.base_refresh_request import BaseRefreshRequest
 from embyclient.models.book_info import BookInfo
 from embyclient.models.branding_branding_options import BrandingBrandingOptions
+from embyclient.models.bulk_metadata_editor_field import BulkMetadataEditorField
+from embyclient.models.bulk_metadata_editor_info import BulkMetadataEditorInfo
 from embyclient.models.channel_management_info import ChannelManagementInfo
 from embyclient.models.chapter_info import ChapterInfo
 from embyclient.models.client_capabilities import ClientCapabilities
@@ -230,6 +232,7 @@ from embyclient.models.progress_event import ProgressEvent
 from embyclient.models.provider_id_dictionary import ProviderIdDictionary
 from embyclient.models.proxy_header_mode import ProxyHeaderMode
 from embyclient.models.public_system_info import PublicSystemInfo
+from embyclient.models.query_bulk_metadata_editor_info import QueryBulkMetadataEditorInfo
 from embyclient.models.query_result_activity_log_entry import QueryResultActivityLogEntry
 from embyclient.models.query_result_api_epg_row import QueryResultApiEpgRow
 from embyclient.models.query_result_base_item_dto import QueryResultBaseItemDto
@@ -328,6 +331,8 @@ from embyclient.models.ui_command import UICommand
 from embyclient.models.ui_tab_page_info import UITabPageInfo
 from embyclient.models.ui_view_info import UIViewInfo
 from embyclient.models.unrated_item import UnratedItem
+from embyclient.models.update_bulk_metadata import UpdateBulkMetadata
+from embyclient.models.update_bulk_metadata_field import UpdateBulkMetadataField
 from embyclient.models.update_user_password import UpdateUserPassword
 from embyclient.models.user_action import UserAction
 from embyclient.models.user_action_type import UserActionType

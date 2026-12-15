@@ -15,7 +15,7 @@ import CommonEditorTypes from './CommonEditorTypes';
 /**
 * The EditorsEditorButtonItem model module.
 * @module model/EditorsEditorButtonItem
-* @version 4.11.0.24
+* @version 4.11.0.26
 */
 export default class EditorsEditorButtonItem {
     /**

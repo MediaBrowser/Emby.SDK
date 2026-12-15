@@ -15,7 +15,7 @@ import MediaSourceInfo from './MediaSourceInfo';
 /**
 * The LiveStreamResponse model module.
 * @module model/LiveStreamResponse
-* @version 4.11.0.24
+* @version 4.11.0.26
 */
 export default class LiveStreamResponse {
     /**

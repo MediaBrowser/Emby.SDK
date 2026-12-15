@@ -11,6 +11,79 @@ import Alamofire
 
 open class ItemUpdateServiceAPI {
     /**
+     Gets editable metadata fields and their initial values for one or more items
+
+     - parameter itemIds: (query) A comma-separated list of item IDs 
+     - parameter completion: completion handler to receive the data and the error objects
+     */
+    open class func getItemsBulkmetadataeditor(itemIds: String, completion: @escaping ((_ data: BulkMetadataEditorInfo?,_ error: Error?) -> Void)) {
+        getItemsBulkmetadataeditorWithRequestBuilder(itemIds: itemIds).execute { (response, error) -> Void in
+            completion(response?.body, error)
+        }
+    }
+
+
+    /**
+     Gets editable metadata fields and their initial values for one or more items
+     - GET /Items/BulkMetadataEditor
+
+     - API Key:
+       - type: apiKey api_key (QUERY)
+       - name: apikeyauth
+     - :
+       - type: http
+       - name: embyauth
+     - examples: [{contentType=application/json, example={
+  "ParentalRatingOptions" : [ {
+    "Value" : 0,
+    "Name" : "Name"
+  }, {
+    "Value" : 0,
+    "Name" : "Name"
+  } ],
+  "Fields" : [ {
+    "Value" : { },
+    "HasSameValue" : true,
+    "Items" : [ {
+      "Id" : 4,
+      "Name" : "Name"
+    }, {
+      "Id" : 4,
+      "Name" : "Name"
+    } ],
+    "Name" : "Name"
+  }, {
+    "Value" : { },
+    "HasSameValue" : true,
+    "Items" : [ {
+      "Id" : 4,
+      "Name" : "Name"
+    }, {
+      "Id" : 4,
+      "Name" : "Name"
+    } ],
+    "Name" : "Name"
+  } ]
+}}]
+     - parameter itemIds: (query) A comma-separated list of item IDs 
+
+     - returns: RequestBuilder<BulkMetadataEditorInfo> 
+     */
+    open class func getItemsBulkmetadataeditorWithRequestBuilder(itemIds: String) -> RequestBuilder<BulkMetadataEditorInfo> {
+        let path = "/Items/BulkMetadataEditor"
+        let URLString = EmbyClientAPI.basePath + path
+        let parameters: [String:Any]? = nil
+        var url = URLComponents(string: URLString)
+        url?.queryItems = APIHelper.mapValuesToQueryItems([
+                        "ItemIds": itemIds
+        ])
+
+
+        let requestBuilder: RequestBuilder<BulkMetadataEditorInfo>.Type = EmbyClientAPI.requestBuilderFactory.getBuilder()
+
+        return requestBuilder.init(method: "GET", URLString: (url?.string ?? URLString), parameters: parameters, isBody: false)
+    }
+    /**
      Gets metadata editor info for an item
 
      - parameter itemId: (path) The id of the item 
@@ -101,6 +174,118 @@ open class ItemUpdateServiceAPI {
         let requestBuilder: RequestBuilder<MetadataEditorInfo>.Type = EmbyClientAPI.requestBuilderFactory.getBuilder()
 
         return requestBuilder.init(method: "GET", URLString: (url?.string ?? URLString), parameters: parameters, isBody: false)
+    }
+    /**
+     Updates metadata fields for one or more items
+
+     - parameter body: (body) UpdateBulkMetadata 
+     - parameter completion: completion handler to receive the data and the error objects
+     */
+    open class func postItemsBulkmetadataeditor(body: UpdateBulkMetadata, completion: @escaping ((_ data: Void?,_ error: Error?) -> Void)) {
+        postItemsBulkmetadataeditorWithRequestBuilder(body: body).execute { (response, error) -> Void in
+            if error == nil {
+                completion((), error)
+            } else {
+                completion(nil, error)
+            }
+        }
+    }
+
+
+    /**
+     Updates metadata fields for one or more items
+     - POST /Items/BulkMetadataEditor
+
+     - API Key:
+       - type: apiKey api_key (QUERY)
+       - name: apikeyauth
+     - :
+       - type: http
+       - name: embyauth
+     - parameter body: (body) UpdateBulkMetadata 
+
+     - returns: RequestBuilder<Void> 
+     */
+    open class func postItemsBulkmetadataeditorWithRequestBuilder(body: UpdateBulkMetadata) -> RequestBuilder<Void> {
+        let path = "/Items/BulkMetadataEditor"
+        let URLString = EmbyClientAPI.basePath + path
+        let parameters = JSONEncodingHelper.encodingParameters(forEncodableObject: body)
+        let url = URLComponents(string: URLString)
+
+
+        let requestBuilder: RequestBuilder<Void>.Type = EmbyClientAPI.requestBuilderFactory.getNonDecodableBuilder()
+
+        return requestBuilder.init(method: "POST", URLString: (url?.string ?? URLString), parameters: parameters, isBody: true)
+    }
+    /**
+     Gets editable metadata for selections too large for a query string
+
+     - parameter body: (body) QueryBulkMetadataEditorInfo 
+     - parameter completion: completion handler to receive the data and the error objects
+     */
+    open class func postItemsBulkmetadataeditorQuery(body: QueryBulkMetadataEditorInfo, completion: @escaping ((_ data: BulkMetadataEditorInfo?,_ error: Error?) -> Void)) {
+        postItemsBulkmetadataeditorQueryWithRequestBuilder(body: body).execute { (response, error) -> Void in
+            completion(response?.body, error)
+        }
+    }
+
+
+    /**
+     Gets editable metadata for selections too large for a query string
+     - POST /Items/BulkMetadataEditor/Query
+
+     - API Key:
+       - type: apiKey api_key (QUERY)
+       - name: apikeyauth
+     - :
+       - type: http
+       - name: embyauth
+     - examples: [{contentType=application/json, example={
+  "ParentalRatingOptions" : [ {
+    "Value" : 0,
+    "Name" : "Name"
+  }, {
+    "Value" : 0,
+    "Name" : "Name"
+  } ],
+  "Fields" : [ {
+    "Value" : { },
+    "HasSameValue" : true,
+    "Items" : [ {
+      "Id" : 4,
+      "Name" : "Name"
+    }, {
+      "Id" : 4,
+      "Name" : "Name"
+    } ],
+    "Name" : "Name"
+  }, {
+    "Value" : { },
+    "HasSameValue" : true,
+    "Items" : [ {
+      "Id" : 4,
+      "Name" : "Name"
+    }, {
+      "Id" : 4,
+      "Name" : "Name"
+    } ],
+    "Name" : "Name"
+  } ]
+}}]
+     - parameter body: (body) QueryBulkMetadataEditorInfo 
+
+     - returns: RequestBuilder<BulkMetadataEditorInfo> 
+     */
+    open class func postItemsBulkmetadataeditorQueryWithRequestBuilder(body: QueryBulkMetadataEditorInfo) -> RequestBuilder<BulkMetadataEditorInfo> {
+        let path = "/Items/BulkMetadataEditor/Query"
+        let URLString = EmbyClientAPI.basePath + path
+        let parameters = JSONEncodingHelper.encodingParameters(forEncodableObject: body)
+        let url = URLComponents(string: URLString)
+
+
+        let requestBuilder: RequestBuilder<BulkMetadataEditorInfo>.Type = EmbyClientAPI.requestBuilderFactory.getBuilder()
+
+        return requestBuilder.init(method: "POST", URLString: (url?.string ?? URLString), parameters: parameters, isBody: true)
     }
     /**
      Updates an item

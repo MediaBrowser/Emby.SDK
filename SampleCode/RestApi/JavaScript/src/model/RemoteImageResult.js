@@ -15,7 +15,7 @@ import RemoteImageInfo from './RemoteImageInfo';
 /**
 * The RemoteImageResult model module.
 * @module model/RemoteImageResult
-* @version 4.11.0.24
+* @version 4.11.0.26
 */
 export default class RemoteImageResult {
     /**

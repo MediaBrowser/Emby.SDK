@@ -15,7 +15,7 @@ import MediaEncodingSettingsHwaProjectionEnumsUiNodeCommandType from './MediaEnc
 /**
 * The MediaEncodingSettingsApiHwaExecuteHwaConfigCommand model module.
 * @module model/MediaEncodingSettingsApiHwaExecuteHwaConfigCommand
-* @version 4.11.0.24
+* @version 4.11.0.26
 */
 export default class MediaEncodingSettingsApiHwaExecuteHwaConfigCommand {
     /**

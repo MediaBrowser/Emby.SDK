@@ -24,8 +24,10 @@ type PackageVersionInfo struct {
 	RequiredVersionStr string `json:"requiredVersionStr,omitempty"`
 	// The source URL.
 	SourceUrl string `json:"sourceUrl,omitempty"`
-	// The source URL.
+	// The package checksum supplied by the publisher.
 	Checksum string `json:"checksum,omitempty"`
+	// The expected download size in bytes, when supplied by the publisher.
+	DownloadSize int64 `json:"downloadSize,omitempty"`
 	// The target filename.
 	TargetFilename string `json:"targetFilename,omitempty"`
 	InfoUrl string `json:"infoUrl,omitempty"`

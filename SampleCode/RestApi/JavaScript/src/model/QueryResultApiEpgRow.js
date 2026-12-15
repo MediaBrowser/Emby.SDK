@@ -15,7 +15,7 @@ import ApiEpgRow from './ApiEpgRow';
 /**
 * The QueryResultApiEpgRow model module.
 * @module model/QueryResultApiEpgRow
-* @version 4.11.0.24
+* @version 4.11.0.26
 */
 export default class QueryResultApiEpgRow {
     /**

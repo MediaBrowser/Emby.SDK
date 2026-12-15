@@ -29,6 +29,7 @@ namespace EmbyClient.Dotnet.Model
         /// <param name="name">name.</param>
         /// <param name="enableInMainMenu">enableInMainMenu.</param>
         /// <param name="enableInUserMenu">enableInUserMenu.</param>
+        /// <param name="enableInLibraryMenu">enableInLibraryMenu.</param>
         /// <param name="featureId">featureId.</param>
         /// <param name="menuSection">menuSection.</param>
         /// <param name="menuIcon">menuIcon.</param>
@@ -40,11 +41,12 @@ namespace EmbyClient.Dotnet.Model
         /// <param name="navMenuId">navMenuId.</param>
         /// <param name="plugin">plugin.</param>
         /// <param name="translations">translations.</param>
-        public ApiConfigurationPageInfo(string name = default(string), bool? enableInMainMenu = default(bool?), bool? enableInUserMenu = default(bool?), string featureId = default(string), string menuSection = default(string), string menuIcon = default(string), string displayName = default(string), int? order = default(int?), PluginsConfigurationPageType configurationPageType = default(PluginsConfigurationPageType), string pluginId = default(string), string href = default(string), string navMenuId = default(string), CommonPluginsIPlugin plugin = default(CommonPluginsIPlugin), List<string> translations = default(List<string>))
+        public ApiConfigurationPageInfo(string name = default(string), bool? enableInMainMenu = default(bool?), bool? enableInUserMenu = default(bool?), bool? enableInLibraryMenu = default(bool?), string featureId = default(string), string menuSection = default(string), string menuIcon = default(string), string displayName = default(string), int? order = default(int?), PluginsConfigurationPageType configurationPageType = default(PluginsConfigurationPageType), string pluginId = default(string), string href = default(string), string navMenuId = default(string), CommonPluginsIPlugin plugin = default(CommonPluginsIPlugin), List<string> translations = default(List<string>))
         {
             this.Name = name;
             this.EnableInMainMenu = enableInMainMenu;
             this.EnableInUserMenu = enableInUserMenu;
+            this.EnableInLibraryMenu = enableInLibraryMenu;
             this.FeatureId = featureId;
             this.MenuSection = menuSection;
             this.MenuIcon = menuIcon;
@@ -75,6 +77,12 @@ namespace EmbyClient.Dotnet.Model
         /// </summary>
         [DataMember(Name="EnableInUserMenu", EmitDefaultValue=false)]
         public bool? EnableInUserMenu { get; set; }
+
+        /// <summary>
+        /// Gets or Sets EnableInLibraryMenu
+        /// </summary>
+        [DataMember(Name="EnableInLibraryMenu", EmitDefaultValue=false)]
+        public bool? EnableInLibraryMenu { get; set; }
 
         /// <summary>
         /// Gets or Sets FeatureId
@@ -153,6 +161,7 @@ namespace EmbyClient.Dotnet.Model
             sb.Append("  Name: ").Append(Name).Append("\n");
             sb.Append("  EnableInMainMenu: ").Append(EnableInMainMenu).Append("\n");
             sb.Append("  EnableInUserMenu: ").Append(EnableInUserMenu).Append("\n");
+            sb.Append("  EnableInLibraryMenu: ").Append(EnableInLibraryMenu).Append("\n");
             sb.Append("  FeatureId: ").Append(FeatureId).Append("\n");
             sb.Append("  MenuSection: ").Append(MenuSection).Append("\n");
             sb.Append("  MenuIcon: ").Append(MenuIcon).Append("\n");
@@ -212,6 +221,11 @@ namespace EmbyClient.Dotnet.Model
                     this.EnableInUserMenu == input.EnableInUserMenu ||
                     (this.EnableInUserMenu != null &&
                     this.EnableInUserMenu.Equals(input.EnableInUserMenu))
+                ) && 
+                (
+                    this.EnableInLibraryMenu == input.EnableInLibraryMenu ||
+                    (this.EnableInLibraryMenu != null &&
+                    this.EnableInLibraryMenu.Equals(input.EnableInLibraryMenu))
                 ) && 
                 (
                     this.FeatureId == input.FeatureId ||
@@ -286,6 +300,8 @@ namespace EmbyClient.Dotnet.Model
                     hashCode = hashCode * 59 + this.EnableInMainMenu.GetHashCode();
                 if (this.EnableInUserMenu != null)
                     hashCode = hashCode * 59 + this.EnableInUserMenu.GetHashCode();
+                if (this.EnableInLibraryMenu != null)
+                    hashCode = hashCode * 59 + this.EnableInLibraryMenu.GetHashCode();
                 if (this.FeatureId != null)
                     hashCode = hashCode * 59 + this.FeatureId.GetHashCode();
                 if (this.MenuSection != null)

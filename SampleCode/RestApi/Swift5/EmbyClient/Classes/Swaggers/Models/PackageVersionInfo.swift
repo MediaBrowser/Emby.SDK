@@ -25,15 +25,17 @@ public struct PackageVersionInfo: Codable {
     public var requiredVersionStr: String?
     /** The source URL. */
     public var sourceUrl: String?
-    /** The source URL. */
+    /** The package checksum supplied by the publisher. */
     public var checksum: String?
+    /** The expected download size in bytes, when supplied by the publisher. */
+    public var downloadSize: Int64?
     /** The target filename. */
     public var targetFilename: String?
     public var infoUrl: String?
     public var runtimes: String?
     public var timestamp: Date?
 
-    public init(name: String? = nil, guid: String? = nil, versionStr: String? = nil, classification: PackageVersionClass? = nil, _description: String? = nil, requiredVersionStr: String? = nil, sourceUrl: String? = nil, checksum: String? = nil, targetFilename: String? = nil, infoUrl: String? = nil, runtimes: String? = nil, timestamp: Date? = nil) {
+    public init(name: String? = nil, guid: String? = nil, versionStr: String? = nil, classification: PackageVersionClass? = nil, _description: String? = nil, requiredVersionStr: String? = nil, sourceUrl: String? = nil, checksum: String? = nil, downloadSize: Int64? = nil, targetFilename: String? = nil, infoUrl: String? = nil, runtimes: String? = nil, timestamp: Date? = nil) {
         self.name = name
         self.guid = guid
         self.versionStr = versionStr
@@ -42,6 +44,7 @@ public struct PackageVersionInfo: Codable {
         self.requiredVersionStr = requiredVersionStr
         self.sourceUrl = sourceUrl
         self.checksum = checksum
+        self.downloadSize = downloadSize
         self.targetFilename = targetFilename
         self.infoUrl = infoUrl
         self.runtimes = runtimes
@@ -57,6 +60,7 @@ public struct PackageVersionInfo: Codable {
         case requiredVersionStr
         case sourceUrl
         case checksum
+        case downloadSize
         case targetFilename
         case infoUrl
         case runtimes

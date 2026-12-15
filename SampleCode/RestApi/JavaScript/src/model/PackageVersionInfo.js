@@ -15,7 +15,7 @@ import PackageVersionClass from './PackageVersionClass';
 /**
 * The PackageVersionInfo model module.
 * @module model/PackageVersionInfo
-* @version 4.11.0.24
+* @version 4.11.0.26
 */
 export default class PackageVersionInfo {
     /**
@@ -66,6 +66,9 @@ export default class PackageVersionInfo {
             }
             if (data.hasOwnProperty('checksum')) {
                 obj['checksum'] = ApiClient.convertToType(data['checksum'], 'String');
+            }
+            if (data.hasOwnProperty('downloadSize')) {
+                obj['downloadSize'] = ApiClient.convertToType(data['downloadSize'], 'Number');
             }
             if (data.hasOwnProperty('targetFilename')) {
                 obj['targetFilename'] = ApiClient.convertToType(data['targetFilename'], 'String');
@@ -118,10 +121,15 @@ export default class PackageVersionInfo {
     */
     'sourceUrl' = undefined;
     /**
-    * The source URL.
+    * The package checksum supplied by the publisher.
     * @member {String} checksum
     */
     'checksum' = undefined;
+    /**
+    * The expected download size in bytes, when supplied by the publisher.
+    * @member {Number} downloadSize
+    */
+    'downloadSize' = undefined;
     /**
     * The target filename.
     * @member {String} targetFilename

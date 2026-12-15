@@ -132,7 +132,7 @@
   
   <a id="MediaBrowser_Model_Updates_PackageVersionInfo_checksum_" data-uid="MediaBrowser.Model.Updates.PackageVersionInfo.checksum*"></a>
   <h4 id="MediaBrowser_Model_Updates_PackageVersionInfo_checksum" data-uid="MediaBrowser.Model.Updates.PackageVersionInfo.checksum">checksum</h4>
-  <div class="markdown level1 summary"><p>Gets or sets the source URL.</p>
+  <div class="markdown level1 summary"><p>Gets or sets the package checksum supplied by the publisher.</p>
 </div>
   <div class="markdown level1 conceptual"></div>
   <h5 class="decalaration">Declaration</h5>
@@ -150,8 +150,7 @@
     <tbody>
       <tr>
         <td><span class="xref">System.String</span></td>
-        <td><p>The source URL.</p>
-</td>
+        <td></td>
       </tr>
     </tbody>
   </table>
@@ -206,6 +205,32 @@
         <td><span class="xref">System.String</span></td>
         <td><p>The description.</p>
 </td>
+      </tr>
+    </tbody>
+  </table>
+  
+  
+  <a id="MediaBrowser_Model_Updates_PackageVersionInfo_downloadSize_" data-uid="MediaBrowser.Model.Updates.PackageVersionInfo.downloadSize*"></a>
+  <h4 id="MediaBrowser_Model_Updates_PackageVersionInfo_downloadSize" data-uid="MediaBrowser.Model.Updates.PackageVersionInfo.downloadSize">downloadSize</h4>
+  <div class="markdown level1 summary"><p>Gets or sets the expected download size in bytes, when supplied by the publisher.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public long? downloadSize { get; set; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Nullable</span>&lt;<span class="xref">System.Int64</span>&gt;</td>
+        <td></td>
       </tr>
     </tbody>
   </table>

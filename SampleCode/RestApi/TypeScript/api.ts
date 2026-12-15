@@ -4,7 +4,7 @@
  * Emby Server REST API (BETA)
  * Explore the Emby Server API
  *
- * OpenAPI spec version: 4.11.0.24
+ * OpenAPI spec version: 4.11.0.26
  * 
  *
  * NOTE: This file is auto generated.
@@ -618,6 +618,12 @@ export interface ApiConfigurationPageInfo {
      * @memberof ApiConfigurationPageInfo
      */
     EnableInUserMenu?: boolean;
+    /**
+     * 
+     * @type {boolean}
+     * @memberof ApiConfigurationPageInfo
+     */
+    EnableInLibraryMenu?: boolean;
     /**
      * 
      * @type {string}
@@ -2176,6 +2182,56 @@ export interface BrandingBrandingOptions {
      * @memberof BrandingBrandingOptions
      */
     CustomCss?: string;
+}
+/**
+ * 
+ * @export
+ * @interface BulkMetadataEditorField
+ */
+export interface BulkMetadataEditorField {
+    /**
+     * 
+     * @type {string}
+     * @memberof BulkMetadataEditorField
+     */
+    Name?: string;
+    /**
+     * The initial scalar field value. Omitted from the response when values are mixed or all values are null.
+     * @type {any}
+     * @memberof BulkMetadataEditorField
+     */
+    Value?: any;
+    /**
+     * The entries present on every selected item, in the first item's order. Empty when there are no shared entries. An entry shared by name alone has an ID of zero.
+     * @type {Array<NameLongIdPair>}
+     * @memberof BulkMetadataEditorField
+     */
+    Items?: Array<NameLongIdPair>;
+    /**
+     * Whether every selected item has the same value for this field, including a shared null value.
+     * @type {boolean}
+     * @memberof BulkMetadataEditorField
+     */
+    HasSameValue?: boolean;
+}
+/**
+ * 
+ * @export
+ * @interface BulkMetadataEditorInfo
+ */
+export interface BulkMetadataEditorInfo {
+    /**
+     * The fields editable for every selected item.
+     * @type {Array<BulkMetadataEditorField>}
+     * @memberof BulkMetadataEditorInfo
+     */
+    Fields?: Array<BulkMetadataEditorField>;
+    /**
+     * The rating choices for the selected items' metadata countries.
+     * @type {Array<ParentalRating>}
+     * @memberof BulkMetadataEditorInfo
+     */
+    ParentalRatingOptions?: Array<ParentalRating>;
 }
 /**
  * 
@@ -10618,7 +10674,9 @@ export enum MetadataFields {
     Tagline = <any> 'Tagline',
     Composers = <any> 'Composers',
     Artists = <any> 'Artists',
-    AlbumArtists = <any> 'AlbumArtists'
+    AlbumArtists = <any> 'AlbumArtists',
+    ProductionYear = <any> 'ProductionYear',
+    PremiereDate = <any> 'PremiereDate'
 }
 /**
  * 
@@ -11197,11 +11255,17 @@ export interface PackageVersionInfo {
      */
     sourceUrl?: string;
     /**
-     * The source URL.
+     * The package checksum supplied by the publisher.
      * @type {string}
      * @memberof PackageVersionInfo
      */
     checksum?: string;
+    /**
+     * The expected download size in bytes, when supplied by the publisher.
+     * @type {number}
+     * @memberof PackageVersionInfo
+     */
+    downloadSize?: number;
     /**
      * The target filename.
      * @type {string}
@@ -12643,6 +12707,19 @@ export interface PublicSystemInfo {
      * @memberof PublicSystemInfo
      */
     Id?: string;
+}
+/**
+ * 
+ * @export
+ * @interface QueryBulkMetadataEditorInfo
+ */
+export interface QueryBulkMetadataEditorInfo {
+    /**
+     * 
+     * @type {string}
+     * @memberof QueryBulkMetadataEditorInfo
+     */
+    ItemIds?: string;
 }
 /**
  * 
@@ -16966,6 +17043,62 @@ export enum UnratedItem {
     LiveTvProgram = <any> 'LiveTvProgram',
     ChannelContent = <any> 'ChannelContent',
     Other = <any> 'Other'
+}
+/**
+ * 
+ * @export
+ * @interface UpdateBulkMetadata
+ */
+export interface UpdateBulkMetadata {
+    /**
+     * 
+     * @type {string}
+     * @memberof UpdateBulkMetadata
+     */
+    ItemIds?: string;
+    /**
+     * 
+     * @type {Array<UpdateBulkMetadataField>}
+     * @memberof UpdateBulkMetadata
+     */
+    Fields?: Array<UpdateBulkMetadataField>;
+}
+/**
+ * 
+ * @export
+ * @interface UpdateBulkMetadataField
+ */
+export interface UpdateBulkMetadataField {
+    /**
+     * 
+     * @type {string}
+     * @memberof UpdateBulkMetadataField
+     */
+    Name?: string;
+    /**
+     * 
+     * @type {string}
+     * @memberof UpdateBulkMetadataField
+     */
+    Value?: string;
+    /**
+     * 
+     * @type {Array<NameLongIdPair>}
+     * @memberof UpdateBulkMetadataField
+     */
+    Items?: Array<NameLongIdPair>;
+    /**
+     * 
+     * @type {boolean}
+     * @memberof UpdateBulkMetadataField
+     */
+    ClearExistingItems?: boolean;
+    /**
+     * 
+     * @type {Array<NameLongIdPair>}
+     * @memberof UpdateBulkMetadataField
+     */
+    RemoveItems?: Array<NameLongIdPair>;
 }
 /**
  * 
@@ -54114,6 +54247,48 @@ export const ItemUpdateServiceApiFetchParamCreator = function (configuration?: C
     return {
         /**
          * Requires authentication as user
+         * @summary Gets editable metadata fields and their initial values for one or more items
+         * @param {string} ItemIds A comma-separated list of item IDs
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        getItemsBulkmetadataeditor(ItemIds: string, options: any = {}): FetchArgs {
+            // verify required parameter 'ItemIds' is not null or undefined
+            if (ItemIds === null || ItemIds === undefined) {
+                throw new RequiredError('ItemIds','Required parameter ItemIds was null or undefined when calling getItemsBulkmetadataeditor.');
+            }
+            const localVarPath = `/Items/BulkMetadataEditor`;
+            const localVarUrlObj = url.parse(localVarPath, true);
+            const localVarRequestOptions = Object.assign({ method: 'GET' }, options);
+            const localVarHeaderParameter = {} as any;
+            const localVarQueryParameter = {} as any;
+
+            // authentication apikeyauth required
+            if (configuration && configuration.apiKey) {
+                const localVarApiKeyValue = typeof configuration.apiKey === 'function'
+					? configuration.apiKey("api_key")
+					: configuration.apiKey;
+                localVarQueryParameter["api_key"] = localVarApiKeyValue;
+            }
+
+            // authentication embyauth required
+
+            if (ItemIds !== undefined) {
+                localVarQueryParameter['ItemIds'] = ItemIds;
+            }
+
+            localVarUrlObj.query = Object.assign({}, localVarUrlObj.query, localVarQueryParameter, options.query);
+            // fix override query string Detail: https://stackoverflow.com/a/7517673/1077943
+            delete localVarUrlObj.search;
+            localVarRequestOptions.headers = Object.assign({}, localVarHeaderParameter, options.headers);
+
+            return {
+                url: url.format(localVarUrlObj),
+                options: localVarRequestOptions,
+            };
+        },
+        /**
+         * Requires authentication as user
          * @summary Gets metadata editor info for an item
          * @param {string} ItemId The id of the item
          * @param {*} [options] Override http request option.
@@ -54145,6 +54320,90 @@ export const ItemUpdateServiceApiFetchParamCreator = function (configuration?: C
             // fix override query string Detail: https://stackoverflow.com/a/7517673/1077943
             delete localVarUrlObj.search;
             localVarRequestOptions.headers = Object.assign({}, localVarHeaderParameter, options.headers);
+
+            return {
+                url: url.format(localVarUrlObj),
+                options: localVarRequestOptions,
+            };
+        },
+        /**
+         * Requires authentication as user
+         * @summary Updates metadata fields for one or more items
+         * @param {UpdateBulkMetadata} body UpdateBulkMetadata
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        postItemsBulkmetadataeditor(body: UpdateBulkMetadata, options: any = {}): FetchArgs {
+            // verify required parameter 'body' is not null or undefined
+            if (body === null || body === undefined) {
+                throw new RequiredError('body','Required parameter body was null or undefined when calling postItemsBulkmetadataeditor.');
+            }
+            const localVarPath = `/Items/BulkMetadataEditor`;
+            const localVarUrlObj = url.parse(localVarPath, true);
+            const localVarRequestOptions = Object.assign({ method: 'POST' }, options);
+            const localVarHeaderParameter = {} as any;
+            const localVarQueryParameter = {} as any;
+
+            // authentication apikeyauth required
+            if (configuration && configuration.apiKey) {
+                const localVarApiKeyValue = typeof configuration.apiKey === 'function'
+					? configuration.apiKey("api_key")
+					: configuration.apiKey;
+                localVarQueryParameter["api_key"] = localVarApiKeyValue;
+            }
+
+            // authentication embyauth required
+
+            localVarHeaderParameter['Content-Type'] = 'application/json';
+
+            localVarUrlObj.query = Object.assign({}, localVarUrlObj.query, localVarQueryParameter, options.query);
+            // fix override query string Detail: https://stackoverflow.com/a/7517673/1077943
+            delete localVarUrlObj.search;
+            localVarRequestOptions.headers = Object.assign({}, localVarHeaderParameter, options.headers);
+            const needsSerialization = (<any>"UpdateBulkMetadata" !== "string") || localVarRequestOptions.headers['Content-Type'] === 'application/json';
+            localVarRequestOptions.body =  needsSerialization ? JSON.stringify(body || {}) : (body || "");
+
+            return {
+                url: url.format(localVarUrlObj),
+                options: localVarRequestOptions,
+            };
+        },
+        /**
+         * Requires authentication as user
+         * @summary Gets editable metadata for selections too large for a query string
+         * @param {QueryBulkMetadataEditorInfo} body QueryBulkMetadataEditorInfo
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        postItemsBulkmetadataeditorQuery(body: QueryBulkMetadataEditorInfo, options: any = {}): FetchArgs {
+            // verify required parameter 'body' is not null or undefined
+            if (body === null || body === undefined) {
+                throw new RequiredError('body','Required parameter body was null or undefined when calling postItemsBulkmetadataeditorQuery.');
+            }
+            const localVarPath = `/Items/BulkMetadataEditor/Query`;
+            const localVarUrlObj = url.parse(localVarPath, true);
+            const localVarRequestOptions = Object.assign({ method: 'POST' }, options);
+            const localVarHeaderParameter = {} as any;
+            const localVarQueryParameter = {} as any;
+
+            // authentication apikeyauth required
+            if (configuration && configuration.apiKey) {
+                const localVarApiKeyValue = typeof configuration.apiKey === 'function'
+					? configuration.apiKey("api_key")
+					: configuration.apiKey;
+                localVarQueryParameter["api_key"] = localVarApiKeyValue;
+            }
+
+            // authentication embyauth required
+
+            localVarHeaderParameter['Content-Type'] = 'application/json';
+
+            localVarUrlObj.query = Object.assign({}, localVarUrlObj.query, localVarQueryParameter, options.query);
+            // fix override query string Detail: https://stackoverflow.com/a/7517673/1077943
+            delete localVarUrlObj.search;
+            localVarRequestOptions.headers = Object.assign({}, localVarHeaderParameter, options.headers);
+            const needsSerialization = (<any>"QueryBulkMetadataEditorInfo" !== "string") || localVarRequestOptions.headers['Content-Type'] === 'application/json';
+            localVarRequestOptions.body =  needsSerialization ? JSON.stringify(body || {}) : (body || "");
 
             return {
                 url: url.format(localVarUrlObj),
@@ -54210,6 +54469,25 @@ export const ItemUpdateServiceApiFp = function(configuration?: Configuration) {
     return {
         /**
          * Requires authentication as user
+         * @summary Gets editable metadata fields and their initial values for one or more items
+         * @param {string} ItemIds A comma-separated list of item IDs
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        getItemsBulkmetadataeditor(ItemIds: string, options?: any): (fetch?: FetchAPI, basePath?: string) => Promise<BulkMetadataEditorInfo> {
+            const localVarFetchArgs = ItemUpdateServiceApiFetchParamCreator(configuration).getItemsBulkmetadataeditor(ItemIds, options);
+            return (fetch: FetchAPI = isomorphicFetch, basePath: string = BASE_PATH) => {
+                return fetch(basePath + localVarFetchArgs.url, localVarFetchArgs.options).then((response) => {
+                    if (response.status >= 200 && response.status < 300) {
+                        return response.json();
+                    } else {
+                        throw response;
+                    }
+                });
+            };
+        },
+        /**
+         * Requires authentication as user
          * @summary Gets metadata editor info for an item
          * @param {string} ItemId The id of the item
          * @param {*} [options] Override http request option.
@@ -54217,6 +54495,44 @@ export const ItemUpdateServiceApiFp = function(configuration?: Configuration) {
          */
         getItemsByItemidMetadataeditor(ItemId: string, options?: any): (fetch?: FetchAPI, basePath?: string) => Promise<MetadataEditorInfo> {
             const localVarFetchArgs = ItemUpdateServiceApiFetchParamCreator(configuration).getItemsByItemidMetadataeditor(ItemId, options);
+            return (fetch: FetchAPI = isomorphicFetch, basePath: string = BASE_PATH) => {
+                return fetch(basePath + localVarFetchArgs.url, localVarFetchArgs.options).then((response) => {
+                    if (response.status >= 200 && response.status < 300) {
+                        return response.json();
+                    } else {
+                        throw response;
+                    }
+                });
+            };
+        },
+        /**
+         * Requires authentication as user
+         * @summary Updates metadata fields for one or more items
+         * @param {UpdateBulkMetadata} body UpdateBulkMetadata
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        postItemsBulkmetadataeditor(body: UpdateBulkMetadata, options?: any): (fetch?: FetchAPI, basePath?: string) => Promise<Response> {
+            const localVarFetchArgs = ItemUpdateServiceApiFetchParamCreator(configuration).postItemsBulkmetadataeditor(body, options);
+            return (fetch: FetchAPI = isomorphicFetch, basePath: string = BASE_PATH) => {
+                return fetch(basePath + localVarFetchArgs.url, localVarFetchArgs.options).then((response) => {
+                    if (response.status >= 200 && response.status < 300) {
+                        return response;
+                    } else {
+                        throw response;
+                    }
+                });
+            };
+        },
+        /**
+         * Requires authentication as user
+         * @summary Gets editable metadata for selections too large for a query string
+         * @param {QueryBulkMetadataEditorInfo} body QueryBulkMetadataEditorInfo
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        postItemsBulkmetadataeditorQuery(body: QueryBulkMetadataEditorInfo, options?: any): (fetch?: FetchAPI, basePath?: string) => Promise<BulkMetadataEditorInfo> {
+            const localVarFetchArgs = ItemUpdateServiceApiFetchParamCreator(configuration).postItemsBulkmetadataeditorQuery(body, options);
             return (fetch: FetchAPI = isomorphicFetch, basePath: string = BASE_PATH) => {
                 return fetch(basePath + localVarFetchArgs.url, localVarFetchArgs.options).then((response) => {
                     if (response.status >= 200 && response.status < 300) {
@@ -54258,6 +54574,16 @@ export const ItemUpdateServiceApiFactory = function (configuration?: Configurati
     return {
         /**
          * Requires authentication as user
+         * @summary Gets editable metadata fields and their initial values for one or more items
+         * @param {string} ItemIds A comma-separated list of item IDs
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        getItemsBulkmetadataeditor(ItemIds: string, options?: any) {
+            return ItemUpdateServiceApiFp(configuration).getItemsBulkmetadataeditor(ItemIds, options)(fetch, basePath);
+        },
+        /**
+         * Requires authentication as user
          * @summary Gets metadata editor info for an item
          * @param {string} ItemId The id of the item
          * @param {*} [options] Override http request option.
@@ -54265,6 +54591,26 @@ export const ItemUpdateServiceApiFactory = function (configuration?: Configurati
          */
         getItemsByItemidMetadataeditor(ItemId: string, options?: any) {
             return ItemUpdateServiceApiFp(configuration).getItemsByItemidMetadataeditor(ItemId, options)(fetch, basePath);
+        },
+        /**
+         * Requires authentication as user
+         * @summary Updates metadata fields for one or more items
+         * @param {UpdateBulkMetadata} body UpdateBulkMetadata
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        postItemsBulkmetadataeditor(body: UpdateBulkMetadata, options?: any) {
+            return ItemUpdateServiceApiFp(configuration).postItemsBulkmetadataeditor(body, options)(fetch, basePath);
+        },
+        /**
+         * Requires authentication as user
+         * @summary Gets editable metadata for selections too large for a query string
+         * @param {QueryBulkMetadataEditorInfo} body QueryBulkMetadataEditorInfo
+         * @param {*} [options] Override http request option.
+         * @throws {RequiredError}
+         */
+        postItemsBulkmetadataeditorQuery(body: QueryBulkMetadataEditorInfo, options?: any) {
+            return ItemUpdateServiceApiFp(configuration).postItemsBulkmetadataeditorQuery(body, options)(fetch, basePath);
         },
         /**
          * Requires authentication as user
@@ -54289,6 +54635,18 @@ export const ItemUpdateServiceApiFactory = function (configuration?: Configurati
 export class ItemUpdateServiceApi extends BaseAPI {
     /**
      * Requires authentication as user
+     * @summary Gets editable metadata fields and their initial values for one or more items
+     * @param {string} ItemIds A comma-separated list of item IDs
+     * @param {*} [options] Override http request option.
+     * @throws {RequiredError}
+     * @memberof ItemUpdateServiceApi
+     */
+    public getItemsBulkmetadataeditor(ItemIds: string, options?: any) {
+        return ItemUpdateServiceApiFp(this.configuration).getItemsBulkmetadataeditor(ItemIds, options)(this.fetch, this.basePath);
+    }
+
+    /**
+     * Requires authentication as user
      * @summary Gets metadata editor info for an item
      * @param {string} ItemId The id of the item
      * @param {*} [options] Override http request option.
@@ -54297,6 +54655,30 @@ export class ItemUpdateServiceApi extends BaseAPI {
      */
     public getItemsByItemidMetadataeditor(ItemId: string, options?: any) {
         return ItemUpdateServiceApiFp(this.configuration).getItemsByItemidMetadataeditor(ItemId, options)(this.fetch, this.basePath);
+    }
+
+    /**
+     * Requires authentication as user
+     * @summary Updates metadata fields for one or more items
+     * @param {UpdateBulkMetadata} body UpdateBulkMetadata
+     * @param {*} [options] Override http request option.
+     * @throws {RequiredError}
+     * @memberof ItemUpdateServiceApi
+     */
+    public postItemsBulkmetadataeditor(body: UpdateBulkMetadata, options?: any) {
+        return ItemUpdateServiceApiFp(this.configuration).postItemsBulkmetadataeditor(body, options)(this.fetch, this.basePath);
+    }
+
+    /**
+     * Requires authentication as user
+     * @summary Gets editable metadata for selections too large for a query string
+     * @param {QueryBulkMetadataEditorInfo} body QueryBulkMetadataEditorInfo
+     * @param {*} [options] Override http request option.
+     * @throws {RequiredError}
+     * @memberof ItemUpdateServiceApi
+     */
+    public postItemsBulkmetadataeditorQuery(body: QueryBulkMetadataEditorInfo, options?: any) {
+        return ItemUpdateServiceApiFp(this.configuration).postItemsBulkmetadataeditorQuery(body, options)(this.fetch, this.basePath);
     }
 
     /**

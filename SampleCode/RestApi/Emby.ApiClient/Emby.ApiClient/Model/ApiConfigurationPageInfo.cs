@@ -45,6 +45,12 @@ namespace Emby.ApiClient.Model
         public bool? EnableInUserMenu { get; set; }
 
         /// <summary>
+        /// Gets or Sets EnableInLibraryMenu
+        /// </summary>
+        /// <value>The EnableInLibraryMenu.</value>
+        public bool? EnableInLibraryMenu { get; set; }
+
+        /// <summary>
         /// Gets or Sets FeatureId
         /// </summary>
         /// <value>The FeatureId.</value>
@@ -121,6 +127,7 @@ namespace Emby.ApiClient.Model
             sb.Append("  Name: ").Append(Name).Append("\n");
             sb.Append("  EnableInMainMenu: ").Append(EnableInMainMenu).Append("\n");
             sb.Append("  EnableInUserMenu: ").Append(EnableInUserMenu).Append("\n");
+            sb.Append("  EnableInLibraryMenu: ").Append(EnableInLibraryMenu).Append("\n");
             sb.Append("  FeatureId: ").Append(FeatureId).Append("\n");
             sb.Append("  MenuSection: ").Append(MenuSection).Append("\n");
             sb.Append("  MenuIcon: ").Append(MenuIcon).Append("\n");
@@ -171,6 +178,11 @@ namespace Emby.ApiClient.Model
                     this.EnableInUserMenu == input.EnableInUserMenu ||
                     (this.EnableInUserMenu != null &&
                     this.EnableInUserMenu.Equals(input.EnableInUserMenu))
+                ) && 
+                (
+                    this.EnableInLibraryMenu == input.EnableInLibraryMenu ||
+                    (this.EnableInLibraryMenu != null &&
+                    this.EnableInLibraryMenu.Equals(input.EnableInLibraryMenu))
                 ) && 
                 (
                     this.FeatureId == input.FeatureId ||
@@ -245,6 +257,8 @@ namespace Emby.ApiClient.Model
                     hashCode = hashCode * 59 + this.EnableInMainMenu.GetHashCode();
                 if (this.EnableInUserMenu != null)
                     hashCode = hashCode * 59 + this.EnableInUserMenu.GetHashCode();
+                if (this.EnableInLibraryMenu != null)
+                    hashCode = hashCode * 59 + this.EnableInLibraryMenu.GetHashCode();
                 if (this.FeatureId != null)
                     hashCode = hashCode * 59 + this.FeatureId.GetHashCode();
                 if (this.MenuSection != null)

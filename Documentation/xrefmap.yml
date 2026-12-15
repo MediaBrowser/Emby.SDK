@@ -1696,6 +1696,12 @@ references:
   commentId: P:Emby.Media.Model.DiagnosticsModel.FfmpegCapabilities.SupportsChromaprint
   fullName: Emby.Media.Model.DiagnosticsModel.FfmpegCapabilities.SupportsChromaprint
   nameWithType: FfmpegCapabilities.SupportsChromaprint
+- uid: Emby.Media.Model.DiagnosticsModel.FfmpegCapabilities.SupportsClosedCaptionService
+  name: SupportsClosedCaptionService
+  href: reference/pluginapi/Emby.Media.Model.DiagnosticsModel.FfmpegCapabilities.html#Emby_Media_Model_DiagnosticsModel_FfmpegCapabilities_SupportsClosedCaptionService
+  commentId: P:Emby.Media.Model.DiagnosticsModel.FfmpegCapabilities.SupportsClosedCaptionService
+  fullName: Emby.Media.Model.DiagnosticsModel.FfmpegCapabilities.SupportsClosedCaptionService
+  nameWithType: FfmpegCapabilities.SupportsClosedCaptionService
 - uid: Emby.Media.Model.DiagnosticsModel.FfmpegCapabilities.SupportsDiscardCorruptPts
   name: SupportsDiscardCorruptPts
   href: reference/pluginapi/Emby.Media.Model.DiagnosticsModel.FfmpegCapabilities.html#Emby_Media_Model_DiagnosticsModel_FfmpegCapabilities_SupportsDiscardCorruptPts
@@ -4462,6 +4468,18 @@ references:
   commentId: F:Emby.Media.Model.Enums.ClosedCaptionType.CCB
   fullName: Emby.Media.Model.Enums.ClosedCaptionType.CCB
   nameWithType: ClosedCaptionType.CCB
+- uid: Emby.Media.Model.Enums.ClosedCaptionType.CCC
+  name: CCC
+  href: reference/pluginapi/Emby.Media.Model.Enums.ClosedCaptionType.html#Emby_Media_Model_Enums_ClosedCaptionType_CCC
+  commentId: F:Emby.Media.Model.Enums.ClosedCaptionType.CCC
+  fullName: Emby.Media.Model.Enums.ClosedCaptionType.CCC
+  nameWithType: ClosedCaptionType.CCC
+- uid: Emby.Media.Model.Enums.ClosedCaptionType.CCD
+  name: CCD
+  href: reference/pluginapi/Emby.Media.Model.Enums.ClosedCaptionType.html#Emby_Media_Model_Enums_ClosedCaptionType_CCD
+  commentId: F:Emby.Media.Model.Enums.ClosedCaptionType.CCD
+  fullName: Emby.Media.Model.Enums.ClosedCaptionType.CCD
+  nameWithType: ClosedCaptionType.CCD
 - uid: Emby.Media.Model.Enums.ClosedCaptionType.None
   name: None
   href: reference/pluginapi/Emby.Media.Model.Enums.ClosedCaptionType.html#Emby_Media_Model_Enums_ClosedCaptionType_None
@@ -9478,12 +9496,24 @@ references:
   commentId: P:Emby.Media.Model.GraphModel.Filter.Description
   fullName: Emby.Media.Model.GraphModel.Filter.Description
   nameWithType: Filter.Description
+- uid: Emby.Media.Model.GraphModel.Filter.ExtraHwFrames
+  name: ExtraHwFrames
+  href: reference/pluginapi/Emby.Media.Model.GraphModel.Filter.html#Emby_Media_Model_GraphModel_Filter_ExtraHwFrames
+  commentId: P:Emby.Media.Model.GraphModel.Filter.ExtraHwFrames
+  fullName: Emby.Media.Model.GraphModel.Filter.ExtraHwFrames
+  nameWithType: Filter.ExtraHwFrames
 - uid: Emby.Media.Model.GraphModel.Filter.HwDeviceContext
   name: HwDeviceContext
   href: reference/pluginapi/Emby.Media.Model.GraphModel.Filter.html#Emby_Media_Model_GraphModel_Filter_HwDeviceContext
   commentId: P:Emby.Media.Model.GraphModel.Filter.HwDeviceContext
   fullName: Emby.Media.Model.GraphModel.Filter.HwDeviceContext
   nameWithType: Filter.HwDeviceContext
+- uid: Emby.Media.Model.GraphModel.Filter.InputCount
+  name: InputCount
+  href: reference/pluginapi/Emby.Media.Model.GraphModel.Filter.html#Emby_Media_Model_GraphModel_Filter_InputCount
+  commentId: P:Emby.Media.Model.GraphModel.Filter.InputCount
+  fullName: Emby.Media.Model.GraphModel.Filter.InputCount
+  nameWithType: Filter.InputCount
 - uid: Emby.Media.Model.GraphModel.Filter.Inputs
   name: Inputs
   href: reference/pluginapi/Emby.Media.Model.GraphModel.Filter.html#Emby_Media_Model_GraphModel_Filter_Inputs
@@ -9502,6 +9532,12 @@ references:
   commentId: P:Emby.Media.Model.GraphModel.Filter.Name2
   fullName: Emby.Media.Model.GraphModel.Filter.Name2
   nameWithType: Filter.Name2
+- uid: Emby.Media.Model.GraphModel.Filter.OutputCount
+  name: OutputCount
+  href: reference/pluginapi/Emby.Media.Model.GraphModel.Filter.html#Emby_Media_Model_GraphModel_Filter_OutputCount
+  commentId: P:Emby.Media.Model.GraphModel.Filter.OutputCount
+  fullName: Emby.Media.Model.GraphModel.Filter.OutputCount
+  nameWithType: Filter.OutputCount
 - uid: Emby.Media.Model.GraphModel.Filter.Outputs
   name: Outputs
   href: reference/pluginapi/Emby.Media.Model.GraphModel.Filter.html#Emby_Media_Model_GraphModel_Filter_Outputs
@@ -9544,30 +9580,252 @@ references:
   commentId: P:Emby.Media.Model.GraphModel.Graph.GraphIndex
   fullName: Emby.Media.Model.GraphModel.Graph.GraphIndex
   nameWithType: Graph.GraphIndex
+- uid: Emby.Media.Model.GraphModel.Graph.Id
+  name: Id
+  href: reference/pluginapi/Emby.Media.Model.GraphModel.Graph.html#Emby_Media_Model_GraphModel_Graph_Id
+  commentId: P:Emby.Media.Model.GraphModel.Graph.Id
+  fullName: Emby.Media.Model.GraphModel.Graph.Id
+  nameWithType: Graph.Id
 - uid: Emby.Media.Model.GraphModel.Graph.Inputs
   name: Inputs
   href: reference/pluginapi/Emby.Media.Model.GraphModel.Graph.html#Emby_Media_Model_GraphModel_Graph_Inputs
   commentId: P:Emby.Media.Model.GraphModel.Graph.Inputs
   fullName: Emby.Media.Model.GraphModel.Graph.Inputs
   nameWithType: Graph.Inputs
+- uid: Emby.Media.Model.GraphModel.Graph.Name
+  name: Name
+  href: reference/pluginapi/Emby.Media.Model.GraphModel.Graph.html#Emby_Media_Model_GraphModel_Graph_Name
+  commentId: P:Emby.Media.Model.GraphModel.Graph.Name
+  fullName: Emby.Media.Model.GraphModel.Graph.Name
+  nameWithType: Graph.Name
 - uid: Emby.Media.Model.GraphModel.Graph.Outputs
   name: Outputs
   href: reference/pluginapi/Emby.Media.Model.GraphModel.Graph.html#Emby_Media_Model_GraphModel_Graph_Outputs
   commentId: P:Emby.Media.Model.GraphModel.Graph.Outputs
   fullName: Emby.Media.Model.GraphModel.Graph.Outputs
   nameWithType: Graph.Outputs
+- uid: Emby.Media.Model.GraphModel.GraphCodecBase
+  name: GraphCodecBase
+  href: reference/pluginapi/Emby.Media.Model.GraphModel.GraphCodecBase.html
+  commentId: T:Emby.Media.Model.GraphModel.GraphCodecBase
+  fullName: Emby.Media.Model.GraphModel.GraphCodecBase
+  nameWithType: GraphCodecBase
+- uid: Emby.Media.Model.GraphModel.GraphCodecBase.Id
+  name: Id
+  href: reference/pluginapi/Emby.Media.Model.GraphModel.GraphCodecBase.html#Emby_Media_Model_GraphModel_GraphCodecBase_Id
+  commentId: P:Emby.Media.Model.GraphModel.GraphCodecBase.Id
+  fullName: Emby.Media.Model.GraphModel.GraphCodecBase.Id
+  nameWithType: GraphCodecBase.Id
+- uid: Emby.Media.Model.GraphModel.GraphCodecBase.MediaType
+  name: MediaType
+  href: reference/pluginapi/Emby.Media.Model.GraphModel.GraphCodecBase.html#Emby_Media_Model_GraphModel_GraphCodecBase_MediaType
+  commentId: P:Emby.Media.Model.GraphModel.GraphCodecBase.MediaType
+  fullName: Emby.Media.Model.GraphModel.GraphCodecBase.MediaType
+  nameWithType: GraphCodecBase.MediaType
+- uid: Emby.Media.Model.GraphModel.GraphCodecBase.Name
+  name: Name
+  href: reference/pluginapi/Emby.Media.Model.GraphModel.GraphCodecBase.html#Emby_Media_Model_GraphModel_GraphCodecBase_Name
+  commentId: P:Emby.Media.Model.GraphModel.GraphCodecBase.Name
+  fullName: Emby.Media.Model.GraphModel.GraphCodecBase.Name
+  nameWithType: GraphCodecBase.Name
 - uid: Emby.Media.Model.GraphModel.GraphData
   name: GraphData
   href: reference/pluginapi/Emby.Media.Model.GraphModel.GraphData.html
   commentId: T:Emby.Media.Model.GraphModel.GraphData
   fullName: Emby.Media.Model.GraphModel.GraphData
   nameWithType: GraphData
+- uid: Emby.Media.Model.GraphModel.GraphData.Decoders
+  name: Decoders
+  href: reference/pluginapi/Emby.Media.Model.GraphModel.GraphData.html#Emby_Media_Model_GraphModel_GraphData_Decoders
+  commentId: P:Emby.Media.Model.GraphModel.GraphData.Decoders
+  fullName: Emby.Media.Model.GraphModel.GraphData.Decoders
+  nameWithType: GraphData.Decoders
+- uid: Emby.Media.Model.GraphModel.GraphData.Encoders
+  name: Encoders
+  href: reference/pluginapi/Emby.Media.Model.GraphModel.GraphData.html#Emby_Media_Model_GraphModel_GraphData_Encoders
+  commentId: P:Emby.Media.Model.GraphModel.GraphData.Encoders
+  fullName: Emby.Media.Model.GraphModel.GraphData.Encoders
+  nameWithType: GraphData.Encoders
 - uid: Emby.Media.Model.GraphModel.GraphData.Graphs
   name: Graphs
   href: reference/pluginapi/Emby.Media.Model.GraphModel.GraphData.html#Emby_Media_Model_GraphModel_GraphData_Graphs
   commentId: P:Emby.Media.Model.GraphModel.GraphData.Graphs
   fullName: Emby.Media.Model.GraphModel.GraphData.Graphs
   nameWithType: GraphData.Graphs
+- uid: Emby.Media.Model.GraphModel.GraphData.InputFiles
+  name: InputFiles
+  href: reference/pluginapi/Emby.Media.Model.GraphModel.GraphData.html#Emby_Media_Model_GraphModel_GraphData_InputFiles
+  commentId: P:Emby.Media.Model.GraphModel.GraphData.InputFiles
+  fullName: Emby.Media.Model.GraphModel.GraphData.InputFiles
+  nameWithType: GraphData.InputFiles
+- uid: Emby.Media.Model.GraphModel.GraphData.OutputFiles
+  name: OutputFiles
+  href: reference/pluginapi/Emby.Media.Model.GraphModel.GraphData.html#Emby_Media_Model_GraphModel_GraphData_OutputFiles
+  commentId: P:Emby.Media.Model.GraphModel.GraphData.OutputFiles
+  fullName: Emby.Media.Model.GraphModel.GraphData.OutputFiles
+  nameWithType: GraphData.OutputFiles
+- uid: Emby.Media.Model.GraphModel.GraphData.StreamLinks
+  name: StreamLinks
+  href: reference/pluginapi/Emby.Media.Model.GraphModel.GraphData.html#Emby_Media_Model_GraphModel_GraphData_StreamLinks
+  commentId: P:Emby.Media.Model.GraphModel.GraphData.StreamLinks
+  fullName: Emby.Media.Model.GraphModel.GraphData.StreamLinks
+  nameWithType: GraphData.StreamLinks
+- uid: Emby.Media.Model.GraphModel.GraphDecoder
+  name: GraphDecoder
+  href: reference/pluginapi/Emby.Media.Model.GraphModel.GraphDecoder.html
+  commentId: T:Emby.Media.Model.GraphModel.GraphDecoder
+  fullName: Emby.Media.Model.GraphModel.GraphDecoder
+  nameWithType: GraphDecoder
+- uid: Emby.Media.Model.GraphModel.GraphDecoder.SourceId
+  name: SourceId
+  href: reference/pluginapi/Emby.Media.Model.GraphModel.GraphDecoder.html#Emby_Media_Model_GraphModel_GraphDecoder_SourceId
+  commentId: P:Emby.Media.Model.GraphModel.GraphDecoder.SourceId
+  fullName: Emby.Media.Model.GraphModel.GraphDecoder.SourceId
+  nameWithType: GraphDecoder.SourceId
+- uid: Emby.Media.Model.GraphModel.GraphEncoder
+  name: GraphEncoder
+  href: reference/pluginapi/Emby.Media.Model.GraphModel.GraphEncoder.html
+  commentId: T:Emby.Media.Model.GraphModel.GraphEncoder
+  fullName: Emby.Media.Model.GraphModel.GraphEncoder
+  nameWithType: GraphEncoder
+- uid: Emby.Media.Model.GraphModel.GraphEncoder.DestId
+  name: DestId
+  href: reference/pluginapi/Emby.Media.Model.GraphModel.GraphEncoder.html#Emby_Media_Model_GraphModel_GraphEncoder_DestId
+  commentId: P:Emby.Media.Model.GraphModel.GraphEncoder.DestId
+  fullName: Emby.Media.Model.GraphModel.GraphEncoder.DestId
+  nameWithType: GraphEncoder.DestId
+- uid: Emby.Media.Model.GraphModel.GraphFileBase
+  name: GraphFileBase
+  href: reference/pluginapi/Emby.Media.Model.GraphModel.GraphFileBase.html
+  commentId: T:Emby.Media.Model.GraphModel.GraphFileBase
+  fullName: Emby.Media.Model.GraphModel.GraphFileBase
+  nameWithType: GraphFileBase
+- uid: Emby.Media.Model.GraphModel.GraphFileBase.FileExtension
+  name: FileExtension
+  href: reference/pluginapi/Emby.Media.Model.GraphModel.GraphFileBase.html#Emby_Media_Model_GraphModel_GraphFileBase_FileExtension
+  commentId: P:Emby.Media.Model.GraphModel.GraphFileBase.FileExtension
+  fullName: Emby.Media.Model.GraphModel.GraphFileBase.FileExtension
+  nameWithType: GraphFileBase.FileExtension
+- uid: Emby.Media.Model.GraphModel.GraphFileBase.Index
+  name: Index
+  href: reference/pluginapi/Emby.Media.Model.GraphModel.GraphFileBase.html#Emby_Media_Model_GraphModel_GraphFileBase_Index
+  commentId: P:Emby.Media.Model.GraphModel.GraphFileBase.Index
+  fullName: Emby.Media.Model.GraphModel.GraphFileBase.Index
+  nameWithType: GraphFileBase.Index
+- uid: Emby.Media.Model.GraphModel.GraphFileBase.Url
+  name: Url
+  href: reference/pluginapi/Emby.Media.Model.GraphModel.GraphFileBase.html#Emby_Media_Model_GraphModel_GraphFileBase_Url
+  commentId: P:Emby.Media.Model.GraphModel.GraphFileBase.Url
+  fullName: Emby.Media.Model.GraphModel.GraphFileBase.Url
+  nameWithType: GraphFileBase.Url
+- uid: Emby.Media.Model.GraphModel.GraphInputFile
+  name: GraphInputFile
+  href: reference/pluginapi/Emby.Media.Model.GraphModel.GraphInputFile.html
+  commentId: T:Emby.Media.Model.GraphModel.GraphInputFile
+  fullName: Emby.Media.Model.GraphModel.GraphInputFile
+  nameWithType: GraphInputFile
+- uid: Emby.Media.Model.GraphModel.GraphInputFile.DemuxerName
+  name: DemuxerName
+  href: reference/pluginapi/Emby.Media.Model.GraphModel.GraphInputFile.html#Emby_Media_Model_GraphModel_GraphInputFile_DemuxerName
+  commentId: P:Emby.Media.Model.GraphModel.GraphInputFile.DemuxerName
+  fullName: Emby.Media.Model.GraphModel.GraphInputFile.DemuxerName
+  nameWithType: GraphInputFile.DemuxerName
+- uid: Emby.Media.Model.GraphModel.GraphInputFile.Streams
+  name: Streams
+  href: reference/pluginapi/Emby.Media.Model.GraphModel.GraphInputFile.html#Emby_Media_Model_GraphModel_GraphInputFile_Streams
+  commentId: P:Emby.Media.Model.GraphModel.GraphInputFile.Streams
+  fullName: Emby.Media.Model.GraphModel.GraphInputFile.Streams
+  nameWithType: GraphInputFile.Streams
+- uid: Emby.Media.Model.GraphModel.GraphInputStream
+  name: GraphInputStream
+  href: reference/pluginapi/Emby.Media.Model.GraphModel.GraphInputStream.html
+  commentId: T:Emby.Media.Model.GraphModel.GraphInputStream
+  fullName: Emby.Media.Model.GraphModel.GraphInputStream
+  nameWithType: GraphInputStream
+- uid: Emby.Media.Model.GraphModel.GraphOutputFile
+  name: GraphOutputFile
+  href: reference/pluginapi/Emby.Media.Model.GraphModel.GraphOutputFile.html
+  commentId: T:Emby.Media.Model.GraphModel.GraphOutputFile
+  fullName: Emby.Media.Model.GraphModel.GraphOutputFile
+  nameWithType: GraphOutputFile
+- uid: Emby.Media.Model.GraphModel.GraphOutputFile.MuxerName
+  name: MuxerName
+  href: reference/pluginapi/Emby.Media.Model.GraphModel.GraphOutputFile.html#Emby_Media_Model_GraphModel_GraphOutputFile_MuxerName
+  commentId: P:Emby.Media.Model.GraphModel.GraphOutputFile.MuxerName
+  fullName: Emby.Media.Model.GraphModel.GraphOutputFile.MuxerName
+  nameWithType: GraphOutputFile.MuxerName
+- uid: Emby.Media.Model.GraphModel.GraphOutputFile.Streams
+  name: Streams
+  href: reference/pluginapi/Emby.Media.Model.GraphModel.GraphOutputFile.html#Emby_Media_Model_GraphModel_GraphOutputFile_Streams
+  commentId: P:Emby.Media.Model.GraphModel.GraphOutputFile.Streams
+  fullName: Emby.Media.Model.GraphModel.GraphOutputFile.Streams
+  nameWithType: GraphOutputFile.Streams
+- uid: Emby.Media.Model.GraphModel.GraphOutputStream
+  name: GraphOutputStream
+  href: reference/pluginapi/Emby.Media.Model.GraphModel.GraphOutputStream.html
+  commentId: T:Emby.Media.Model.GraphModel.GraphOutputStream
+  fullName: Emby.Media.Model.GraphModel.GraphOutputStream
+  nameWithType: GraphOutputStream
+- uid: Emby.Media.Model.GraphModel.GraphStreamBase
+  name: GraphStreamBase
+  href: reference/pluginapi/Emby.Media.Model.GraphModel.GraphStreamBase.html
+  commentId: T:Emby.Media.Model.GraphModel.GraphStreamBase
+  fullName: Emby.Media.Model.GraphModel.GraphStreamBase
+  nameWithType: GraphStreamBase
+- uid: Emby.Media.Model.GraphModel.GraphStreamBase.Id
+  name: Id
+  href: reference/pluginapi/Emby.Media.Model.GraphModel.GraphStreamBase.html#Emby_Media_Model_GraphModel_GraphStreamBase_Id
+  commentId: P:Emby.Media.Model.GraphModel.GraphStreamBase.Id
+  fullName: Emby.Media.Model.GraphModel.GraphStreamBase.Id
+  nameWithType: GraphStreamBase.Id
+- uid: Emby.Media.Model.GraphModel.GraphStreamBase.Index
+  name: Index
+  href: reference/pluginapi/Emby.Media.Model.GraphModel.GraphStreamBase.html#Emby_Media_Model_GraphModel_GraphStreamBase_Index
+  commentId: P:Emby.Media.Model.GraphModel.GraphStreamBase.Index
+  fullName: Emby.Media.Model.GraphModel.GraphStreamBase.Index
+  nameWithType: GraphStreamBase.Index
+- uid: Emby.Media.Model.GraphModel.GraphStreamBase.MediaType
+  name: MediaType
+  href: reference/pluginapi/Emby.Media.Model.GraphModel.GraphStreamBase.html#Emby_Media_Model_GraphModel_GraphStreamBase_MediaType
+  commentId: P:Emby.Media.Model.GraphModel.GraphStreamBase.MediaType
+  fullName: Emby.Media.Model.GraphModel.GraphStreamBase.MediaType
+  nameWithType: GraphStreamBase.MediaType
+- uid: Emby.Media.Model.GraphModel.GraphStreamBase.Name
+  name: Name
+  href: reference/pluginapi/Emby.Media.Model.GraphModel.GraphStreamBase.html#Emby_Media_Model_GraphModel_GraphStreamBase_Name
+  commentId: P:Emby.Media.Model.GraphModel.GraphStreamBase.Name
+  fullName: Emby.Media.Model.GraphModel.GraphStreamBase.Name
+  nameWithType: GraphStreamBase.Name
+- uid: Emby.Media.Model.GraphModel.GraphStreamLink
+  name: GraphStreamLink
+  href: reference/pluginapi/Emby.Media.Model.GraphModel.GraphStreamLink.html
+  commentId: T:Emby.Media.Model.GraphModel.GraphStreamLink
+  fullName: Emby.Media.Model.GraphModel.GraphStreamLink
+  nameWithType: GraphStreamLink
+- uid: Emby.Media.Model.GraphModel.GraphStreamLink.DestStreamId
+  name: DestStreamId
+  href: reference/pluginapi/Emby.Media.Model.GraphModel.GraphStreamLink.html#Emby_Media_Model_GraphModel_GraphStreamLink_DestStreamId
+  commentId: P:Emby.Media.Model.GraphModel.GraphStreamLink.DestStreamId
+  fullName: Emby.Media.Model.GraphModel.GraphStreamLink.DestStreamId
+  nameWithType: GraphStreamLink.DestStreamId
+- uid: Emby.Media.Model.GraphModel.GraphStreamLink.MediaType
+  name: MediaType
+  href: reference/pluginapi/Emby.Media.Model.GraphModel.GraphStreamLink.html#Emby_Media_Model_GraphModel_GraphStreamLink_MediaType
+  commentId: P:Emby.Media.Model.GraphModel.GraphStreamLink.MediaType
+  fullName: Emby.Media.Model.GraphModel.GraphStreamLink.MediaType
+  nameWithType: GraphStreamLink.MediaType
+- uid: Emby.Media.Model.GraphModel.GraphStreamLink.Operation
+  name: Operation
+  href: reference/pluginapi/Emby.Media.Model.GraphModel.GraphStreamLink.html#Emby_Media_Model_GraphModel_GraphStreamLink_Operation
+  commentId: P:Emby.Media.Model.GraphModel.GraphStreamLink.Operation
+  fullName: Emby.Media.Model.GraphModel.GraphStreamLink.Operation
+  nameWithType: GraphStreamLink.Operation
+- uid: Emby.Media.Model.GraphModel.GraphStreamLink.SourceStreamId
+  name: SourceStreamId
+  href: reference/pluginapi/Emby.Media.Model.GraphModel.GraphStreamLink.html#Emby_Media_Model_GraphModel_GraphStreamLink_SourceStreamId
+  commentId: P:Emby.Media.Model.GraphModel.GraphStreamLink.SourceStreamId
+  fullName: Emby.Media.Model.GraphModel.GraphStreamLink.SourceStreamId
+  nameWithType: GraphStreamLink.SourceStreamId
 - uid: Emby.Media.Model.GraphModel.Hwdevicecontext
   name: Hwdevicecontext
   href: reference/pluginapi/Emby.Media.Model.GraphModel.Hwdevicecontext.html
@@ -9616,12 +9874,30 @@ references:
   commentId: P:Emby.Media.Model.GraphModel.Hwframescontext.HwPixelFormat
   fullName: Emby.Media.Model.GraphModel.Hwframescontext.HwPixelFormat
   nameWithType: Hwframescontext.HwPixelFormat
+- uid: Emby.Media.Model.GraphModel.Hwframescontext.HwPixelFormatAlias
+  name: HwPixelFormatAlias
+  href: reference/pluginapi/Emby.Media.Model.GraphModel.Hwframescontext.html#Emby_Media_Model_GraphModel_Hwframescontext_HwPixelFormatAlias
+  commentId: P:Emby.Media.Model.GraphModel.Hwframescontext.HwPixelFormatAlias
+  fullName: Emby.Media.Model.GraphModel.Hwframescontext.HwPixelFormatAlias
+  nameWithType: Hwframescontext.HwPixelFormatAlias
+- uid: Emby.Media.Model.GraphModel.Hwframescontext.InitialPoolSize
+  name: InitialPoolSize
+  href: reference/pluginapi/Emby.Media.Model.GraphModel.Hwframescontext.html#Emby_Media_Model_GraphModel_Hwframescontext_InitialPoolSize
+  commentId: P:Emby.Media.Model.GraphModel.Hwframescontext.InitialPoolSize
+  fullName: Emby.Media.Model.GraphModel.Hwframescontext.InitialPoolSize
+  nameWithType: Hwframescontext.InitialPoolSize
 - uid: Emby.Media.Model.GraphModel.Hwframescontext.SwPixelFormat
   name: SwPixelFormat
   href: reference/pluginapi/Emby.Media.Model.GraphModel.Hwframescontext.html#Emby_Media_Model_GraphModel_Hwframescontext_SwPixelFormat
   commentId: P:Emby.Media.Model.GraphModel.Hwframescontext.SwPixelFormat
   fullName: Emby.Media.Model.GraphModel.Hwframescontext.SwPixelFormat
   nameWithType: Hwframescontext.SwPixelFormat
+- uid: Emby.Media.Model.GraphModel.Hwframescontext.SwPixelFormatAlias
+  name: SwPixelFormatAlias
+  href: reference/pluginapi/Emby.Media.Model.GraphModel.Hwframescontext.html#Emby_Media_Model_GraphModel_Hwframescontext_SwPixelFormatAlias
+  commentId: P:Emby.Media.Model.GraphModel.Hwframescontext.SwPixelFormatAlias
+  fullName: Emby.Media.Model.GraphModel.Hwframescontext.SwPixelFormatAlias
+  nameWithType: Hwframescontext.SwPixelFormatAlias
 - uid: Emby.Media.Model.GraphModel.Hwframescontext.Width
   name: Width
   href: reference/pluginapi/Emby.Media.Model.GraphModel.Hwframescontext.html#Emby_Media_Model_GraphModel_Hwframescontext_Width
@@ -9664,6 +9940,18 @@ references:
   commentId: P:Emby.Media.Model.GraphModel.LinkBase.ChannelString
   fullName: Emby.Media.Model.GraphModel.LinkBase.ChannelString
   nameWithType: LinkBase.ChannelString
+- uid: Emby.Media.Model.GraphModel.LinkBase.ColorRange
+  name: ColorRange
+  href: reference/pluginapi/Emby.Media.Model.GraphModel.LinkBase.html#Emby_Media_Model_GraphModel_LinkBase_ColorRange
+  commentId: P:Emby.Media.Model.GraphModel.LinkBase.ColorRange
+  fullName: Emby.Media.Model.GraphModel.LinkBase.ColorRange
+  nameWithType: LinkBase.ColorRange
+- uid: Emby.Media.Model.GraphModel.LinkBase.ColorSpace
+  name: ColorSpace
+  href: reference/pluginapi/Emby.Media.Model.GraphModel.LinkBase.html#Emby_Media_Model_GraphModel_LinkBase_ColorSpace
+  commentId: P:Emby.Media.Model.GraphModel.LinkBase.ColorSpace
+  fullName: Emby.Media.Model.GraphModel.LinkBase.ColorSpace
+  nameWithType: LinkBase.ColorSpace
 - uid: Emby.Media.Model.GraphModel.LinkBase.Description
   name: Description
   href: reference/pluginapi/Emby.Media.Model.GraphModel.LinkBase.html#Emby_Media_Model_GraphModel_LinkBase_Description
@@ -9700,6 +9988,18 @@ references:
   commentId: P:Emby.Media.Model.GraphModel.LinkBase.HwFramesContext
   fullName: Emby.Media.Model.GraphModel.LinkBase.HwFramesContext
   nameWithType: LinkBase.HwFramesContext
+- uid: Emby.Media.Model.GraphModel.LinkBase.Index
+  name: Index
+  href: reference/pluginapi/Emby.Media.Model.GraphModel.LinkBase.html#Emby_Media_Model_GraphModel_LinkBase_Index
+  commentId: P:Emby.Media.Model.GraphModel.LinkBase.Index
+  fullName: Emby.Media.Model.GraphModel.LinkBase.Index
+  nameWithType: LinkBase.Index
+- uid: Emby.Media.Model.GraphModel.LinkBase.LinkLabel
+  name: LinkLabel
+  href: reference/pluginapi/Emby.Media.Model.GraphModel.LinkBase.html#Emby_Media_Model_GraphModel_LinkBase_LinkLabel
+  commentId: P:Emby.Media.Model.GraphModel.LinkBase.LinkLabel
+  fullName: Emby.Media.Model.GraphModel.LinkBase.LinkLabel
+  nameWithType: LinkBase.LinkLabel
 - uid: Emby.Media.Model.GraphModel.LinkBase.LinkType
   name: LinkType
   href: reference/pluginapi/Emby.Media.Model.GraphModel.LinkBase.html#Emby_Media_Model_GraphModel_LinkBase_LinkType
@@ -9760,6 +10060,12 @@ references:
   commentId: P:Emby.Media.Model.GraphModel.LinkBase.SourcePadName
   fullName: Emby.Media.Model.GraphModel.LinkBase.SourcePadName
   nameWithType: LinkBase.SourcePadName
+- uid: Emby.Media.Model.GraphModel.LinkBase.TimeBase
+  name: TimeBase
+  href: reference/pluginapi/Emby.Media.Model.GraphModel.LinkBase.html#Emby_Media_Model_GraphModel_LinkBase_TimeBase
+  commentId: P:Emby.Media.Model.GraphModel.LinkBase.TimeBase
+  fullName: Emby.Media.Model.GraphModel.LinkBase.TimeBase
+  nameWithType: LinkBase.TimeBase
 - uid: Emby.Media.Model.GraphModel.LinkBase.Width
   name: Width
   href: reference/pluginapi/Emby.Media.Model.GraphModel.LinkBase.html#Emby_Media_Model_GraphModel_LinkBase_Width
@@ -14138,6 +14444,18 @@ references:
   commentId: P:Emby.Naming.Common.NamingOptions.Format3DRules
   fullName: Emby.Naming.Common.NamingOptions.Format3DRules
   nameWithType: NamingOptions.Format3DRules
+- uid: Emby.Naming.Common.NamingOptions.GetEpisodeWords(System.String)
+  name: GetEpisodeWords(String)
+  href: reference/pluginapi/Emby.Naming.Common.NamingOptions.html#Emby_Naming_Common_NamingOptions_GetEpisodeWords_System_String_
+  commentId: M:Emby.Naming.Common.NamingOptions.GetEpisodeWords(System.String)
+  fullName: Emby.Naming.Common.NamingOptions.GetEpisodeWords(System.String)
+  nameWithType: NamingOptions.GetEpisodeWords(String)
+- uid: Emby.Naming.Common.NamingOptions.GetMainExpressionRegex(System.Boolean,System.Boolean,System.Boolean)
+  name: GetMainExpressionRegex(Boolean, Boolean, Boolean)
+  href: reference/pluginapi/Emby.Naming.Common.NamingOptions.html#Emby_Naming_Common_NamingOptions_GetMainExpressionRegex_System_Boolean_System_Boolean_System_Boolean_
+  commentId: M:Emby.Naming.Common.NamingOptions.GetMainExpressionRegex(System.Boolean,System.Boolean,System.Boolean)
+  fullName: Emby.Naming.Common.NamingOptions.GetMainExpressionRegex(System.Boolean, System.Boolean, System.Boolean)
+  nameWithType: NamingOptions.GetMainExpressionRegex(Boolean, Boolean, Boolean)
 - uid: Emby.Naming.Common.NamingOptions.NamedParts
   name: NamedParts
   href: reference/pluginapi/Emby.Naming.Common.NamingOptions.html#Emby_Naming_Common_NamingOptions_NamedParts
@@ -15905,6 +16223,9 @@ references:
 - uid: emby.restapi/getItems
   name: getItems
   href: reference/RestAPI/ItemsService/getItems.html
+- uid: emby.restapi/getItemsBulkmetadataeditor
+  name: getItemsBulkmetadataeditor
+  href: reference/RestAPI/ItemUpdateService/getItemsBulkmetadataeditor.html
 - uid: emby.restapi/getItemsByIdAncestors
   name: getItemsByIdAncestors
   href: reference/RestAPI/LibraryService/getItemsByIdAncestors.html
@@ -16739,6 +17060,12 @@ references:
 - uid: emby.restapi/postItemsAccess
   name: postItemsAccess
   href: reference/RestAPI/UserLibraryService/postItemsAccess.html
+- uid: emby.restapi/postItemsBulkmetadataeditor
+  name: postItemsBulkmetadataeditor
+  href: reference/RestAPI/ItemUpdateService/postItemsBulkmetadataeditor.html
+- uid: emby.restapi/postItemsBulkmetadataeditorQuery
+  name: postItemsBulkmetadataeditorQuery
+  href: reference/RestAPI/ItemUpdateService/postItemsBulkmetadataeditorQuery.html
 - uid: emby.restapi/postItemsByIdDelete
   name: postItemsByIdDelete
   href: reference/RestAPI/LibraryService/postItemsByIdDelete.html
@@ -42572,6 +42899,12 @@ references:
   commentId: P:MediaBrowser.Controller.Drawing.ImageProcessingOptions.ForegroundLayer
   fullName: MediaBrowser.Controller.Drawing.ImageProcessingOptions.ForegroundLayer
   nameWithType: ImageProcessingOptions.ForegroundLayer
+- uid: MediaBrowser.Controller.Drawing.ImageProcessingOptions.ForEnhancedImage
+  name: ForEnhancedImage()
+  href: reference/pluginapi/MediaBrowser.Controller.Drawing.ImageProcessingOptions.html#MediaBrowser_Controller_Drawing_ImageProcessingOptions_ForEnhancedImage
+  commentId: M:MediaBrowser.Controller.Drawing.ImageProcessingOptions.ForEnhancedImage
+  fullName: MediaBrowser.Controller.Drawing.ImageProcessingOptions.ForEnhancedImage()
+  nameWithType: ImageProcessingOptions.ForEnhancedImage()
 - uid: MediaBrowser.Controller.Drawing.ImageProcessingOptions.HasDefaultOptions(System.String,System.Nullable{MediaBrowser.Model.Drawing.ImageSize})
   name: HasDefaultOptions(String, Nullable<ImageSize>)
   href: reference/pluginapi/MediaBrowser.Controller.Drawing.ImageProcessingOptions.html#MediaBrowser_Controller_Drawing_ImageProcessingOptions_HasDefaultOptions_System_String_System_Nullable_MediaBrowser_Model_Drawing_ImageSize__
@@ -42599,6 +42932,12 @@ references:
   commentId: P:MediaBrowser.Controller.Drawing.ImageProcessingOptions.ImageIndex
   fullName: MediaBrowser.Controller.Drawing.ImageProcessingOptions.ImageIndex
   nameWithType: ImageProcessingOptions.ImageIndex
+- uid: MediaBrowser.Controller.Drawing.ImageProcessingOptions.IsEnhancedImage
+  name: IsEnhancedImage
+  href: reference/pluginapi/MediaBrowser.Controller.Drawing.ImageProcessingOptions.html#MediaBrowser_Controller_Drawing_ImageProcessingOptions_IsEnhancedImage
+  commentId: P:MediaBrowser.Controller.Drawing.ImageProcessingOptions.IsEnhancedImage
+  fullName: MediaBrowser.Controller.Drawing.ImageProcessingOptions.IsEnhancedImage
+  nameWithType: ImageProcessingOptions.IsEnhancedImage
 - uid: MediaBrowser.Controller.Drawing.ImageProcessingOptions.Item
   name: Item
   href: reference/pluginapi/MediaBrowser.Controller.Drawing.ImageProcessingOptions.html#MediaBrowser_Controller_Drawing_ImageProcessingOptions_Item
@@ -45985,6 +46324,15 @@ references:
   commentId: M:MediaBrowser.Controller.Entities.BaseItem.SetProviderIds(MediaBrowser.Model.Entities.ProviderIdDictionary)
   fullName: MediaBrowser.Controller.Entities.BaseItem.SetProviderIds(MediaBrowser.Model.Entities.ProviderIdDictionary)
   nameWithType: BaseItem.SetProviderIds(ProviderIdDictionary)
+- uid: MediaBrowser.Controller.Entities.BaseItem.SetResolvedExtras(System.Collections.Generic.List{MediaBrowser.Controller.Entities.BaseItem},System.Collections.Generic.List{System.String})
+  name: SetResolvedExtras(List<BaseItem>, List<String>)
+  href: reference/pluginapi/MediaBrowser.Controller.Entities.BaseItem.html#MediaBrowser_Controller_Entities_BaseItem_SetResolvedExtras_System_Collections_Generic_List_MediaBrowser_Controller_Entities_BaseItem__System_Collections_Generic_List_System_String__
+  commentId: M:MediaBrowser.Controller.Entities.BaseItem.SetResolvedExtras(System.Collections.Generic.List{MediaBrowser.Controller.Entities.BaseItem},System.Collections.Generic.List{System.String})
+  name.vb: SetResolvedExtras(List(Of BaseItem), List(Of String))
+  fullName: MediaBrowser.Controller.Entities.BaseItem.SetResolvedExtras(System.Collections.Generic.List<MediaBrowser.Controller.Entities.BaseItem>, System.Collections.Generic.List<System.String>)
+  fullName.vb: MediaBrowser.Controller.Entities.BaseItem.SetResolvedExtras(System.Collections.Generic.List(Of MediaBrowser.Controller.Entities.BaseItem), System.Collections.Generic.List(Of System.String))
+  nameWithType: BaseItem.SetResolvedExtras(List<BaseItem>, List<String>)
+  nameWithType.vb: BaseItem.SetResolvedExtras(List(Of BaseItem), List(Of String))
 - uid: MediaBrowser.Controller.Entities.BaseItem.SetSeriesItem(MediaBrowser.Controller.Entities.BaseItem)
   name: SetSeriesItem(BaseItem)
   href: reference/pluginapi/MediaBrowser.Controller.Entities.BaseItem.html#MediaBrowser_Controller_Entities_BaseItem_SetSeriesItem_MediaBrowser_Controller_Entities_BaseItem_
@@ -47740,6 +48088,48 @@ references:
   commentId: P:MediaBrowser.Controller.Entities.Genre.SupportsTags
   fullName: MediaBrowser.Controller.Entities.Genre.SupportsTags
   nameWithType: Genre.SupportsTags
+- uid: MediaBrowser.Controller.Entities.GroupIntoMode
+  name: GroupIntoMode
+  href: reference/pluginapi/MediaBrowser.Controller.Entities.GroupIntoMode.html
+  commentId: T:MediaBrowser.Controller.Entities.GroupIntoMode
+  fullName: MediaBrowser.Controller.Entities.GroupIntoMode
+  nameWithType: GroupIntoMode
+- uid: MediaBrowser.Controller.Entities.GroupIntoMode.Both
+  name: Both
+  href: reference/pluginapi/MediaBrowser.Controller.Entities.GroupIntoMode.html#MediaBrowser_Controller_Entities_GroupIntoMode_Both
+  commentId: F:MediaBrowser.Controller.Entities.GroupIntoMode.Both
+  fullName: MediaBrowser.Controller.Entities.GroupIntoMode.Both
+  nameWithType: GroupIntoMode.Both
+- uid: MediaBrowser.Controller.Entities.GroupIntoMode.GroupsAndUngrouped
+  name: GroupsAndUngrouped
+  href: reference/pluginapi/MediaBrowser.Controller.Entities.GroupIntoMode.html#MediaBrowser_Controller_Entities_GroupIntoMode_GroupsAndUngrouped
+  commentId: F:MediaBrowser.Controller.Entities.GroupIntoMode.GroupsAndUngrouped
+  fullName: MediaBrowser.Controller.Entities.GroupIntoMode.GroupsAndUngrouped
+  nameWithType: GroupIntoMode.GroupsAndUngrouped
+- uid: MediaBrowser.Controller.Entities.GroupIntoMode.GroupsOnly
+  name: GroupsOnly
+  href: reference/pluginapi/MediaBrowser.Controller.Entities.GroupIntoMode.html#MediaBrowser_Controller_Entities_GroupIntoMode_GroupsOnly
+  commentId: F:MediaBrowser.Controller.Entities.GroupIntoMode.GroupsOnly
+  fullName: MediaBrowser.Controller.Entities.GroupIntoMode.GroupsOnly
+  nameWithType: GroupIntoMode.GroupsOnly
+- uid: MediaBrowser.Controller.Entities.GroupItemsIntoInfo
+  name: GroupItemsIntoInfo
+  href: reference/pluginapi/MediaBrowser.Controller.Entities.GroupItemsIntoInfo.html
+  commentId: T:MediaBrowser.Controller.Entities.GroupItemsIntoInfo
+  fullName: MediaBrowser.Controller.Entities.GroupItemsIntoInfo
+  nameWithType: GroupItemsIntoInfo
+- uid: MediaBrowser.Controller.Entities.GroupItemsIntoInfo.GroupIntoMode
+  name: GroupIntoMode
+  href: reference/pluginapi/MediaBrowser.Controller.Entities.GroupItemsIntoInfo.html#MediaBrowser_Controller_Entities_GroupItemsIntoInfo_GroupIntoMode
+  commentId: P:MediaBrowser.Controller.Entities.GroupItemsIntoInfo.GroupIntoMode
+  fullName: MediaBrowser.Controller.Entities.GroupItemsIntoInfo.GroupIntoMode
+  nameWithType: GroupItemsIntoInfo.GroupIntoMode
+- uid: MediaBrowser.Controller.Entities.GroupItemsIntoInfo.GroupItemsInto
+  name: GroupItemsInto
+  href: reference/pluginapi/MediaBrowser.Controller.Entities.GroupItemsIntoInfo.html#MediaBrowser_Controller_Entities_GroupItemsIntoInfo_GroupItemsInto
+  commentId: P:MediaBrowser.Controller.Entities.GroupItemsIntoInfo.GroupItemsInto
+  fullName: MediaBrowser.Controller.Entities.GroupItemsIntoInfo.GroupItemsInto
+  nameWithType: GroupItemsIntoInfo.GroupItemsInto
 - uid: MediaBrowser.Controller.Entities.ICollectionFolder
   name: ICollectionFolder
   href: reference/pluginapi/MediaBrowser.Controller.Entities.ICollectionFolder.html
@@ -48103,24 +48493,12 @@ references:
   commentId: P:MediaBrowser.Controller.Entities.InternalItemsQuery.AllAlbumArtistIds
   fullName: MediaBrowser.Controller.Entities.InternalItemsQuery.AllAlbumArtistIds
   nameWithType: InternalItemsQuery.AllAlbumArtistIds
-- uid: MediaBrowser.Controller.Entities.InternalItemsQuery.AllowAutoGlobalItemLinkTypesFromIncludeItemTypes
-  name: AllowAutoGlobalItemLinkTypesFromIncludeItemTypes
-  href: reference/pluginapi/MediaBrowser.Controller.Entities.InternalItemsQuery.html#MediaBrowser_Controller_Entities_InternalItemsQuery_AllowAutoGlobalItemLinkTypesFromIncludeItemTypes
-  commentId: P:MediaBrowser.Controller.Entities.InternalItemsQuery.AllowAutoGlobalItemLinkTypesFromIncludeItemTypes
-  fullName: MediaBrowser.Controller.Entities.InternalItemsQuery.AllowAutoGlobalItemLinkTypesFromIncludeItemTypes
-  nameWithType: InternalItemsQuery.AllowAutoGlobalItemLinkTypesFromIncludeItemTypes
 - uid: MediaBrowser.Controller.Entities.InternalItemsQuery.AllowDynamicChildren
   name: AllowDynamicChildren
   href: reference/pluginapi/MediaBrowser.Controller.Entities.InternalItemsQuery.html#MediaBrowser_Controller_Entities_InternalItemsQuery_AllowDynamicChildren
   commentId: P:MediaBrowser.Controller.Entities.InternalItemsQuery.AllowDynamicChildren
   fullName: MediaBrowser.Controller.Entities.InternalItemsQuery.AllowDynamicChildren
   nameWithType: InternalItemsQuery.AllowDynamicChildren
-- uid: MediaBrowser.Controller.Entities.InternalItemsQuery.AllowedGlobalItemLinkTypes
-  name: AllowedGlobalItemLinkTypes
-  href: reference/pluginapi/MediaBrowser.Controller.Entities.InternalItemsQuery.html#MediaBrowser_Controller_Entities_InternalItemsQuery_AllowedGlobalItemLinkTypes
-  commentId: P:MediaBrowser.Controller.Entities.InternalItemsQuery.AllowedGlobalItemLinkTypes
-  fullName: MediaBrowser.Controller.Entities.InternalItemsQuery.AllowedGlobalItemLinkTypes
-  nameWithType: InternalItemsQuery.AllowedGlobalItemLinkTypes
 - uid: MediaBrowser.Controller.Entities.InternalItemsQuery.AllowGlobalLists
   name: AllowGlobalLists
   href: reference/pluginapi/MediaBrowser.Controller.Entities.InternalItemsQuery.html#MediaBrowser_Controller_Entities_InternalItemsQuery_AllowGlobalLists
@@ -48313,6 +48691,12 @@ references:
   commentId: P:MediaBrowser.Controller.Entities.InternalItemsQuery.EnforceShareLevel
   fullName: MediaBrowser.Controller.Entities.InternalItemsQuery.EnforceShareLevel
   nameWithType: InternalItemsQuery.EnforceShareLevel
+- uid: MediaBrowser.Controller.Entities.InternalItemsQuery.EvaluateFiltersAfterGrouping
+  name: EvaluateFiltersAfterGrouping
+  href: reference/pluginapi/MediaBrowser.Controller.Entities.InternalItemsQuery.html#MediaBrowser_Controller_Entities_InternalItemsQuery_EvaluateFiltersAfterGrouping
+  commentId: P:MediaBrowser.Controller.Entities.InternalItemsQuery.EvaluateFiltersAfterGrouping
+  fullName: MediaBrowser.Controller.Entities.InternalItemsQuery.EvaluateFiltersAfterGrouping
+  nameWithType: InternalItemsQuery.EvaluateFiltersAfterGrouping
 - uid: MediaBrowser.Controller.Entities.InternalItemsQuery.ExcludeArtistIds
   name: ExcludeArtistIds
   href: reference/pluginapi/MediaBrowser.Controller.Entities.InternalItemsQuery.html#MediaBrowser_Controller_Entities_InternalItemsQuery_ExcludeArtistIds
@@ -48475,12 +48859,12 @@ references:
   commentId: P:MediaBrowser.Controller.Entities.InternalItemsQuery.GroupBySeriesPresentationUniqueKey
   fullName: MediaBrowser.Controller.Entities.InternalItemsQuery.GroupBySeriesPresentationUniqueKey
   nameWithType: InternalItemsQuery.GroupBySeriesPresentationUniqueKey
-- uid: MediaBrowser.Controller.Entities.InternalItemsQuery.GroupItemsIntoItemLinkType
-  name: GroupItemsIntoItemLinkType
-  href: reference/pluginapi/MediaBrowser.Controller.Entities.InternalItemsQuery.html#MediaBrowser_Controller_Entities_InternalItemsQuery_GroupItemsIntoItemLinkType
-  commentId: P:MediaBrowser.Controller.Entities.InternalItemsQuery.GroupItemsIntoItemLinkType
-  fullName: MediaBrowser.Controller.Entities.InternalItemsQuery.GroupItemsIntoItemLinkType
-  nameWithType: InternalItemsQuery.GroupItemsIntoItemLinkType
+- uid: MediaBrowser.Controller.Entities.InternalItemsQuery.GroupItemsInto
+  name: GroupItemsInto
+  href: reference/pluginapi/MediaBrowser.Controller.Entities.InternalItemsQuery.html#MediaBrowser_Controller_Entities_InternalItemsQuery_GroupItemsInto
+  commentId: P:MediaBrowser.Controller.Entities.InternalItemsQuery.GroupItemsInto
+  fullName: MediaBrowser.Controller.Entities.InternalItemsQuery.GroupItemsInto
+  nameWithType: InternalItemsQuery.GroupItemsInto
 - uid: MediaBrowser.Controller.Entities.InternalItemsQuery.GroupProgramsBySeries
   name: GroupProgramsBySeries
   href: reference/pluginapi/MediaBrowser.Controller.Entities.InternalItemsQuery.html#MediaBrowser_Controller_Entities_InternalItemsQuery_GroupProgramsBySeries
@@ -48715,12 +49099,6 @@ references:
   commentId: P:MediaBrowser.Controller.Entities.InternalItemsQuery.IndexNumber
   fullName: MediaBrowser.Controller.Entities.InternalItemsQuery.IndexNumber
   nameWithType: InternalItemsQuery.IndexNumber
-- uid: MediaBrowser.Controller.Entities.InternalItemsQuery.InnerIncludeItemTypes
-  name: InnerIncludeItemTypes
-  href: reference/pluginapi/MediaBrowser.Controller.Entities.InternalItemsQuery.html#MediaBrowser_Controller_Entities_InternalItemsQuery_InnerIncludeItemTypes
-  commentId: P:MediaBrowser.Controller.Entities.InternalItemsQuery.InnerIncludeItemTypes
-  fullName: MediaBrowser.Controller.Entities.InternalItemsQuery.InnerIncludeItemTypes
-  nameWithType: InternalItemsQuery.InnerIncludeItemTypes
 - uid: MediaBrowser.Controller.Entities.InternalItemsQuery.Is3D
   name: Is3D
   href: reference/pluginapi/MediaBrowser.Controller.Entities.InternalItemsQuery.html#MediaBrowser_Controller_Entities_InternalItemsQuery_Is3D
@@ -49690,6 +50068,138 @@ references:
   commentId: P:MediaBrowser.Controller.Entities.ItemImageInfo.Width
   fullName: MediaBrowser.Controller.Entities.ItemImageInfo.Width
   nameWithType: ItemImageInfo.Width
+- uid: MediaBrowser.Controller.Entities.ItemQueryFilterOptions
+  name: ItemQueryFilterOptions
+  href: reference/pluginapi/MediaBrowser.Controller.Entities.ItemQueryFilterOptions.html
+  commentId: T:MediaBrowser.Controller.Entities.ItemQueryFilterOptions
+  fullName: MediaBrowser.Controller.Entities.ItemQueryFilterOptions
+  nameWithType: ItemQueryFilterOptions
+- uid: MediaBrowser.Controller.Entities.ItemQueryFilterOptions.ExcludeItemIds
+  name: ExcludeItemIds
+  href: reference/pluginapi/MediaBrowser.Controller.Entities.ItemQueryFilterOptions.html#MediaBrowser_Controller_Entities_ItemQueryFilterOptions_ExcludeItemIds
+  commentId: F:MediaBrowser.Controller.Entities.ItemQueryFilterOptions.ExcludeItemIds
+  fullName: MediaBrowser.Controller.Entities.ItemQueryFilterOptions.ExcludeItemIds
+  nameWithType: ItemQueryFilterOptions.ExcludeItemIds
+- uid: MediaBrowser.Controller.Entities.ItemQueryFilterOptions.HasExtra
+  name: HasExtra
+  href: reference/pluginapi/MediaBrowser.Controller.Entities.ItemQueryFilterOptions.html#MediaBrowser_Controller_Entities_ItemQueryFilterOptions_HasExtra
+  commentId: F:MediaBrowser.Controller.Entities.ItemQueryFilterOptions.HasExtra
+  fullName: MediaBrowser.Controller.Entities.ItemQueryFilterOptions.HasExtra
+  nameWithType: ItemQueryFilterOptions.HasExtra
+- uid: MediaBrowser.Controller.Entities.ItemQueryFilterOptions.HasOfficialRating
+  name: HasOfficialRating
+  href: reference/pluginapi/MediaBrowser.Controller.Entities.ItemQueryFilterOptions.html#MediaBrowser_Controller_Entities_ItemQueryFilterOptions_HasOfficialRating
+  commentId: F:MediaBrowser.Controller.Entities.ItemQueryFilterOptions.HasOfficialRating
+  fullName: MediaBrowser.Controller.Entities.ItemQueryFilterOptions.HasOfficialRating
+  nameWithType: ItemQueryFilterOptions.HasOfficialRating
+- uid: MediaBrowser.Controller.Entities.ItemQueryFilterOptions.HasOverview
+  name: HasOverview
+  href: reference/pluginapi/MediaBrowser.Controller.Entities.ItemQueryFilterOptions.html#MediaBrowser_Controller_Entities_ItemQueryFilterOptions_HasOverview
+  commentId: F:MediaBrowser.Controller.Entities.ItemQueryFilterOptions.HasOverview
+  fullName: MediaBrowser.Controller.Entities.ItemQueryFilterOptions.HasOverview
+  nameWithType: ItemQueryFilterOptions.HasOverview
+- uid: MediaBrowser.Controller.Entities.ItemQueryFilterOptions.HasPrefix
+  name: HasPrefix
+  href: reference/pluginapi/MediaBrowser.Controller.Entities.ItemQueryFilterOptions.html#MediaBrowser_Controller_Entities_ItemQueryFilterOptions_HasPrefix
+  commentId: F:MediaBrowser.Controller.Entities.ItemQueryFilterOptions.HasPrefix
+  fullName: MediaBrowser.Controller.Entities.ItemQueryFilterOptions.HasPrefix
+  nameWithType: ItemQueryFilterOptions.HasPrefix
+- uid: MediaBrowser.Controller.Entities.ItemQueryFilterOptions.HasProductionYear
+  name: HasProductionYear
+  href: reference/pluginapi/MediaBrowser.Controller.Entities.ItemQueryFilterOptions.html#MediaBrowser_Controller_Entities_ItemQueryFilterOptions_HasProductionYear
+  commentId: F:MediaBrowser.Controller.Entities.ItemQueryFilterOptions.HasProductionYear
+  fullName: MediaBrowser.Controller.Entities.ItemQueryFilterOptions.HasProductionYear
+  nameWithType: ItemQueryFilterOptions.HasProductionYear
+- uid: MediaBrowser.Controller.Entities.ItemQueryFilterOptions.HasThemeSong
+  name: HasThemeSong
+  href: reference/pluginapi/MediaBrowser.Controller.Entities.ItemQueryFilterOptions.html#MediaBrowser_Controller_Entities_ItemQueryFilterOptions_HasThemeSong
+  commentId: F:MediaBrowser.Controller.Entities.ItemQueryFilterOptions.HasThemeSong
+  fullName: MediaBrowser.Controller.Entities.ItemQueryFilterOptions.HasThemeSong
+  nameWithType: ItemQueryFilterOptions.HasThemeSong
+- uid: MediaBrowser.Controller.Entities.ItemQueryFilterOptions.HasThemeVideo
+  name: HasThemeVideo
+  href: reference/pluginapi/MediaBrowser.Controller.Entities.ItemQueryFilterOptions.html#MediaBrowser_Controller_Entities_ItemQueryFilterOptions_HasThemeVideo
+  commentId: F:MediaBrowser.Controller.Entities.ItemQueryFilterOptions.HasThemeVideo
+  fullName: MediaBrowser.Controller.Entities.ItemQueryFilterOptions.HasThemeVideo
+  nameWithType: ItemQueryFilterOptions.HasThemeVideo
+- uid: MediaBrowser.Controller.Entities.ItemQueryFilterOptions.HasTrailer
+  name: HasTrailer
+  href: reference/pluginapi/MediaBrowser.Controller.Entities.ItemQueryFilterOptions.html#MediaBrowser_Controller_Entities_ItemQueryFilterOptions_HasTrailer
+  commentId: F:MediaBrowser.Controller.Entities.ItemQueryFilterOptions.HasTrailer
+  fullName: MediaBrowser.Controller.Entities.ItemQueryFilterOptions.HasTrailer
+  nameWithType: ItemQueryFilterOptions.HasTrailer
+- uid: MediaBrowser.Controller.Entities.ItemQueryFilterOptions.ImageTypes
+  name: ImageTypes
+  href: reference/pluginapi/MediaBrowser.Controller.Entities.ItemQueryFilterOptions.html#MediaBrowser_Controller_Entities_ItemQueryFilterOptions_ImageTypes
+  commentId: F:MediaBrowser.Controller.Entities.ItemQueryFilterOptions.ImageTypes
+  fullName: MediaBrowser.Controller.Entities.ItemQueryFilterOptions.ImageTypes
+  nameWithType: ItemQueryFilterOptions.ImageTypes
+- uid: MediaBrowser.Controller.Entities.ItemQueryFilterOptions.IsFavorite
+  name: IsFavorite
+  href: reference/pluginapi/MediaBrowser.Controller.Entities.ItemQueryFilterOptions.html#MediaBrowser_Controller_Entities_ItemQueryFilterOptions_IsFavorite
+  commentId: F:MediaBrowser.Controller.Entities.ItemQueryFilterOptions.IsFavorite
+  fullName: MediaBrowser.Controller.Entities.ItemQueryFilterOptions.IsFavorite
+  nameWithType: ItemQueryFilterOptions.IsFavorite
+- uid: MediaBrowser.Controller.Entities.ItemQueryFilterOptions.IsLocked
+  name: IsLocked
+  href: reference/pluginapi/MediaBrowser.Controller.Entities.ItemQueryFilterOptions.html#MediaBrowser_Controller_Entities_ItemQueryFilterOptions_IsLocked
+  commentId: F:MediaBrowser.Controller.Entities.ItemQueryFilterOptions.IsLocked
+  fullName: MediaBrowser.Controller.Entities.ItemQueryFilterOptions.IsLocked
+  nameWithType: ItemQueryFilterOptions.IsLocked
+- uid: MediaBrowser.Controller.Entities.ItemQueryFilterOptions.MinCommunityRating
+  name: MinCommunityRating
+  href: reference/pluginapi/MediaBrowser.Controller.Entities.ItemQueryFilterOptions.html#MediaBrowser_Controller_Entities_ItemQueryFilterOptions_MinCommunityRating
+  commentId: F:MediaBrowser.Controller.Entities.ItemQueryFilterOptions.MinCommunityRating
+  fullName: MediaBrowser.Controller.Entities.ItemQueryFilterOptions.MinCommunityRating
+  nameWithType: ItemQueryFilterOptions.MinCommunityRating
+- uid: MediaBrowser.Controller.Entities.ItemQueryFilterOptions.Name
+  name: Name
+  href: reference/pluginapi/MediaBrowser.Controller.Entities.ItemQueryFilterOptions.html#MediaBrowser_Controller_Entities_ItemQueryFilterOptions_Name
+  commentId: F:MediaBrowser.Controller.Entities.ItemQueryFilterOptions.Name
+  fullName: MediaBrowser.Controller.Entities.ItemQueryFilterOptions.Name
+  nameWithType: ItemQueryFilterOptions.Name
+- uid: MediaBrowser.Controller.Entities.ItemQueryFilterOptions.OfficialRatings
+  name: OfficialRatings
+  href: reference/pluginapi/MediaBrowser.Controller.Entities.ItemQueryFilterOptions.html#MediaBrowser_Controller_Entities_ItemQueryFilterOptions_OfficialRatings
+  commentId: F:MediaBrowser.Controller.Entities.ItemQueryFilterOptions.OfficialRatings
+  fullName: MediaBrowser.Controller.Entities.ItemQueryFilterOptions.OfficialRatings
+  nameWithType: ItemQueryFilterOptions.OfficialRatings
+- uid: MediaBrowser.Controller.Entities.ItemQueryFilterOptions.OverviewContains
+  name: OverviewContains
+  href: reference/pluginapi/MediaBrowser.Controller.Entities.ItemQueryFilterOptions.html#MediaBrowser_Controller_Entities_ItemQueryFilterOptions_OverviewContains
+  commentId: F:MediaBrowser.Controller.Entities.ItemQueryFilterOptions.OverviewContains
+  fullName: MediaBrowser.Controller.Entities.ItemQueryFilterOptions.OverviewContains
+  nameWithType: ItemQueryFilterOptions.OverviewContains
+- uid: MediaBrowser.Controller.Entities.ItemQueryFilterOptions.ProviderIds
+  name: ProviderIds
+  href: reference/pluginapi/MediaBrowser.Controller.Entities.ItemQueryFilterOptions.html#MediaBrowser_Controller_Entities_ItemQueryFilterOptions_ProviderIds
+  commentId: F:MediaBrowser.Controller.Entities.ItemQueryFilterOptions.ProviderIds
+  fullName: MediaBrowser.Controller.Entities.ItemQueryFilterOptions.ProviderIds
+  nameWithType: ItemQueryFilterOptions.ProviderIds
+- uid: MediaBrowser.Controller.Entities.ItemQueryFilterOptions.SearchTerm
+  name: SearchTerm
+  href: reference/pluginapi/MediaBrowser.Controller.Entities.ItemQueryFilterOptions.html#MediaBrowser_Controller_Entities_ItemQueryFilterOptions_SearchTerm
+  commentId: F:MediaBrowser.Controller.Entities.ItemQueryFilterOptions.SearchTerm
+  fullName: MediaBrowser.Controller.Entities.ItemQueryFilterOptions.SearchTerm
+  nameWithType: ItemQueryFilterOptions.SearchTerm
+- uid: MediaBrowser.Controller.Entities.ItemQueryFilterOptions.Tags
+  name: Tags
+  href: reference/pluginapi/MediaBrowser.Controller.Entities.ItemQueryFilterOptions.html#MediaBrowser_Controller_Entities_ItemQueryFilterOptions_Tags
+  commentId: F:MediaBrowser.Controller.Entities.ItemQueryFilterOptions.Tags
+  fullName: MediaBrowser.Controller.Entities.ItemQueryFilterOptions.Tags
+  nameWithType: ItemQueryFilterOptions.Tags
+- uid: MediaBrowser.Controller.Entities.ItemQueryFilterOptions.WasSearched
+  name: WasSearched
+  href: reference/pluginapi/MediaBrowser.Controller.Entities.ItemQueryFilterOptions.html#MediaBrowser_Controller_Entities_ItemQueryFilterOptions_WasSearched
+  commentId: F:MediaBrowser.Controller.Entities.ItemQueryFilterOptions.WasSearched
+  fullName: MediaBrowser.Controller.Entities.ItemQueryFilterOptions.WasSearched
+  nameWithType: ItemQueryFilterOptions.WasSearched
+- uid: MediaBrowser.Controller.Entities.ItemQueryFilterOptions.Years
+  name: Years
+  href: reference/pluginapi/MediaBrowser.Controller.Entities.ItemQueryFilterOptions.html#MediaBrowser_Controller_Entities_ItemQueryFilterOptions_Years
+  commentId: F:MediaBrowser.Controller.Entities.ItemQueryFilterOptions.Years
+  fullName: MediaBrowser.Controller.Entities.ItemQueryFilterOptions.Years
+  nameWithType: ItemQueryFilterOptions.Years
 - uid: MediaBrowser.Controller.Entities.LinkedChild
   name: LinkedChild
   href: reference/pluginapi/MediaBrowser.Controller.Entities.LinkedChild.html
@@ -67052,6 +67562,12 @@ references:
   commentId: T:MediaBrowser.Controller.Subtitles.SubtitleFontInfo
   fullName: MediaBrowser.Controller.Subtitles.SubtitleFontInfo
   nameWithType: SubtitleFontInfo
+- uid: MediaBrowser.Controller.Subtitles.SubtitleFontInfo.FileName
+  name: FileName
+  href: reference/pluginapi/MediaBrowser.Controller.Subtitles.SubtitleFontInfo.html#MediaBrowser_Controller_Subtitles_SubtitleFontInfo_FileName
+  commentId: P:MediaBrowser.Controller.Subtitles.SubtitleFontInfo.FileName
+  fullName: MediaBrowser.Controller.Subtitles.SubtitleFontInfo.FileName
+  nameWithType: SubtitleFontInfo.FileName
 - uid: MediaBrowser.Controller.Subtitles.SubtitleFontInfo.FileSize
   name: FileSize
   href: reference/pluginapi/MediaBrowser.Controller.Subtitles.SubtitleFontInfo.html#MediaBrowser_Controller_Subtitles_SubtitleFontInfo_FileSize
@@ -74918,6 +75434,54 @@ references:
   commentId: P:MediaBrowser.Model.Dto.BaseItemPerson.Type
   fullName: MediaBrowser.Model.Dto.BaseItemPerson.Type
   nameWithType: BaseItemPerson.Type
+- uid: MediaBrowser.Model.Dto.BulkMetadataEditorField
+  name: BulkMetadataEditorField
+  href: reference/pluginapi/MediaBrowser.Model.Dto.BulkMetadataEditorField.html
+  commentId: T:MediaBrowser.Model.Dto.BulkMetadataEditorField
+  fullName: MediaBrowser.Model.Dto.BulkMetadataEditorField
+  nameWithType: BulkMetadataEditorField
+- uid: MediaBrowser.Model.Dto.BulkMetadataEditorField.HasSameValue
+  name: HasSameValue
+  href: reference/pluginapi/MediaBrowser.Model.Dto.BulkMetadataEditorField.html#MediaBrowser_Model_Dto_BulkMetadataEditorField_HasSameValue
+  commentId: P:MediaBrowser.Model.Dto.BulkMetadataEditorField.HasSameValue
+  fullName: MediaBrowser.Model.Dto.BulkMetadataEditorField.HasSameValue
+  nameWithType: BulkMetadataEditorField.HasSameValue
+- uid: MediaBrowser.Model.Dto.BulkMetadataEditorField.Items
+  name: Items
+  href: reference/pluginapi/MediaBrowser.Model.Dto.BulkMetadataEditorField.html#MediaBrowser_Model_Dto_BulkMetadataEditorField_Items
+  commentId: P:MediaBrowser.Model.Dto.BulkMetadataEditorField.Items
+  fullName: MediaBrowser.Model.Dto.BulkMetadataEditorField.Items
+  nameWithType: BulkMetadataEditorField.Items
+- uid: MediaBrowser.Model.Dto.BulkMetadataEditorField.Name
+  name: Name
+  href: reference/pluginapi/MediaBrowser.Model.Dto.BulkMetadataEditorField.html#MediaBrowser_Model_Dto_BulkMetadataEditorField_Name
+  commentId: P:MediaBrowser.Model.Dto.BulkMetadataEditorField.Name
+  fullName: MediaBrowser.Model.Dto.BulkMetadataEditorField.Name
+  nameWithType: BulkMetadataEditorField.Name
+- uid: MediaBrowser.Model.Dto.BulkMetadataEditorField.Value
+  name: Value
+  href: reference/pluginapi/MediaBrowser.Model.Dto.BulkMetadataEditorField.html#MediaBrowser_Model_Dto_BulkMetadataEditorField_Value
+  commentId: P:MediaBrowser.Model.Dto.BulkMetadataEditorField.Value
+  fullName: MediaBrowser.Model.Dto.BulkMetadataEditorField.Value
+  nameWithType: BulkMetadataEditorField.Value
+- uid: MediaBrowser.Model.Dto.BulkMetadataEditorInfo
+  name: BulkMetadataEditorInfo
+  href: reference/pluginapi/MediaBrowser.Model.Dto.BulkMetadataEditorInfo.html
+  commentId: T:MediaBrowser.Model.Dto.BulkMetadataEditorInfo
+  fullName: MediaBrowser.Model.Dto.BulkMetadataEditorInfo
+  nameWithType: BulkMetadataEditorInfo
+- uid: MediaBrowser.Model.Dto.BulkMetadataEditorInfo.Fields
+  name: Fields
+  href: reference/pluginapi/MediaBrowser.Model.Dto.BulkMetadataEditorInfo.html#MediaBrowser_Model_Dto_BulkMetadataEditorInfo_Fields
+  commentId: P:MediaBrowser.Model.Dto.BulkMetadataEditorInfo.Fields
+  fullName: MediaBrowser.Model.Dto.BulkMetadataEditorInfo.Fields
+  nameWithType: BulkMetadataEditorInfo.Fields
+- uid: MediaBrowser.Model.Dto.BulkMetadataEditorInfo.ParentalRatingOptions
+  name: ParentalRatingOptions
+  href: reference/pluginapi/MediaBrowser.Model.Dto.BulkMetadataEditorInfo.html#MediaBrowser_Model_Dto_BulkMetadataEditorInfo_ParentalRatingOptions
+  commentId: P:MediaBrowser.Model.Dto.BulkMetadataEditorInfo.ParentalRatingOptions
+  fullName: MediaBrowser.Model.Dto.BulkMetadataEditorInfo.ParentalRatingOptions
+  nameWithType: BulkMetadataEditorInfo.ParentalRatingOptions
 - uid: MediaBrowser.Model.Dto.IHasServerId
   name: IHasServerId
   href: reference/pluginapi/MediaBrowser.Model.Dto.IHasServerId.html
@@ -78091,12 +78655,24 @@ references:
   commentId: F:MediaBrowser.Model.Entities.MetadataFields.Overview
   fullName: MediaBrowser.Model.Entities.MetadataFields.Overview
   nameWithType: MetadataFields.Overview
+- uid: MediaBrowser.Model.Entities.MetadataFields.PremiereDate
+  name: PremiereDate
+  href: reference/pluginapi/MediaBrowser.Model.Entities.MetadataFields.html#MediaBrowser_Model_Entities_MetadataFields_PremiereDate
+  commentId: F:MediaBrowser.Model.Entities.MetadataFields.PremiereDate
+  fullName: MediaBrowser.Model.Entities.MetadataFields.PremiereDate
+  nameWithType: MetadataFields.PremiereDate
 - uid: MediaBrowser.Model.Entities.MetadataFields.ProductionLocations
   name: ProductionLocations
   href: reference/pluginapi/MediaBrowser.Model.Entities.MetadataFields.html#MediaBrowser_Model_Entities_MetadataFields_ProductionLocations
   commentId: F:MediaBrowser.Model.Entities.MetadataFields.ProductionLocations
   fullName: MediaBrowser.Model.Entities.MetadataFields.ProductionLocations
   nameWithType: MetadataFields.ProductionLocations
+- uid: MediaBrowser.Model.Entities.MetadataFields.ProductionYear
+  name: ProductionYear
+  href: reference/pluginapi/MediaBrowser.Model.Entities.MetadataFields.html#MediaBrowser_Model_Entities_MetadataFields_ProductionYear
+  commentId: F:MediaBrowser.Model.Entities.MetadataFields.ProductionYear
+  fullName: MediaBrowser.Model.Entities.MetadataFields.ProductionYear
+  nameWithType: MetadataFields.ProductionYear
 - uid: MediaBrowser.Model.Entities.MetadataFields.Runtime
   name: Runtime
   href: reference/pluginapi/MediaBrowser.Model.Entities.MetadataFields.html#MediaBrowser_Model_Entities_MetadataFields_Runtime
@@ -84276,6 +84852,12 @@ references:
   commentId: P:MediaBrowser.Model.Plugins.PluginPageInfo.EmbeddedResourcePath
   fullName: MediaBrowser.Model.Plugins.PluginPageInfo.EmbeddedResourcePath
   nameWithType: PluginPageInfo.EmbeddedResourcePath
+- uid: MediaBrowser.Model.Plugins.PluginPageInfo.EnableInLibraryMenu
+  name: EnableInLibraryMenu
+  href: reference/pluginapi/MediaBrowser.Model.Plugins.PluginPageInfo.html#MediaBrowser_Model_Plugins_PluginPageInfo_EnableInLibraryMenu
+  commentId: P:MediaBrowser.Model.Plugins.PluginPageInfo.EnableInLibraryMenu
+  fullName: MediaBrowser.Model.Plugins.PluginPageInfo.EnableInLibraryMenu
+  nameWithType: PluginPageInfo.EnableInLibraryMenu
 - uid: MediaBrowser.Model.Plugins.PluginPageInfo.EnableInMainMenu
   name: EnableInMainMenu
   href: reference/pluginapi/MediaBrowser.Model.Plugins.PluginPageInfo.html#MediaBrowser_Model_Plugins_PluginPageInfo_EnableInMainMenu
@@ -92554,6 +93136,12 @@ references:
   commentId: P:MediaBrowser.Model.Updates.PackageVersionInfo.description
   fullName: MediaBrowser.Model.Updates.PackageVersionInfo.description
   nameWithType: PackageVersionInfo.description
+- uid: MediaBrowser.Model.Updates.PackageVersionInfo.downloadSize
+  name: downloadSize
+  href: reference/pluginapi/MediaBrowser.Model.Updates.PackageVersionInfo.html#MediaBrowser_Model_Updates_PackageVersionInfo_downloadSize
+  commentId: P:MediaBrowser.Model.Updates.PackageVersionInfo.downloadSize
+  fullName: MediaBrowser.Model.Updates.PackageVersionInfo.downloadSize
+  nameWithType: PackageVersionInfo.downloadSize
 - uid: MediaBrowser.Model.Updates.PackageVersionInfo.guid
   name: guid
   href: reference/pluginapi/MediaBrowser.Model.Updates.PackageVersionInfo.html#MediaBrowser_Model_Updates_PackageVersionInfo_guid

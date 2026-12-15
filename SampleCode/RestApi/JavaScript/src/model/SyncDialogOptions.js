@@ -18,7 +18,7 @@ import SyncTarget from './SyncTarget';
 /**
 * The SyncDialogOptions model module.
 * @module model/SyncDialogOptions
-* @version 4.11.0.24
+* @version 4.11.0.26
 */
 export default class SyncDialogOptions {
     /**

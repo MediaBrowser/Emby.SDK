@@ -33,12 +33,13 @@ namespace EmbyClient.Dotnet.Model
         /// <param name="description">The description..</param>
         /// <param name="requiredVersionStr">The required version STR..</param>
         /// <param name="sourceUrl">The source URL..</param>
-        /// <param name="checksum">The source URL..</param>
+        /// <param name="checksum">The package checksum supplied by the publisher..</param>
+        /// <param name="downloadSize">The expected download size in bytes, when supplied by the publisher..</param>
         /// <param name="targetFilename">The target filename..</param>
         /// <param name="infoUrl">infoUrl.</param>
         /// <param name="runtimes">runtimes.</param>
         /// <param name="timestamp">timestamp.</param>
-        public PackageVersionInfo(string name = default(string), string guid = default(string), string versionStr = default(string), PackageVersionClass classification = default(PackageVersionClass), string description = default(string), string requiredVersionStr = default(string), string sourceUrl = default(string), string checksum = default(string), string targetFilename = default(string), string infoUrl = default(string), string runtimes = default(string), DateTimeOffset? timestamp = default(DateTimeOffset?))
+        public PackageVersionInfo(string name = default(string), string guid = default(string), string versionStr = default(string), PackageVersionClass classification = default(PackageVersionClass), string description = default(string), string requiredVersionStr = default(string), string sourceUrl = default(string), string checksum = default(string), long? downloadSize = default(long?), string targetFilename = default(string), string infoUrl = default(string), string runtimes = default(string), DateTimeOffset? timestamp = default(DateTimeOffset?))
         {
             this.name = name;
             this.guid = guid;
@@ -48,6 +49,7 @@ namespace EmbyClient.Dotnet.Model
             this.requiredVersionStr = requiredVersionStr;
             this.sourceUrl = sourceUrl;
             this.checksum = checksum;
+            this.downloadSize = downloadSize;
             this.targetFilename = targetFilename;
             this.infoUrl = infoUrl;
             this.runtimes = runtimes;
@@ -103,11 +105,18 @@ namespace EmbyClient.Dotnet.Model
         public string sourceUrl { get; set; }
 
         /// <summary>
-        /// The source URL.
+        /// The package checksum supplied by the publisher.
         /// </summary>
-        /// <value>The source URL.</value>
+        /// <value>The package checksum supplied by the publisher.</value>
         [DataMember(Name="checksum", EmitDefaultValue=false)]
         public string checksum { get; set; }
+
+        /// <summary>
+        /// The expected download size in bytes, when supplied by the publisher.
+        /// </summary>
+        /// <value>The expected download size in bytes, when supplied by the publisher.</value>
+        [DataMember(Name="downloadSize", EmitDefaultValue=false)]
+        public long? downloadSize { get; set; }
 
         /// <summary>
         /// The target filename.
@@ -150,6 +159,7 @@ namespace EmbyClient.Dotnet.Model
             sb.Append("  requiredVersionStr: ").Append(requiredVersionStr).Append("\n");
             sb.Append("  sourceUrl: ").Append(sourceUrl).Append("\n");
             sb.Append("  checksum: ").Append(checksum).Append("\n");
+            sb.Append("  downloadSize: ").Append(downloadSize).Append("\n");
             sb.Append("  targetFilename: ").Append(targetFilename).Append("\n");
             sb.Append("  infoUrl: ").Append(infoUrl).Append("\n");
             sb.Append("  runtimes: ").Append(runtimes).Append("\n");
@@ -229,6 +239,11 @@ namespace EmbyClient.Dotnet.Model
                     this.checksum.Equals(input.checksum))
                 ) && 
                 (
+                    this.downloadSize == input.downloadSize ||
+                    (this.downloadSize != null &&
+                    this.downloadSize.Equals(input.downloadSize))
+                ) && 
+                (
                     this.targetFilename == input.targetFilename ||
                     (this.targetFilename != null &&
                     this.targetFilename.Equals(input.targetFilename))
@@ -275,6 +290,8 @@ namespace EmbyClient.Dotnet.Model
                     hashCode = hashCode * 59 + this.sourceUrl.GetHashCode();
                 if (this.checksum != null)
                     hashCode = hashCode * 59 + this.checksum.GetHashCode();
+                if (this.downloadSize != null)
+                    hashCode = hashCode * 59 + this.downloadSize.GetHashCode();
                 if (this.targetFilename != null)
                     hashCode = hashCode * 59 + this.targetFilename.GetHashCode();
                 if (this.infoUrl != null)

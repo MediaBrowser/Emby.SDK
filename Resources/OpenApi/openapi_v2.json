@@ -8,7 +8,7 @@
       "name": "Emby Developer Forum",
       "url": "https://emby.media/community/index.php?/forum/47-developer-api"
     },
-    "version": "4.11.0.24"
+    "version": "4.11.0.26"
   },
   "host": "emby.media",
   "basePath": "/emby",
@@ -19347,6 +19347,114 @@
         "x-RequiredAuthentication": "Requires authentication as administrator"
       },
       "x-summary": "Gets a remote image"
+    },
+    "/Items/BulkMetadataEditor": {
+      "get": {
+        "tags": [
+          "ItemUpdateService"
+        ],
+        "summary": "Gets editable metadata fields and their initial values for one or more items",
+        "description": "Requires authentication as user",
+        "operationId": "getItemsBulkmetadataeditor",
+        "produces": [
+          "application/json",
+          "application/xml"
+        ],
+        "parameters": [
+          {
+            "in": "query",
+            "name": "ItemIds",
+            "description": "A comma-separated list of item IDs",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Operation successful. Returning a BulkMetadataEditorInfo object.",
+            "schema": {
+              "$ref": "#/definitions/BulkMetadataEditorInfo"
+            }
+          },
+          "400": {
+            "$ref": "#/responses/400"
+          },
+          "401": {
+            "$ref": "#/responses/401"
+          },
+          "403": {
+            "$ref": "#/responses/403"
+          },
+          "404": {
+            "$ref": "#/responses/404"
+          },
+          "500": {
+            "$ref": "#/responses/500"
+          }
+        },
+        "security": [
+          {
+            "apikeyauth": [ ]
+          },
+          {
+            "embyauth": [ ]
+          }
+        ],
+        "x-RequiredAuthentication": "Requires authentication as user"
+      },
+      "post": {
+        "tags": [
+          "ItemUpdateService"
+        ],
+        "summary": "Updates metadata fields for one or more items",
+        "description": "Requires authentication as user",
+        "operationId": "postItemsBulkmetadataeditor",
+        "consumes": [
+          "application/json",
+          "application/xml"
+        ],
+        "parameters": [
+          {
+            "in": "body",
+            "name": "body",
+            "description": "UpdateBulkMetadata",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/UpdateBulkMetadata"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Operation successful. Empty response."
+          },
+          "400": {
+            "$ref": "#/responses/400"
+          },
+          "401": {
+            "$ref": "#/responses/401"
+          },
+          "403": {
+            "$ref": "#/responses/403"
+          },
+          "404": {
+            "$ref": "#/responses/404"
+          },
+          "500": {
+            "$ref": "#/responses/500"
+          }
+        },
+        "security": [
+          {
+            "apikeyauth": [ ]
+          },
+          {
+            "embyauth": [ ]
+          }
+        ],
+        "x-RequiredAuthentication": "Requires authentication as user"
+      },
+      "x-summary": "Gets editable metadata fields and their initial values for one or more items"
     },
     "/Items/{ItemId}": {
       "post": {
@@ -39589,6 +39697,68 @@
         "x-RequiredAuthentication": "Requires authentication as user"
       },
       "x-summary": "Refreshes metadata for an item"
+    },
+    "/Items/BulkMetadataEditor/Query": {
+      "post": {
+        "tags": [
+          "ItemUpdateService"
+        ],
+        "summary": "Gets editable metadata for selections too large for a query string",
+        "description": "Requires authentication as user",
+        "operationId": "postItemsBulkmetadataeditorQuery",
+        "consumes": [
+          "application/json",
+          "application/xml"
+        ],
+        "produces": [
+          "application/json",
+          "application/xml"
+        ],
+        "parameters": [
+          {
+            "in": "body",
+            "name": "body",
+            "description": "QueryBulkMetadataEditorInfo",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/QueryBulkMetadataEditorInfo"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Operation successful. Returning a BulkMetadataEditorInfo object.",
+            "schema": {
+              "$ref": "#/definitions/BulkMetadataEditorInfo"
+            }
+          },
+          "400": {
+            "$ref": "#/responses/400"
+          },
+          "401": {
+            "$ref": "#/responses/401"
+          },
+          "403": {
+            "$ref": "#/responses/403"
+          },
+          "404": {
+            "$ref": "#/responses/404"
+          },
+          "500": {
+            "$ref": "#/responses/500"
+          }
+        },
+        "security": [
+          {
+            "apikeyauth": [ ]
+          },
+          {
+            "embyauth": [ ]
+          }
+        ],
+        "x-RequiredAuthentication": "Requires authentication as user"
+      },
+      "x-summary": "Gets editable metadata for selections too large for a query string"
     },
     "/Items/{ItemId}/MetadataEditor": {
       "get": {
@@ -75278,7 +75448,9 @@
         "Tagline",
         "Composers",
         "Artists",
-        "AlbumArtists"
+        "AlbumArtists",
+        "ProductionYear",
+        "PremiereDate"
       ],
       "type": "string",
       "x-internal-ref-name": "MediaBrowser.Model.Entities.MetadataFields"
@@ -75601,8 +75773,13 @@
           "type": "string"
         },
         "checksum": {
-          "description": "The source URL.",
+          "description": "The package checksum supplied by the publisher.",
           "type": "string"
+        },
+        "downloadSize": {
+          "format": "int64",
+          "description": "The expected download size in bytes, when supplied by the publisher.",
+          "type": "integer"
         },
         "targetFilename": {
           "description": "The target filename.",
@@ -80670,6 +80847,108 @@
       },
       "x-internal-ref-name": "Emby.Api.GetDirectoryContents"
     },
+    "BulkMetadataEditorInfo": {
+      "type": "object",
+      "properties": {
+        "Fields": {
+          "description": "The fields editable for every selected item.",
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/BulkMetadataEditorField"
+          }
+        },
+        "ParentalRatingOptions": {
+          "description": "The rating choices for the selected items' metadata countries.",
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/ParentalRating"
+          }
+        }
+      },
+      "x-internal-ref-name": "MediaBrowser.Model.Dto.BulkMetadataEditorInfo"
+    },
+    "BulkMetadataEditorField": {
+      "type": "object",
+      "properties": {
+        "Name": {
+          "type": "string"
+        },
+        "Value": {
+          "description": "The initial scalar field value. Omitted from the response when values are mixed or all values are null.",
+          "type": "object"
+        },
+        "Items": {
+          "description": "The entries present on every selected item, in the first item's order. Empty when there are no shared entries. An entry shared by name alone has an ID of zero.",
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/NameLongIdPair"
+          }
+        },
+        "HasSameValue": {
+          "description": "Whether every selected item has the same value for this field, including a shared null value.",
+          "type": "boolean"
+        }
+      },
+      "x-internal-ref-name": "MediaBrowser.Model.Dto.BulkMetadataEditorField"
+    },
+    "ParentalRating": {
+      "description": "Class ParentalRating\r\n",
+      "type": "object",
+      "properties": {
+        "Name": {
+          "description": "The name.",
+          "type": "string"
+        },
+        "Value": {
+          "format": "int32",
+          "description": "The value.",
+          "type": "integer"
+        }
+      },
+      "x-internal-ref-name": "MediaBrowser.Model.Entities.ParentalRating"
+    },
+    "UpdateBulkMetadata": {
+      "type": "object",
+      "properties": {
+        "ItemIds": {
+          "type": "string"
+        },
+        "Fields": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/UpdateBulkMetadataField"
+          }
+        }
+      },
+      "x-internal-ref-name": "Emby.Api.UpdateBulkMetadata"
+    },
+    "UpdateBulkMetadataField": {
+      "type": "object",
+      "properties": {
+        "Name": {
+          "type": "string"
+        },
+        "Value": {
+          "type": "string"
+        },
+        "Items": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/NameLongIdPair"
+          }
+        },
+        "ClearExistingItems": {
+          "type": "boolean"
+        },
+        "RemoveItems": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/NameLongIdPair"
+          }
+        }
+      },
+      "x-internal-ref-name": "Emby.Api.UpdateBulkMetadataField"
+    },
     "UserLibrary.UpdateUserItemAccess": {
       "type": "object",
       "properties": {
@@ -82327,22 +82606,6 @@
         }
       },
       "x-internal-ref-name": "Emby.LiveTV.Api.AvailableRecordingOptions"
-    },
-    "ParentalRating": {
-      "description": "Class ParentalRating\r\n",
-      "type": "object",
-      "properties": {
-        "Name": {
-          "description": "The name.",
-          "type": "string"
-        },
-        "Value": {
-          "format": "int32",
-          "description": "The value.",
-          "type": "integer"
-        }
-      },
-      "x-internal-ref-name": "MediaBrowser.Model.Entities.ParentalRating"
     },
     "Globalization.LocalizatonOption": {
       "type": "object",
@@ -84045,6 +84308,9 @@
         "EnableInUserMenu": {
           "type": "boolean"
         },
+        "EnableInLibraryMenu": {
+          "type": "boolean"
+        },
         "FeatureId": {
           "type": "string"
         },
@@ -85173,6 +85439,15 @@
         }
       },
       "x-internal-ref-name": "Emby.Api.BaseRefreshRequest"
+    },
+    "QueryBulkMetadataEditorInfo": {
+      "type": "object",
+      "properties": {
+        "ItemIds": {
+          "type": "string"
+        }
+      },
+      "x-internal-ref-name": "Emby.Api.QueryBulkMetadataEditorInfo"
     },
     "MetadataEditorInfo": {
       "type": "object",

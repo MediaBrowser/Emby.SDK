@@ -16,7 +16,7 @@ import MetadataRefreshMode from '../model/MetadataRefreshMode';
 /**
 * ItemRefreshService service.
 * @module api/ItemRefreshServiceApi
-* @version 4.11.0.24
+* @version 4.11.0.26
 */
 export default class ItemRefreshServiceApi {
 

@@ -33,6 +33,9 @@ public class ApiConfigurationPageInfo {
   @SerializedName("EnableInUserMenu")
   private Boolean enableInUserMenu = null;
 
+  @SerializedName("EnableInLibraryMenu")
+  private Boolean enableInLibraryMenu = null;
+
   @SerializedName("FeatureId")
   private String featureId = null;
 
@@ -118,6 +121,24 @@ public class ApiConfigurationPageInfo {
 
   public void setEnableInUserMenu(Boolean enableInUserMenu) {
     this.enableInUserMenu = enableInUserMenu;
+  }
+
+  public ApiConfigurationPageInfo enableInLibraryMenu(Boolean enableInLibraryMenu) {
+    this.enableInLibraryMenu = enableInLibraryMenu;
+    return this;
+  }
+
+   /**
+   * Get enableInLibraryMenu
+   * @return enableInLibraryMenu
+  **/
+  @Schema(description = "")
+  public Boolean isEnableInLibraryMenu() {
+    return enableInLibraryMenu;
+  }
+
+  public void setEnableInLibraryMenu(Boolean enableInLibraryMenu) {
+    this.enableInLibraryMenu = enableInLibraryMenu;
   }
 
   public ApiConfigurationPageInfo featureId(String featureId) {
@@ -339,6 +360,7 @@ public class ApiConfigurationPageInfo {
     return Objects.equals(this.name, apiConfigurationPageInfo.name) &&
         Objects.equals(this.enableInMainMenu, apiConfigurationPageInfo.enableInMainMenu) &&
         Objects.equals(this.enableInUserMenu, apiConfigurationPageInfo.enableInUserMenu) &&
+        Objects.equals(this.enableInLibraryMenu, apiConfigurationPageInfo.enableInLibraryMenu) &&
         Objects.equals(this.featureId, apiConfigurationPageInfo.featureId) &&
         Objects.equals(this.menuSection, apiConfigurationPageInfo.menuSection) &&
         Objects.equals(this.menuIcon, apiConfigurationPageInfo.menuIcon) &&
@@ -354,7 +376,7 @@ public class ApiConfigurationPageInfo {
 
   @Override
   public int hashCode() {
-    return Objects.hash(name, enableInMainMenu, enableInUserMenu, featureId, menuSection, menuIcon, displayName, order, configurationPageType, pluginId, href, navMenuId, plugin, translations);
+    return Objects.hash(name, enableInMainMenu, enableInUserMenu, enableInLibraryMenu, featureId, menuSection, menuIcon, displayName, order, configurationPageType, pluginId, href, navMenuId, plugin, translations);
   }
 
 
@@ -366,6 +388,7 @@ public class ApiConfigurationPageInfo {
     sb.append("    name: ").append(toIndentedString(name)).append("\n");
     sb.append("    enableInMainMenu: ").append(toIndentedString(enableInMainMenu)).append("\n");
     sb.append("    enableInUserMenu: ").append(toIndentedString(enableInUserMenu)).append("\n");
+    sb.append("    enableInLibraryMenu: ").append(toIndentedString(enableInLibraryMenu)).append("\n");
     sb.append("    featureId: ").append(toIndentedString(featureId)).append("\n");
     sb.append("    menuSection: ").append(toIndentedString(menuSection)).append("\n");
     sb.append("    menuIcon: ").append(toIndentedString(menuIcon)).append("\n");

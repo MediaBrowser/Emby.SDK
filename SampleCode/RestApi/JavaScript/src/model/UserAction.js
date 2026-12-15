@@ -15,7 +15,7 @@ import UserActionType from './UserActionType';
 /**
 * The UserAction model module.
 * @module model/UserAction
-* @version 4.11.0.24
+* @version 4.11.0.26
 */
 export default class UserAction {
     /**

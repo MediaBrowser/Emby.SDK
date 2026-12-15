@@ -46,6 +46,9 @@ public class PackageVersionInfo {
   @SerializedName("checksum")
   private String checksum = null;
 
+  @SerializedName("downloadSize")
+  private Long downloadSize = null;
+
   @SerializedName("targetFilename")
   private String targetFilename = null;
 
@@ -190,16 +193,34 @@ public class PackageVersionInfo {
   }
 
    /**
-   * The source URL.
+   * The package checksum supplied by the publisher.
    * @return checksum
   **/
-  @Schema(description = "The source URL.")
+  @Schema(description = "The package checksum supplied by the publisher.")
   public String getChecksum() {
     return checksum;
   }
 
   public void setChecksum(String checksum) {
     this.checksum = checksum;
+  }
+
+  public PackageVersionInfo downloadSize(Long downloadSize) {
+    this.downloadSize = downloadSize;
+    return this;
+  }
+
+   /**
+   * The expected download size in bytes, when supplied by the publisher.
+   * @return downloadSize
+  **/
+  @Schema(description = "The expected download size in bytes, when supplied by the publisher.")
+  public Long getDownloadSize() {
+    return downloadSize;
+  }
+
+  public void setDownloadSize(Long downloadSize) {
+    this.downloadSize = downloadSize;
   }
 
   public PackageVersionInfo targetFilename(String targetFilename) {
@@ -292,6 +313,7 @@ public class PackageVersionInfo {
         Objects.equals(this.requiredVersionStr, packageVersionInfo.requiredVersionStr) &&
         Objects.equals(this.sourceUrl, packageVersionInfo.sourceUrl) &&
         Objects.equals(this.checksum, packageVersionInfo.checksum) &&
+        Objects.equals(this.downloadSize, packageVersionInfo.downloadSize) &&
         Objects.equals(this.targetFilename, packageVersionInfo.targetFilename) &&
         Objects.equals(this.infoUrl, packageVersionInfo.infoUrl) &&
         Objects.equals(this.runtimes, packageVersionInfo.runtimes) &&
@@ -300,7 +322,7 @@ public class PackageVersionInfo {
 
   @Override
   public int hashCode() {
-    return Objects.hash(name, guid, versionStr, classification, description, requiredVersionStr, sourceUrl, checksum, targetFilename, infoUrl, runtimes, timestamp);
+    return Objects.hash(name, guid, versionStr, classification, description, requiredVersionStr, sourceUrl, checksum, downloadSize, targetFilename, infoUrl, runtimes, timestamp);
   }
 
 
@@ -317,6 +339,7 @@ public class PackageVersionInfo {
     sb.append("    requiredVersionStr: ").append(toIndentedString(requiredVersionStr)).append("\n");
     sb.append("    sourceUrl: ").append(toIndentedString(sourceUrl)).append("\n");
     sb.append("    checksum: ").append(toIndentedString(checksum)).append("\n");
+    sb.append("    downloadSize: ").append(toIndentedString(downloadSize)).append("\n");
     sb.append("    targetFilename: ").append(toIndentedString(targetFilename)).append("\n");
     sb.append("    infoUrl: ").append(toIndentedString(infoUrl)).append("\n");
     sb.append("    runtimes: ").append(toIndentedString(runtimes)).append("\n");

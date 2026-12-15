@@ -16,7 +16,7 @@ import ProviderIdDictionary from './ProviderIdDictionary';
 /**
 * The GameInfo model module.
 * @module model/GameInfo
-* @version 4.11.0.24
+* @version 4.11.0.26
 */
 export default class GameInfo {
     /**

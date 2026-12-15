@@ -39,6 +39,8 @@ class MetadataFields(object):
     COMPOSERS = "Composers"
     ARTISTS = "Artists"
     ALBUMARTISTS = "AlbumArtists"
+    PRODUCTIONYEAR = "ProductionYear"
+    PREMIEREDATE = "PremiereDate"
     """
     Attributes:
       swagger_types (dict): The key is attribute name

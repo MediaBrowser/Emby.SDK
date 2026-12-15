@@ -31,4 +31,6 @@ public enum MetadataFields: String, Codable {
     case composers = "Composers"
     case artists = "Artists"
     case albumArtists = "AlbumArtists"
+    case productionYear = "ProductionYear"
+    case premiereDate = "PremiereDate"
 }

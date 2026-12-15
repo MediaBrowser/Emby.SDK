@@ -37,6 +37,8 @@ import BaseItemPerson from './model/BaseItemPerson';
 import BaseRefreshRequest from './model/BaseRefreshRequest';
 import BookInfo from './model/BookInfo';
 import BrandingBrandingOptions from './model/BrandingBrandingOptions';
+import BulkMetadataEditorField from './model/BulkMetadataEditorField';
+import BulkMetadataEditorInfo from './model/BulkMetadataEditorInfo';
 import ChannelManagementInfo from './model/ChannelManagementInfo';
 import ChapterInfo from './model/ChapterInfo';
 import ClientCapabilities from './model/ClientCapabilities';
@@ -232,6 +234,7 @@ import ProgressEvent from './model/ProgressEvent';
 import ProviderIdDictionary from './model/ProviderIdDictionary';
 import ProxyHeaderMode from './model/ProxyHeaderMode';
 import PublicSystemInfo from './model/PublicSystemInfo';
+import QueryBulkMetadataEditorInfo from './model/QueryBulkMetadataEditorInfo';
 import QueryResultActivityLogEntry from './model/QueryResultActivityLogEntry';
 import QueryResultApiEpgRow from './model/QueryResultApiEpgRow';
 import QueryResultBaseItemDto from './model/QueryResultBaseItemDto';
@@ -330,6 +333,8 @@ import UICommand from './model/UICommand';
 import UITabPageInfo from './model/UITabPageInfo';
 import UIViewInfo from './model/UIViewInfo';
 import UnratedItem from './model/UnratedItem';
+import UpdateBulkMetadata from './model/UpdateBulkMetadata';
+import UpdateBulkMetadataField from './model/UpdateBulkMetadataField';
 import UpdateUserPassword from './model/UpdateUserPassword';
 import UserAction from './model/UserAction';
 import UserActionType from './model/UserActionType';
@@ -454,7 +459,7 @@ import WebAppServiceApi from './api/WebAppServiceApi';
 * </pre>
 * </p>
 * @module index
-* @version 4.11.0.24
+* @version 4.11.0.26
 */
 export {
     /**
@@ -624,6 +629,18 @@ export {
      * @property {module:model/BrandingBrandingOptions}
      */
     BrandingBrandingOptions,
+
+    /**
+     * The BulkMetadataEditorField model constructor.
+     * @property {module:model/BulkMetadataEditorField}
+     */
+    BulkMetadataEditorField,
+
+    /**
+     * The BulkMetadataEditorInfo model constructor.
+     * @property {module:model/BulkMetadataEditorInfo}
+     */
+    BulkMetadataEditorInfo,
 
     /**
      * The ChannelManagementInfo model constructor.
@@ -1796,6 +1813,12 @@ export {
     PublicSystemInfo,
 
     /**
+     * The QueryBulkMetadataEditorInfo model constructor.
+     * @property {module:model/QueryBulkMetadataEditorInfo}
+     */
+    QueryBulkMetadataEditorInfo,
+
+    /**
      * The QueryResultActivityLogEntry model constructor.
      * @property {module:model/QueryResultActivityLogEntry}
      */
@@ -2382,6 +2405,18 @@ export {
      * @property {module:model/UnratedItem}
      */
     UnratedItem,
+
+    /**
+     * The UpdateBulkMetadata model constructor.
+     * @property {module:model/UpdateBulkMetadata}
+     */
+    UpdateBulkMetadata,
+
+    /**
+     * The UpdateBulkMetadataField model constructor.
+     * @property {module:model/UpdateBulkMetadataField}
+     */
+    UpdateBulkMetadataField,
 
     /**
      * The UpdateUserPassword model constructor.

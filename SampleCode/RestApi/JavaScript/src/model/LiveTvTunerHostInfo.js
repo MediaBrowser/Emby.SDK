@@ -14,7 +14,7 @@ import ApiClient from '../ApiClient';
 /**
 * The LiveTvTunerHostInfo model module.
 * @module model/LiveTvTunerHostInfo
-* @version 4.11.0.24
+* @version 4.11.0.26
 */
 export default class LiveTvTunerHostInfo {
     /**

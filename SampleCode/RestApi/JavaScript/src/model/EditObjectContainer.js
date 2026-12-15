@@ -15,7 +15,7 @@ import EditorsEditorRoot from './EditorsEditorRoot';
 /**
 * The EditObjectContainer model module.
 * @module model/EditObjectContainer
-* @version 4.11.0.24
+* @version 4.11.0.26
 */
 export default class EditObjectContainer {
     /**

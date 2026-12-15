@@ -17,7 +17,7 @@ import MediaEncodingSettingsHwaProjectionNodesUiNodeRoot from './MediaEncodingSe
 /**
 * The MediaEncodingSettingsHwaProjectionHwaConfigView model module.
 * @module model/MediaEncodingSettingsHwaProjectionHwaConfigView
-* @version 4.11.0.24
+* @version 4.11.0.26
 */
 export default class MediaEncodingSettingsHwaProjectionHwaConfigView {
     /**

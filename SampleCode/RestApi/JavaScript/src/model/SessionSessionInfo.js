@@ -18,7 +18,7 @@ import TranscodingInfo from './TranscodingInfo';
 /**
 * The SessionSessionInfo model module.
 * @module model/SessionSessionInfo
-* @version 4.11.0.24
+* @version 4.11.0.26
 */
 export default class SessionSessionInfo {
     /**

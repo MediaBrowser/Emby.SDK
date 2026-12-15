@@ -15,7 +15,7 @@ import RokuMetadataApiThumbnailInfo from './RokuMetadataApiThumbnailInfo';
 /**
 * The RokuMetadataApiThumbnailSetInfo model module.
 * @module model/RokuMetadataApiThumbnailSetInfo
-* @version 4.11.0.24
+* @version 4.11.0.26
 */
 export default class RokuMetadataApiThumbnailSetInfo {
     /**
