@@ -17,7 +17,7 @@ import PackageVersionInfo from '../model/PackageVersionInfo';
 /**
 * PackageService service.
 * @module api/PackageServiceApi
-* @version 4.11.0.26
+* @version 4.11.0.27
 */
 export default class PackageServiceApi {
 

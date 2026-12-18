@@ -16,7 +16,7 @@ import SecurityAttestationReply from './SecurityAttestationReply';
 /**
 * The ClientCapabilities model module.
 * @module model/ClientCapabilities
-* @version 4.11.0.26
+* @version 4.11.0.27
 */
 export default class ClientCapabilities {
     /**

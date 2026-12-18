@@ -14,7 +14,7 @@ import ApiClient from '../ApiClient';
 /**
 * The ConnectUserLinkResult model module.
 * @module model/ConnectUserLinkResult
-* @version 4.11.0.26
+* @version 4.11.0.27
 */
 export default class ConnectUserLinkResult {
     /**

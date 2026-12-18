@@ -15,7 +15,7 @@ import AlbumInfo from './AlbumInfo';
 /**
 * The RemoteSearchQueryAlbumInfo model module.
 * @module model/RemoteSearchQueryAlbumInfo
-* @version 4.11.0.26
+* @version 4.11.0.27
 */
 export default class RemoteSearchQueryAlbumInfo {
     /**

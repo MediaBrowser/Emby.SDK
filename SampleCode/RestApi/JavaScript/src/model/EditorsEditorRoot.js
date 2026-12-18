@@ -19,7 +19,7 @@ import EditorsEditorButtonItem from './EditorsEditorButtonItem';
 /**
 * The EditorsEditorRoot model module.
 * @module model/EditorsEditorRoot
-* @version 4.11.0.26
+* @version 4.11.0.27
 */
 export default class EditorsEditorRoot {
     /**

@@ -14,7 +14,7 @@ import ApiClient from '../ApiClient';
 /**
 * The QueryBulkMetadataEditorInfo model module.
 * @module model/QueryBulkMetadataEditorInfo
-* @version 4.11.0.26
+* @version 4.11.0.27
 */
 export default class QueryBulkMetadataEditorInfo {
     /**

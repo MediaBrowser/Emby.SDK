@@ -15,7 +15,7 @@ import BookInfo from './BookInfo';
 /**
 * The RemoteSearchQueryBookInfo model module.
 * @module model/RemoteSearchQueryBookInfo
-* @version 4.11.0.26
+* @version 4.11.0.27
 */
 export default class RemoteSearchQueryBookInfo {
     /**

@@ -15,7 +15,7 @@ import DisplayPreferences from '../model/DisplayPreferences';
 /**
 * DisplayPreferencesService service.
 * @module api/DisplayPreferencesServiceApi
-* @version 4.11.0.26
+* @version 4.11.0.27
 */
 export default class DisplayPreferencesServiceApi {
 

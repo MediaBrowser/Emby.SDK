@@ -15,7 +15,7 @@ import GenericEditIEditObjectContainer from './GenericEditIEditObjectContainer';
 /**
 * The MediaEncodingSettingsUIImageExtractionImageExtractionToneMappingForm model module.
 * @module model/MediaEncodingSettingsUIImageExtractionImageExtractionToneMappingForm
-* @version 4.11.0.26
+* @version 4.11.0.27
 */
 export default class MediaEncodingSettingsUIImageExtractionImageExtractionToneMappingForm {
     /**

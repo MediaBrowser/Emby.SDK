@@ -49855,6 +49855,12 @@ references:
   commentId: P:MediaBrowser.Controller.Entities.InternalItemsQuery.UseExistsForSubQueries
   fullName: MediaBrowser.Controller.Entities.InternalItemsQuery.UseExistsForSubQueries
   nameWithType: InternalItemsQuery.UseExistsForSubQueries
+- uid: MediaBrowser.Controller.Entities.InternalItemsQuery.UseNextUpSorting
+  name: UseNextUpSorting
+  href: reference/pluginapi/MediaBrowser.Controller.Entities.InternalItemsQuery.html#MediaBrowser_Controller_Entities_InternalItemsQuery_UseNextUpSorting
+  commentId: P:MediaBrowser.Controller.Entities.InternalItemsQuery.UseNextUpSorting
+  fullName: MediaBrowser.Controller.Entities.InternalItemsQuery.UseNextUpSorting
+  nameWithType: InternalItemsQuery.UseNextUpSorting
 - uid: MediaBrowser.Controller.Entities.InternalItemsQuery.User
   name: User
   href: reference/pluginapi/MediaBrowser.Controller.Entities.InternalItemsQuery.html#MediaBrowser_Controller_Entities_InternalItemsQuery_User
@@ -54622,6 +54628,12 @@ references:
   commentId: M:MediaBrowser.Controller.Library.ISegmentSource.GetSegments
   fullName: MediaBrowser.Controller.Library.ISegmentSource.GetSegments()
   nameWithType: ISegmentSource.GetSegments()
+- uid: MediaBrowser.Controller.Library.ISegmentSource.HlsTargetDuration
+  name: HlsTargetDuration
+  href: reference/pluginapi/MediaBrowser.Controller.Library.ISegmentSource.html#MediaBrowser_Controller_Library_ISegmentSource_HlsTargetDuration
+  commentId: P:MediaBrowser.Controller.Library.ISegmentSource.HlsTargetDuration
+  fullName: MediaBrowser.Controller.Library.ISegmentSource.HlsTargetDuration
+  nameWithType: ISegmentSource.HlsTargetDuration
 - uid: MediaBrowser.Controller.Library.ISegmentSource.SegmentDuration
   name: SegmentDuration
   href: reference/pluginapi/MediaBrowser.Controller.Library.ISegmentSource.html#MediaBrowser_Controller_Library_ISegmentSource_SegmentDuration
@@ -55897,6 +55909,12 @@ references:
   commentId: M:MediaBrowser.Controller.LiveTv.ActiveRecordingInfo.GetSegments
   fullName: MediaBrowser.Controller.LiveTv.ActiveRecordingInfo.GetSegments()
   nameWithType: ActiveRecordingInfo.GetSegments()
+- uid: MediaBrowser.Controller.LiveTv.ActiveRecordingInfo.HlsTargetDuration
+  name: HlsTargetDuration
+  href: reference/pluginapi/MediaBrowser.Controller.LiveTv.ActiveRecordingInfo.html#MediaBrowser_Controller_LiveTv_ActiveRecordingInfo_HlsTargetDuration
+  commentId: P:MediaBrowser.Controller.LiveTv.ActiveRecordingInfo.HlsTargetDuration
+  fullName: MediaBrowser.Controller.LiveTv.ActiveRecordingInfo.HlsTargetDuration
+  nameWithType: ActiveRecordingInfo.HlsTargetDuration
 - uid: MediaBrowser.Controller.LiveTv.ActiveRecordingInfo.Id
   name: Id
   href: reference/pluginapi/MediaBrowser.Controller.LiveTv.ActiveRecordingInfo.html#MediaBrowser_Controller_LiveTv_ActiveRecordingInfo_Id

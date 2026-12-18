@@ -15,7 +15,7 @@ import ThemeMediaResult from './ThemeMediaResult';
 /**
 * The AllThemeMediaResult model module.
 * @module model/AllThemeMediaResult
-* @version 4.11.0.26
+* @version 4.11.0.27
 */
 export default class AllThemeMediaResult {
     /**

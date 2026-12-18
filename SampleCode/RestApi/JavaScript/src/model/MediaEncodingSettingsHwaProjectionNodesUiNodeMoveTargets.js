@@ -14,7 +14,7 @@ import ApiClient from '../ApiClient';
 /**
 * The MediaEncodingSettingsHwaProjectionNodesUiNodeMoveTargets model module.
 * @module model/MediaEncodingSettingsHwaProjectionNodesUiNodeMoveTargets
-* @version 4.11.0.26
+* @version 4.11.0.27
 */
 export default class MediaEncodingSettingsHwaProjectionNodesUiNodeMoveTargets {
     /**

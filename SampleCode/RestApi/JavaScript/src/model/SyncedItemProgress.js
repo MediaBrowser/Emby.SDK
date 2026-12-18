@@ -15,7 +15,7 @@ import SyncJobItemStatus from './SyncJobItemStatus';
 /**
 * The SyncedItemProgress model module.
 * @module model/SyncedItemProgress
-* @version 4.11.0.26
+* @version 4.11.0.27
 */
 export default class SyncedItemProgress {
     /**

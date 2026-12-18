@@ -15,7 +15,7 @@ import GenericEditIEditObjectContainer from './GenericEditIEditObjectContainer';
 /**
 * The MediaEncodingSettingsHwaEditingNodeOptionsForm model module.
 * @module model/MediaEncodingSettingsHwaEditingNodeOptionsForm
-* @version 4.11.0.26
+* @version 4.11.0.27
 */
 export default class MediaEncodingSettingsHwaEditingNodeOptionsForm {
     /**
