@@ -37,4 +37,6 @@ public enum ProfileConditionValue: String, Codable {
     case isExternalAudio = "IsExternalAudio"
     case extendedVideoType = "ExtendedVideoType"
     case extendedVideoSubType = "ExtendedVideoSubType"
+    case isLiveStream = "IsLiveStream"
+    case container = "Container"
 }

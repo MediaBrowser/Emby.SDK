@@ -27,6 +27,12 @@ namespace Emby.ApiClient.Model
         }
         
         /// <summary>
+        /// All conditions must match the source for this profile to be considered.
+        /// </summary>
+        /// <value>The ApplyConditions.</value>
+        public List<ProfileCondition> ApplyConditions { get; set; }
+
+        /// <summary>
         /// Gets or Sets Container
         /// </summary>
         /// <value>The Container.</value>
@@ -154,6 +160,7 @@ namespace Emby.ApiClient.Model
         {
             var sb = new StringBuilder();
             sb.Append("class TranscodingProfile {\n");
+            sb.Append("  ApplyConditions: ").Append(ApplyConditions).Append("\n");
             sb.Append("  Container: ").Append(Container).Append("\n");
             sb.Append("  Type: ").Append(Type).Append("\n");
             sb.Append("  VideoCodec: ").Append(VideoCodec).Append("\n");
@@ -199,6 +206,12 @@ namespace Emby.ApiClient.Model
                 return false;
 
             return 
+                (
+                    this.ApplyConditions == input.ApplyConditions ||
+                    this.ApplyConditions != null &&
+                    input.ApplyConditions != null &&
+                    this.ApplyConditions.SequenceEqual(input.ApplyConditions)
+                ) && 
                 (
                     this.Container == input.Container ||
                     (this.Container != null &&
@@ -310,6 +323,8 @@ namespace Emby.ApiClient.Model
             unchecked // Overflow is fine, just wrap
             {
                 int hashCode = 41;
+                if (this.ApplyConditions != null)
+                    hashCode = hashCode * 59 + this.ApplyConditions.GetHashCode();
                 if (this.Container != null)
                     hashCode = hashCode * 59 + this.Container.GetHashCode();
                 if (this.Type != null)

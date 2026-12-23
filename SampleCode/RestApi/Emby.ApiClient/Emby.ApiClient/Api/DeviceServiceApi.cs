@@ -163,6 +163,22 @@ namespace Emby.ApiClient.Api
         }
 
         /// <summary>
+        /// Gets Premiere device counts and matching local device IDs
+        /// </summary>
+        /// <remarks>
+        /// Requires authentication as administrator
+        /// </remarks>
+        /// <returns>Task of ApiResponse (DevicesPremiereDeviceInfo)</returns>
+        public async Task<RestResponse<DevicesPremiereDeviceInfo>> GetDevicesPremiere ()
+        {
+            var request = new RestRequest("/Devices/Premiere", Method.Get);
+
+            // make the HTTP request
+            var localVarResponse = await this.ApiClient.RestClient.ExecuteAsync<DevicesPremiereDeviceInfo>(request).ConfigureAwait(false);
+            return localVarResponse;
+        }
+
+        /// <summary>
         /// Uploads content
         /// </summary>
         /// <remarks>

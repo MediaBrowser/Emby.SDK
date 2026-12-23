@@ -35,9 +35,10 @@ namespace EmbyClient.Dotnet.Model
         /// <param name="deviceProfile">deviceProfile.</param>
         /// <param name="iconUrl">iconUrl.</param>
         /// <param name="appId">appId.</param>
+        /// <param name="appUnlock">appUnlock.</param>
         /// <param name="attestationProvider">attestationProvider.</param>
         /// <param name="attestationReply">attestationReply.</param>
-        public ClientCapabilities(List<string> playableMediaTypes = default(List<string>), List<string> supportedCommands = default(List<string>), bool? supportsMediaControl = default(bool?), string pushToken = default(string), string pushTokenType = default(string), bool? supportsSync = default(bool?), DeviceProfile deviceProfile = default(DeviceProfile), string iconUrl = default(string), string appId = default(string), string attestationProvider = default(string), SecurityAttestationReply attestationReply = default(SecurityAttestationReply))
+        public ClientCapabilities(List<string> playableMediaTypes = default(List<string>), List<string> supportedCommands = default(List<string>), bool? supportsMediaControl = default(bool?), string pushToken = default(string), string pushTokenType = default(string), bool? supportsSync = default(bool?), DeviceProfile deviceProfile = default(DeviceProfile), string iconUrl = default(string), string appId = default(string), SerializationJsonString appUnlock = default(SerializationJsonString), string attestationProvider = default(string), SecurityAttestationReply attestationReply = default(SecurityAttestationReply))
         {
             this.PlayableMediaTypes = playableMediaTypes;
             this.SupportedCommands = supportedCommands;
@@ -48,6 +49,7 @@ namespace EmbyClient.Dotnet.Model
             this.DeviceProfile = deviceProfile;
             this.IconUrl = iconUrl;
             this.AppId = appId;
+            this.AppUnlock = appUnlock;
             this.AttestationProvider = attestationProvider;
             this.AttestationReply = attestationReply;
         }
@@ -107,6 +109,12 @@ namespace EmbyClient.Dotnet.Model
         public string AppId { get; set; }
 
         /// <summary>
+        /// Gets or Sets AppUnlock
+        /// </summary>
+        [DataMember(Name="AppUnlock", EmitDefaultValue=false)]
+        public SerializationJsonString AppUnlock { get; set; }
+
+        /// <summary>
         /// Gets or Sets AttestationProvider
         /// </summary>
         [DataMember(Name="AttestationProvider", EmitDefaultValue=false)]
@@ -135,6 +143,7 @@ namespace EmbyClient.Dotnet.Model
             sb.Append("  DeviceProfile: ").Append(DeviceProfile).Append("\n");
             sb.Append("  IconUrl: ").Append(IconUrl).Append("\n");
             sb.Append("  AppId: ").Append(AppId).Append("\n");
+            sb.Append("  AppUnlock: ").Append(AppUnlock).Append("\n");
             sb.Append("  AttestationProvider: ").Append(AttestationProvider).Append("\n");
             sb.Append("  AttestationReply: ").Append(AttestationReply).Append("\n");
             sb.Append("}\n");
@@ -219,6 +228,11 @@ namespace EmbyClient.Dotnet.Model
                     this.AppId.Equals(input.AppId))
                 ) && 
                 (
+                    this.AppUnlock == input.AppUnlock ||
+                    (this.AppUnlock != null &&
+                    this.AppUnlock.Equals(input.AppUnlock))
+                ) && 
+                (
                     this.AttestationProvider == input.AttestationProvider ||
                     (this.AttestationProvider != null &&
                     this.AttestationProvider.Equals(input.AttestationProvider))
@@ -257,6 +271,8 @@ namespace EmbyClient.Dotnet.Model
                     hashCode = hashCode * 59 + this.IconUrl.GetHashCode();
                 if (this.AppId != null)
                     hashCode = hashCode * 59 + this.AppId.GetHashCode();
+                if (this.AppUnlock != null)
+                    hashCode = hashCode * 59 + this.AppUnlock.GetHashCode();
                 if (this.AttestationProvider != null)
                     hashCode = hashCode * 59 + this.AttestationProvider.GetHashCode();
                 if (this.AttestationReply != null)

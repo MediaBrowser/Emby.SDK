@@ -8,6 +8,7 @@ package embyclient.api;
 import embyclient.model.DevicesContentUploadHistory;
 import embyclient.model.DevicesDeviceInfo;
 import embyclient.model.DevicesDeviceOptions;
+import embyclient.model.DevicesPremiereDeviceInfo;
 import embyclient.model.QueryResultDevicesDeviceInfo;
 import org.junit.Test;
 import org.junit.Ignore;
@@ -98,6 +99,20 @@ public class DeviceServiceApiTest {
     public void getDevicesOptionsTest() throws Exception {
         String id = null;
         DevicesDeviceOptions response = api.getDevicesOptions(id);
+
+        // TODO: test validations
+    }
+    /**
+     * Gets Premiere device counts and matching local device IDs
+     *
+     * Requires authentication as administrator
+     *
+     * @throws Exception
+     *          if the Api call fails
+     */
+    @Test
+    public void getDevicesPremiereTest() throws Exception {
+        DevicesPremiereDeviceInfo response = api.getDevicesPremiere();
 
         // TODO: test validations
     }

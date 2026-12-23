@@ -18,7 +18,7 @@ import ParentalRating from '../model/ParentalRating';
 /**
 * LocalizationService service.
 * @module api/LocalizationServiceApi
-* @version 4.11.0.27
+* @version 4.11.0.28
 */
 export default class LocalizationServiceApi {
 

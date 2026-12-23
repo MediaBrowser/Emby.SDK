@@ -22,6 +22,7 @@ class SessionPartyMessage(object):
                             and the value is json key in definition.
     """
     swagger_types = {
+        'id': 'int',
         'date_time': 'datetime',
         'message_translation_key': 'str',
         'message_translation_arguments': 'list[str]',
@@ -31,6 +32,7 @@ class SessionPartyMessage(object):
     }
 
     attribute_map = {
+        'id': 'Id',
         'date_time': 'DateTime',
         'message_translation_key': 'MessageTranslationKey',
         'message_translation_arguments': 'MessageTranslationArguments',
@@ -39,8 +41,9 @@ class SessionPartyMessage(object):
         'user': 'User'
     }
 
-    def __init__(self, date_time=None, message_translation_key=None, message_translation_arguments=None, message=None, user_id=None, user=None):  # noqa: E501
+    def __init__(self, id=None, date_time=None, message_translation_key=None, message_translation_arguments=None, message=None, user_id=None, user=None):  # noqa: E501
         """SessionPartyMessage - a model defined in Swagger"""  # noqa: E501
+        self._id = None
         self._date_time = None
         self._message_translation_key = None
         self._message_translation_arguments = None
@@ -48,6 +51,8 @@ class SessionPartyMessage(object):
         self._user_id = None
         self._user = None
         self.discriminator = None
+        if id is not None:
+            self.id = id
         if date_time is not None:
             self.date_time = date_time
         if message_translation_key is not None:
@@ -60,6 +65,27 @@ class SessionPartyMessage(object):
             self.user_id = user_id
         if user is not None:
             self.user = user
+
+    @property
+    def id(self):
+        """Gets the id of this SessionPartyMessage.  # noqa: E501
+
+
+        :return: The id of this SessionPartyMessage.  # noqa: E501
+        :rtype: int
+        """
+        return self._id
+
+    @id.setter
+    def id(self, id):
+        """Sets the id of this SessionPartyMessage.
+
+
+        :param id: The id of this SessionPartyMessage.  # noqa: E501
+        :type: int
+        """
+
+        self._id = id
 
     @property
     def date_time(self):

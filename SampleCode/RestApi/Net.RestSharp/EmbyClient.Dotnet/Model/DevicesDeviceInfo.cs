@@ -29,6 +29,7 @@ namespace EmbyClient.Dotnet.Model
         /// <param name="name">name.</param>
         /// <param name="id">The identifier..</param>
         /// <param name="internalId">internalId.</param>
+        /// <param name="isAppUnlocked">True while a session on this device has a verified store playback unlock..</param>
         /// <param name="reportedDeviceId">reportedDeviceId.</param>
         /// <param name="lastUserName">The last name of the user..</param>
         /// <param name="appName">The name of the application..</param>
@@ -37,11 +38,12 @@ namespace EmbyClient.Dotnet.Model
         /// <param name="dateLastActivity">dateLastActivity.</param>
         /// <param name="iconUrl">iconUrl.</param>
         /// <param name="ipAddress">ipAddress.</param>
-        public DevicesDeviceInfo(string name = default(string), string id = default(string), long? internalId = default(long?), string reportedDeviceId = default(string), string lastUserName = default(string), string appName = default(string), string appVersion = default(string), string lastUserId = default(string), DateTimeOffset? dateLastActivity = default(DateTimeOffset?), string iconUrl = default(string), string ipAddress = default(string))
+        public DevicesDeviceInfo(string name = default(string), string id = default(string), long? internalId = default(long?), bool? isAppUnlocked = default(bool?), string reportedDeviceId = default(string), string lastUserName = default(string), string appName = default(string), string appVersion = default(string), string lastUserId = default(string), DateTimeOffset? dateLastActivity = default(DateTimeOffset?), string iconUrl = default(string), string ipAddress = default(string))
         {
             this.Name = name;
             this.Id = id;
             this.InternalId = internalId;
+            this.IsAppUnlocked = isAppUnlocked;
             this.ReportedDeviceId = reportedDeviceId;
             this.LastUserName = lastUserName;
             this.AppName = appName;
@@ -70,6 +72,13 @@ namespace EmbyClient.Dotnet.Model
         /// </summary>
         [DataMember(Name="InternalId", EmitDefaultValue=false)]
         public long? InternalId { get; set; }
+
+        /// <summary>
+        /// True while a session on this device has a verified store playback unlock.
+        /// </summary>
+        /// <value>True while a session on this device has a verified store playback unlock.</value>
+        [DataMember(Name="IsAppUnlocked", EmitDefaultValue=false)]
+        public bool? IsAppUnlocked { get; set; }
 
         /// <summary>
         /// Gets or Sets ReportedDeviceId
@@ -134,6 +143,7 @@ namespace EmbyClient.Dotnet.Model
             sb.Append("  Name: ").Append(Name).Append("\n");
             sb.Append("  Id: ").Append(Id).Append("\n");
             sb.Append("  InternalId: ").Append(InternalId).Append("\n");
+            sb.Append("  IsAppUnlocked: ").Append(IsAppUnlocked).Append("\n");
             sb.Append("  ReportedDeviceId: ").Append(ReportedDeviceId).Append("\n");
             sb.Append("  LastUserName: ").Append(LastUserName).Append("\n");
             sb.Append("  AppName: ").Append(AppName).Append("\n");
@@ -192,6 +202,11 @@ namespace EmbyClient.Dotnet.Model
                     this.InternalId.Equals(input.InternalId))
                 ) && 
                 (
+                    this.IsAppUnlocked == input.IsAppUnlocked ||
+                    (this.IsAppUnlocked != null &&
+                    this.IsAppUnlocked.Equals(input.IsAppUnlocked))
+                ) && 
+                (
                     this.ReportedDeviceId == input.ReportedDeviceId ||
                     (this.ReportedDeviceId != null &&
                     this.ReportedDeviceId.Equals(input.ReportedDeviceId))
@@ -248,6 +263,8 @@ namespace EmbyClient.Dotnet.Model
                     hashCode = hashCode * 59 + this.Id.GetHashCode();
                 if (this.InternalId != null)
                     hashCode = hashCode * 59 + this.InternalId.GetHashCode();
+                if (this.IsAppUnlocked != null)
+                    hashCode = hashCode * 59 + this.IsAppUnlocked.GetHashCode();
                 if (this.ReportedDeviceId != null)
                     hashCode = hashCode * 59 + this.ReportedDeviceId.GetHashCode();
                 if (this.LastUserName != null)

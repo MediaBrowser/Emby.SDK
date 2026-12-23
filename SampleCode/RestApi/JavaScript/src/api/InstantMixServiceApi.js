@@ -15,7 +15,7 @@ import QueryResultBaseItemDto from '../model/QueryResultBaseItemDto';
 /**
 * InstantMixService service.
 * @module api/InstantMixServiceApi
-* @version 4.11.0.27
+* @version 4.11.0.28
 */
 export default class InstantMixServiceApi {
 
@@ -105,6 +105,7 @@ export default class InstantMixServiceApi {
         'MediaTypes': opts['MediaTypes'],
         'ImageTypes': opts['ImageTypes'],
         'SortBy': opts['SortBy'],
+        'ChannelNumber': opts['ChannelNumber'],
         'IsPlayed': opts['IsPlayed'],
         'Genres': opts['Genres'],
         'OfficialRatings': opts['OfficialRatings'],
@@ -249,6 +250,7 @@ export default class InstantMixServiceApi {
         'MediaTypes': opts['MediaTypes'],
         'ImageTypes': opts['ImageTypes'],
         'SortBy': opts['SortBy'],
+        'ChannelNumber': opts['ChannelNumber'],
         'IsPlayed': opts['IsPlayed'],
         'Genres': opts['Genres'],
         'OfficialRatings': opts['OfficialRatings'],
@@ -449,6 +451,7 @@ export default class InstantMixServiceApi {
         'MediaTypes': opts['MediaTypes'],
         'ImageTypes': opts['ImageTypes'],
         'SortBy': opts['SortBy'],
+        'ChannelNumber': opts['ChannelNumber'],
         'IsPlayed': opts['IsPlayed'],
         'Genres': opts['Genres'],
         'OfficialRatings': opts['OfficialRatings'],
@@ -594,6 +597,7 @@ export default class InstantMixServiceApi {
         'MediaTypes': opts['MediaTypes'],
         'ImageTypes': opts['ImageTypes'],
         'SortBy': opts['SortBy'],
+        'ChannelNumber': opts['ChannelNumber'],
         'IsPlayed': opts['IsPlayed'],
         'Genres': opts['Genres'],
         'OfficialRatings': opts['OfficialRatings'],
@@ -738,6 +742,7 @@ export default class InstantMixServiceApi {
         'MediaTypes': opts['MediaTypes'],
         'ImageTypes': opts['ImageTypes'],
         'SortBy': opts['SortBy'],
+        'ChannelNumber': opts['ChannelNumber'],
         'IsPlayed': opts['IsPlayed'],
         'Genres': opts['Genres'],
         'OfficialRatings': opts['OfficialRatings'],
@@ -883,6 +888,7 @@ export default class InstantMixServiceApi {
         'MediaTypes': opts['MediaTypes'],
         'ImageTypes': opts['ImageTypes'],
         'SortBy': opts['SortBy'],
+        'ChannelNumber': opts['ChannelNumber'],
         'IsPlayed': opts['IsPlayed'],
         'Genres': opts['Genres'],
         'OfficialRatings': opts['OfficialRatings'],
@@ -1028,6 +1034,7 @@ export default class InstantMixServiceApi {
         'MediaTypes': opts['MediaTypes'],
         'ImageTypes': opts['ImageTypes'],
         'SortBy': opts['SortBy'],
+        'ChannelNumber': opts['ChannelNumber'],
         'IsPlayed': opts['IsPlayed'],
         'Genres': opts['Genres'],
         'OfficialRatings': opts['OfficialRatings'],

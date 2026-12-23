@@ -13,7 +13,7 @@ import com.google.gson.annotations.SerializedName;
 import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
 import embyclient.model.DayOfWeek;
-import embyclient.model.LibraryItemLinkType;
+import embyclient.model.EntitiesItemGroupingType;
 import embyclient.model.LiveTvKeywordType;
 import embyclient.model.PersonType;
 import io.swagger.v3.oas.annotations.media.Schema;
@@ -109,7 +109,7 @@ public class ApiBaseItemsRequest {
   private Boolean canEditItems = null;
 
   @SerializedName("GroupItemsInto")
-  private LibraryItemLinkType groupItemsInto = null;
+  private EntitiesItemGroupingType groupItemsInto = null;
 
   @SerializedName("IsStandaloneSpecial")
   private Boolean isStandaloneSpecial = null;
@@ -641,7 +641,7 @@ public class ApiBaseItemsRequest {
     this.canEditItems = canEditItems;
   }
 
-  public ApiBaseItemsRequest groupItemsInto(LibraryItemLinkType groupItemsInto) {
+  public ApiBaseItemsRequest groupItemsInto(EntitiesItemGroupingType groupItemsInto) {
     this.groupItemsInto = groupItemsInto;
     return this;
   }
@@ -651,11 +651,11 @@ public class ApiBaseItemsRequest {
    * @return groupItemsInto
   **/
   @Schema(description = "")
-  public LibraryItemLinkType getGroupItemsInto() {
+  public EntitiesItemGroupingType getGroupItemsInto() {
     return groupItemsInto;
   }
 
-  public void setGroupItemsInto(LibraryItemLinkType groupItemsInto) {
+  public void setGroupItemsInto(EntitiesItemGroupingType groupItemsInto) {
     this.groupItemsInto = groupItemsInto;
   }
 

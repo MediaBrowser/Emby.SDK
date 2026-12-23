@@ -63,8 +63,10 @@ namespace EmbyClient.Dotnet.Api
         /// Requires authentication as user
         /// </remarks>
         /// <exception cref="EmbyClient.Dotnet.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="partyId"></param>
+        /// <param name="fromEnd">Count StartIndex from the newest message and return the page in chronological order. (optional)</param>
         /// <returns>QueryResultSessionPartyMessage</returns>
-        QueryResultSessionPartyMessage GetPartiesMessages ();
+        QueryResultSessionPartyMessage GetPartiesMessages (string partyId, bool? fromEnd);
 
         /// <summary>
         /// Gets party messages
@@ -73,8 +75,10 @@ namespace EmbyClient.Dotnet.Api
         /// Requires authentication as user
         /// </remarks>
         /// <exception cref="EmbyClient.Dotnet.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="partyId"></param>
+        /// <param name="fromEnd">Count StartIndex from the newest message and return the page in chronological order. (optional)</param>
         /// <returns>ApiResponse of QueryResultSessionPartyMessage</returns>
-        ApiResponse<QueryResultSessionPartyMessage> GetPartiesMessagesWithHttpInfo ();
+        ApiResponse<QueryResultSessionPartyMessage> GetPartiesMessagesWithHttpInfo (string partyId, bool? fromEnd);
         /// <summary>
         /// Creates a party
         /// </summary>
@@ -122,8 +126,9 @@ namespace EmbyClient.Dotnet.Api
         /// Requires authentication as user
         /// </remarks>
         /// <exception cref="EmbyClient.Dotnet.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="partyId"></param>
         /// <returns></returns>
-        void PostPartiesLeave ();
+        void PostPartiesLeave (string partyId);
 
         /// <summary>
         /// Leaves a party
@@ -132,8 +137,9 @@ namespace EmbyClient.Dotnet.Api
         /// Requires authentication as user
         /// </remarks>
         /// <exception cref="EmbyClient.Dotnet.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="partyId"></param>
         /// <returns>ApiResponse of Object(void)</returns>
-        ApiResponse<Object> PostPartiesLeaveWithHttpInfo ();
+        ApiResponse<Object> PostPartiesLeaveWithHttpInfo (string partyId);
         /// <summary>
         /// Posts a message to the party
         /// </summary>
@@ -141,9 +147,9 @@ namespace EmbyClient.Dotnet.Api
         /// Requires authentication as user
         /// </remarks>
         /// <exception cref="EmbyClient.Dotnet.Client.ApiException">Thrown when fails to make API call</exception>
-        /// <param name="body">PartyMessage: </param>
+        /// <param name="body">PostMessage</param>
         /// <returns></returns>
-        void PostPartiesMessages (SessionPartyMessage body);
+        void PostPartiesMessages (SessionPostMessage body);
 
         /// <summary>
         /// Posts a message to the party
@@ -152,9 +158,9 @@ namespace EmbyClient.Dotnet.Api
         /// Requires authentication as user
         /// </remarks>
         /// <exception cref="EmbyClient.Dotnet.Client.ApiException">Thrown when fails to make API call</exception>
-        /// <param name="body">PartyMessage: </param>
+        /// <param name="body">PostMessage</param>
         /// <returns>ApiResponse of Object(void)</returns>
-        ApiResponse<Object> PostPartiesMessagesWithHttpInfo (SessionPartyMessage body);
+        ApiResponse<Object> PostPartiesMessagesWithHttpInfo (SessionPostMessage body);
         #endregion Synchronous Operations
         #region Asynchronous Operations
         /// <summary>
@@ -202,8 +208,10 @@ namespace EmbyClient.Dotnet.Api
         /// Requires authentication as user
         /// </remarks>
         /// <exception cref="EmbyClient.Dotnet.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="partyId"></param>
+        /// <param name="fromEnd">Count StartIndex from the newest message and return the page in chronological order. (optional)</param>
         /// <returns>Task of QueryResultSessionPartyMessage</returns>
-        System.Threading.Tasks.Task<QueryResultSessionPartyMessage> GetPartiesMessagesAsync ();
+        System.Threading.Tasks.Task<QueryResultSessionPartyMessage> GetPartiesMessagesAsync (string partyId, bool? fromEnd);
 
         /// <summary>
         /// Gets party messages
@@ -212,8 +220,10 @@ namespace EmbyClient.Dotnet.Api
         /// Requires authentication as user
         /// </remarks>
         /// <exception cref="EmbyClient.Dotnet.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="partyId"></param>
+        /// <param name="fromEnd">Count StartIndex from the newest message and return the page in chronological order. (optional)</param>
         /// <returns>Task of ApiResponse (QueryResultSessionPartyMessage)</returns>
-        System.Threading.Tasks.Task<ApiResponse<QueryResultSessionPartyMessage>> GetPartiesMessagesAsyncWithHttpInfo ();
+        System.Threading.Tasks.Task<ApiResponse<QueryResultSessionPartyMessage>> GetPartiesMessagesAsyncWithHttpInfo (string partyId, bool? fromEnd);
         /// <summary>
         /// Creates a party
         /// </summary>
@@ -261,8 +271,9 @@ namespace EmbyClient.Dotnet.Api
         /// Requires authentication as user
         /// </remarks>
         /// <exception cref="EmbyClient.Dotnet.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="partyId"></param>
         /// <returns>Task of void</returns>
-        System.Threading.Tasks.Task PostPartiesLeaveAsync ();
+        System.Threading.Tasks.Task PostPartiesLeaveAsync (string partyId);
 
         /// <summary>
         /// Leaves a party
@@ -271,8 +282,9 @@ namespace EmbyClient.Dotnet.Api
         /// Requires authentication as user
         /// </remarks>
         /// <exception cref="EmbyClient.Dotnet.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="partyId"></param>
         /// <returns>Task of ApiResponse</returns>
-        System.Threading.Tasks.Task<ApiResponse<Object>> PostPartiesLeaveAsyncWithHttpInfo ();
+        System.Threading.Tasks.Task<ApiResponse<Object>> PostPartiesLeaveAsyncWithHttpInfo (string partyId);
         /// <summary>
         /// Posts a message to the party
         /// </summary>
@@ -280,9 +292,9 @@ namespace EmbyClient.Dotnet.Api
         /// Requires authentication as user
         /// </remarks>
         /// <exception cref="EmbyClient.Dotnet.Client.ApiException">Thrown when fails to make API call</exception>
-        /// <param name="body">PartyMessage: </param>
+        /// <param name="body">PostMessage</param>
         /// <returns>Task of void</returns>
-        System.Threading.Tasks.Task PostPartiesMessagesAsync (SessionPartyMessage body);
+        System.Threading.Tasks.Task PostPartiesMessagesAsync (SessionPostMessage body);
 
         /// <summary>
         /// Posts a message to the party
@@ -291,9 +303,9 @@ namespace EmbyClient.Dotnet.Api
         /// Requires authentication as user
         /// </remarks>
         /// <exception cref="EmbyClient.Dotnet.Client.ApiException">Thrown when fails to make API call</exception>
-        /// <param name="body">PartyMessage: </param>
+        /// <param name="body">PostMessage</param>
         /// <returns>Task of ApiResponse</returns>
-        System.Threading.Tasks.Task<ApiResponse<Object>> PostPartiesMessagesAsyncWithHttpInfo (SessionPartyMessage body);
+        System.Threading.Tasks.Task<ApiResponse<Object>> PostPartiesMessagesAsyncWithHttpInfo (SessionPostMessage body);
         #endregion Asynchronous Operations
     }
 
@@ -689,10 +701,12 @@ namespace EmbyClient.Dotnet.Api
         /// Gets party messages Requires authentication as user
         /// </summary>
         /// <exception cref="EmbyClient.Dotnet.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="partyId"></param>
+        /// <param name="fromEnd">Count StartIndex from the newest message and return the page in chronological order. (optional)</param>
         /// <returns>QueryResultSessionPartyMessage</returns>
-        public QueryResultSessionPartyMessage GetPartiesMessages ()
+        public QueryResultSessionPartyMessage GetPartiesMessages (string partyId, bool? fromEnd)
         {
-             ApiResponse<QueryResultSessionPartyMessage> localVarResponse = GetPartiesMessagesWithHttpInfo();
+             ApiResponse<QueryResultSessionPartyMessage> localVarResponse = GetPartiesMessagesWithHttpInfo(partyId, fromEnd);
              return localVarResponse.Data;
         }
 
@@ -700,9 +714,14 @@ namespace EmbyClient.Dotnet.Api
         /// Gets party messages Requires authentication as user
         /// </summary>
         /// <exception cref="EmbyClient.Dotnet.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="partyId"></param>
+        /// <param name="fromEnd">Count StartIndex from the newest message and return the page in chronological order. (optional)</param>
         /// <returns>ApiResponse of QueryResultSessionPartyMessage</returns>
-        public ApiResponse< QueryResultSessionPartyMessage > GetPartiesMessagesWithHttpInfo ()
+        public ApiResponse< QueryResultSessionPartyMessage > GetPartiesMessagesWithHttpInfo (string partyId, bool? fromEnd)
         {
+            // verify the required parameter 'partyId' is set
+            if (partyId == null)
+                throw new ApiException(400, "Missing required parameter 'partyId' when calling PartyServiceApi->GetPartiesMessages");
 
             var localVarPath = "/Parties/Messages";
             var localVarPathParams = new Dictionary<String, String>();
@@ -726,6 +745,8 @@ namespace EmbyClient.Dotnet.Api
             if (localVarHttpHeaderAccept != null)
                 localVarHeaderParams.Add("Accept", localVarHttpHeaderAccept);
 
+            if (partyId != null) localVarQueryParams.AddRange(this.Configuration.ApiClient.ParameterToKeyValuePairs("", "PartyId", partyId)); // query parameter
+            if (fromEnd != null) localVarQueryParams.AddRange(this.Configuration.ApiClient.ParameterToKeyValuePairs("", "FromEnd", fromEnd)); // query parameter
             // authentication (apikeyauth) required
             if (!String.IsNullOrEmpty(this.Configuration.GetApiKeyWithPrefix("api_key")))
             {
@@ -760,10 +781,12 @@ namespace EmbyClient.Dotnet.Api
         /// Gets party messages Requires authentication as user
         /// </summary>
         /// <exception cref="EmbyClient.Dotnet.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="partyId"></param>
+        /// <param name="fromEnd">Count StartIndex from the newest message and return the page in chronological order. (optional)</param>
         /// <returns>Task of QueryResultSessionPartyMessage</returns>
-        public async System.Threading.Tasks.Task<QueryResultSessionPartyMessage> GetPartiesMessagesAsync ()
+        public async System.Threading.Tasks.Task<QueryResultSessionPartyMessage> GetPartiesMessagesAsync (string partyId, bool? fromEnd)
         {
-             ApiResponse<QueryResultSessionPartyMessage> localVarResponse = await GetPartiesMessagesAsyncWithHttpInfo();
+             ApiResponse<QueryResultSessionPartyMessage> localVarResponse = await GetPartiesMessagesAsyncWithHttpInfo(partyId, fromEnd);
              return localVarResponse.Data;
 
         }
@@ -772,9 +795,14 @@ namespace EmbyClient.Dotnet.Api
         /// Gets party messages Requires authentication as user
         /// </summary>
         /// <exception cref="EmbyClient.Dotnet.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="partyId"></param>
+        /// <param name="fromEnd">Count StartIndex from the newest message and return the page in chronological order. (optional)</param>
         /// <returns>Task of ApiResponse (QueryResultSessionPartyMessage)</returns>
-        public async System.Threading.Tasks.Task<ApiResponse<QueryResultSessionPartyMessage>> GetPartiesMessagesAsyncWithHttpInfo ()
+        public async System.Threading.Tasks.Task<ApiResponse<QueryResultSessionPartyMessage>> GetPartiesMessagesAsyncWithHttpInfo (string partyId, bool? fromEnd)
         {
+            // verify the required parameter 'partyId' is set
+            if (partyId == null)
+                throw new ApiException(400, "Missing required parameter 'partyId' when calling PartyServiceApi->GetPartiesMessages");
 
             var localVarPath = "/Parties/Messages";
             var localVarPathParams = new Dictionary<String, String>();
@@ -798,6 +826,8 @@ namespace EmbyClient.Dotnet.Api
             if (localVarHttpHeaderAccept != null)
                 localVarHeaderParams.Add("Accept", localVarHttpHeaderAccept);
 
+            if (partyId != null) localVarQueryParams.AddRange(this.Configuration.ApiClient.ParameterToKeyValuePairs("", "PartyId", partyId)); // query parameter
+            if (fromEnd != null) localVarQueryParams.AddRange(this.Configuration.ApiClient.ParameterToKeyValuePairs("", "FromEnd", fromEnd)); // query parameter
             // authentication (apikeyauth) required
             if (!String.IsNullOrEmpty(this.Configuration.GetApiKeyWithPrefix("api_key")))
             {
@@ -1130,19 +1160,24 @@ namespace EmbyClient.Dotnet.Api
         /// Leaves a party Requires authentication as user
         /// </summary>
         /// <exception cref="EmbyClient.Dotnet.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="partyId"></param>
         /// <returns></returns>
-        public void PostPartiesLeave ()
+        public void PostPartiesLeave (string partyId)
         {
-             PostPartiesLeaveWithHttpInfo();
+             PostPartiesLeaveWithHttpInfo(partyId);
         }
 
         /// <summary>
         /// Leaves a party Requires authentication as user
         /// </summary>
         /// <exception cref="EmbyClient.Dotnet.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="partyId"></param>
         /// <returns>ApiResponse of Object(void)</returns>
-        public ApiResponse<Object> PostPartiesLeaveWithHttpInfo ()
+        public ApiResponse<Object> PostPartiesLeaveWithHttpInfo (string partyId)
         {
+            // verify the required parameter 'partyId' is set
+            if (partyId == null)
+                throw new ApiException(400, "Missing required parameter 'partyId' when calling PartyServiceApi->PostPartiesLeave");
 
             var localVarPath = "/Parties/Leave";
             var localVarPathParams = new Dictionary<String, String>();
@@ -1164,6 +1199,7 @@ namespace EmbyClient.Dotnet.Api
             if (localVarHttpHeaderAccept != null)
                 localVarHeaderParams.Add("Accept", localVarHttpHeaderAccept);
 
+            if (partyId != null) localVarQueryParams.AddRange(this.Configuration.ApiClient.ParameterToKeyValuePairs("", "PartyId", partyId)); // query parameter
             // authentication (apikeyauth) required
             if (!String.IsNullOrEmpty(this.Configuration.GetApiKeyWithPrefix("api_key")))
             {
@@ -1198,10 +1234,11 @@ namespace EmbyClient.Dotnet.Api
         /// Leaves a party Requires authentication as user
         /// </summary>
         /// <exception cref="EmbyClient.Dotnet.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="partyId"></param>
         /// <returns>Task of void</returns>
-        public async System.Threading.Tasks.Task PostPartiesLeaveAsync ()
+        public async System.Threading.Tasks.Task PostPartiesLeaveAsync (string partyId)
         {
-             await PostPartiesLeaveAsyncWithHttpInfo();
+             await PostPartiesLeaveAsyncWithHttpInfo(partyId);
 
         }
 
@@ -1209,9 +1246,13 @@ namespace EmbyClient.Dotnet.Api
         /// Leaves a party Requires authentication as user
         /// </summary>
         /// <exception cref="EmbyClient.Dotnet.Client.ApiException">Thrown when fails to make API call</exception>
+        /// <param name="partyId"></param>
         /// <returns>Task of ApiResponse</returns>
-        public async System.Threading.Tasks.Task<ApiResponse<Object>> PostPartiesLeaveAsyncWithHttpInfo ()
+        public async System.Threading.Tasks.Task<ApiResponse<Object>> PostPartiesLeaveAsyncWithHttpInfo (string partyId)
         {
+            // verify the required parameter 'partyId' is set
+            if (partyId == null)
+                throw new ApiException(400, "Missing required parameter 'partyId' when calling PartyServiceApi->PostPartiesLeave");
 
             var localVarPath = "/Parties/Leave";
             var localVarPathParams = new Dictionary<String, String>();
@@ -1233,6 +1274,7 @@ namespace EmbyClient.Dotnet.Api
             if (localVarHttpHeaderAccept != null)
                 localVarHeaderParams.Add("Accept", localVarHttpHeaderAccept);
 
+            if (partyId != null) localVarQueryParams.AddRange(this.Configuration.ApiClient.ParameterToKeyValuePairs("", "PartyId", partyId)); // query parameter
             // authentication (apikeyauth) required
             if (!String.IsNullOrEmpty(this.Configuration.GetApiKeyWithPrefix("api_key")))
             {
@@ -1267,9 +1309,9 @@ namespace EmbyClient.Dotnet.Api
         /// Posts a message to the party Requires authentication as user
         /// </summary>
         /// <exception cref="EmbyClient.Dotnet.Client.ApiException">Thrown when fails to make API call</exception>
-        /// <param name="body">PartyMessage: </param>
+        /// <param name="body">PostMessage</param>
         /// <returns></returns>
-        public void PostPartiesMessages (SessionPartyMessage body)
+        public void PostPartiesMessages (SessionPostMessage body)
         {
              PostPartiesMessagesWithHttpInfo(body);
         }
@@ -1278,9 +1320,9 @@ namespace EmbyClient.Dotnet.Api
         /// Posts a message to the party Requires authentication as user
         /// </summary>
         /// <exception cref="EmbyClient.Dotnet.Client.ApiException">Thrown when fails to make API call</exception>
-        /// <param name="body">PartyMessage: </param>
+        /// <param name="body">PostMessage</param>
         /// <returns>ApiResponse of Object(void)</returns>
-        public ApiResponse<Object> PostPartiesMessagesWithHttpInfo (SessionPartyMessage body)
+        public ApiResponse<Object> PostPartiesMessagesWithHttpInfo (SessionPostMessage body)
         {
             // verify the required parameter 'body' is set
             if (body == null)
@@ -1350,9 +1392,9 @@ namespace EmbyClient.Dotnet.Api
         /// Posts a message to the party Requires authentication as user
         /// </summary>
         /// <exception cref="EmbyClient.Dotnet.Client.ApiException">Thrown when fails to make API call</exception>
-        /// <param name="body">PartyMessage: </param>
+        /// <param name="body">PostMessage</param>
         /// <returns>Task of void</returns>
-        public async System.Threading.Tasks.Task PostPartiesMessagesAsync (SessionPartyMessage body)
+        public async System.Threading.Tasks.Task PostPartiesMessagesAsync (SessionPostMessage body)
         {
              await PostPartiesMessagesAsyncWithHttpInfo(body);
 
@@ -1362,9 +1404,9 @@ namespace EmbyClient.Dotnet.Api
         /// Posts a message to the party Requires authentication as user
         /// </summary>
         /// <exception cref="EmbyClient.Dotnet.Client.ApiException">Thrown when fails to make API call</exception>
-        /// <param name="body">PartyMessage: </param>
+        /// <param name="body">PostMessage</param>
         /// <returns>Task of ApiResponse</returns>
-        public async System.Threading.Tasks.Task<ApiResponse<Object>> PostPartiesMessagesAsyncWithHttpInfo (SessionPartyMessage body)
+        public async System.Threading.Tasks.Task<ApiResponse<Object>> PostPartiesMessagesAsyncWithHttpInfo (SessionPostMessage body)
         {
             // verify the required parameter 'body' is set
             if (body == null)

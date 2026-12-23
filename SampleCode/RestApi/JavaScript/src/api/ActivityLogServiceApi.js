@@ -15,7 +15,7 @@ import QueryResultActivityLogEntry from '../model/QueryResultActivityLogEntry';
 /**
 * ActivityLogService service.
 * @module api/ActivityLogServiceApi
-* @version 4.11.0.27
+* @version 4.11.0.28
 */
 export default class ActivityLogServiceApi {
 

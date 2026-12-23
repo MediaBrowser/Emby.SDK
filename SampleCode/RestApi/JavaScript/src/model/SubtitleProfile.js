@@ -15,7 +15,7 @@ import SubtitleDeliveryMethod from './SubtitleDeliveryMethod';
 /**
 * The SubtitleProfile model module.
 * @module model/SubtitleProfile
-* @version 4.11.0.27
+* @version 4.11.0.28
 */
 export default class SubtitleProfile {
     /**

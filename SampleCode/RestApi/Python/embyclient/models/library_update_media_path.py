@@ -23,21 +23,26 @@ class LibraryUpdateMediaPath(object):
     """
     swagger_types = {
         'id': 'str',
+        'original_path': 'str',
         'path_info': 'MediaPathInfo'
     }
 
     attribute_map = {
         'id': 'Id',
+        'original_path': 'OriginalPath',
         'path_info': 'PathInfo'
     }
 
-    def __init__(self, id=None, path_info=None):  # noqa: E501
+    def __init__(self, id=None, original_path=None, path_info=None):  # noqa: E501
         """LibraryUpdateMediaPath - a model defined in Swagger"""  # noqa: E501
         self._id = None
+        self._original_path = None
         self._path_info = None
         self.discriminator = None
         if id is not None:
             self.id = id
+        if original_path is not None:
+            self.original_path = original_path
         if path_info is not None:
             self.path_info = path_info
 
@@ -61,6 +66,27 @@ class LibraryUpdateMediaPath(object):
         """
 
         self._id = id
+
+    @property
+    def original_path(self):
+        """Gets the original_path of this LibraryUpdateMediaPath.  # noqa: E501
+
+
+        :return: The original_path of this LibraryUpdateMediaPath.  # noqa: E501
+        :rtype: str
+        """
+        return self._original_path
+
+    @original_path.setter
+    def original_path(self, original_path):
+        """Sets the original_path of this LibraryUpdateMediaPath.
+
+
+        :param original_path: The original_path of this LibraryUpdateMediaPath.  # noqa: E501
+        :type: str
+        """
+
+        self._original_path = original_path
 
     @property
     def path_info(self):

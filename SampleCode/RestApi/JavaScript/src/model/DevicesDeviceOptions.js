@@ -14,7 +14,7 @@ import ApiClient from '../ApiClient';
 /**
 * The DevicesDeviceOptions model module.
 * @module model/DevicesDeviceOptions
-* @version 4.11.0.27
+* @version 4.11.0.28
 */
 export default class DevicesDeviceOptions {
     /**

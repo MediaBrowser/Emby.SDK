@@ -14,15 +14,21 @@ import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
 import embyclient.model.DlnaProfileType;
 import embyclient.model.EncodingContext;
+import embyclient.model.ProfileCondition;
 import embyclient.model.TranscodeSeekInfo;
 import io.swagger.v3.oas.annotations.media.Schema;
 import java.io.IOException;
+import java.util.ArrayList;
+import java.util.List;
 /**
  * TranscodingProfile
  */
 
 
 public class TranscodingProfile {
+  @SerializedName("ApplyConditions")
+  private List<ProfileCondition> applyConditions = null;
+
   @SerializedName("Container")
   private String container = null;
 
@@ -82,6 +88,32 @@ public class TranscodingProfile {
 
   @SerializedName("FillEmptySubtitleSegments")
   private Boolean fillEmptySubtitleSegments = null;
+
+  public TranscodingProfile applyConditions(List<ProfileCondition> applyConditions) {
+    this.applyConditions = applyConditions;
+    return this;
+  }
+
+  public TranscodingProfile addApplyConditionsItem(ProfileCondition applyConditionsItem) {
+    if (this.applyConditions == null) {
+      this.applyConditions = new ArrayList<>();
+    }
+    this.applyConditions.add(applyConditionsItem);
+    return this;
+  }
+
+   /**
+   * All conditions must match the source for this profile to be considered.
+   * @return applyConditions
+  **/
+  @Schema(description = "All conditions must match the source for this profile to be considered.")
+  public List<ProfileCondition> getApplyConditions() {
+    return applyConditions;
+  }
+
+  public void setApplyConditions(List<ProfileCondition> applyConditions) {
+    this.applyConditions = applyConditions;
+  }
 
   public TranscodingProfile container(String container) {
     this.container = container;
@@ -453,7 +485,8 @@ public class TranscodingProfile {
       return false;
     }
     TranscodingProfile transcodingProfile = (TranscodingProfile) o;
-    return Objects.equals(this.container, transcodingProfile.container) &&
+    return Objects.equals(this.applyConditions, transcodingProfile.applyConditions) &&
+        Objects.equals(this.container, transcodingProfile.container) &&
         Objects.equals(this.type, transcodingProfile.type) &&
         Objects.equals(this.videoCodec, transcodingProfile.videoCodec) &&
         Objects.equals(this.audioCodec, transcodingProfile.audioCodec) &&
@@ -477,7 +510,7 @@ public class TranscodingProfile {
 
   @Override
   public int hashCode() {
-    return Objects.hash(container, type, videoCodec, audioCodec, protocol, estimateContentLength, enableMpegtsM2TsMode, transcodeSeekInfo, copyTimestamps, context, maxAudioChannels, minSegments, segmentLength, breakOnNonKeyFrames, allowInterlacedVideoStreamCopy, manifestSubtitles, maxManifestSubtitles, maxWidth, maxHeight, fillEmptySubtitleSegments);
+    return Objects.hash(applyConditions, container, type, videoCodec, audioCodec, protocol, estimateContentLength, enableMpegtsM2TsMode, transcodeSeekInfo, copyTimestamps, context, maxAudioChannels, minSegments, segmentLength, breakOnNonKeyFrames, allowInterlacedVideoStreamCopy, manifestSubtitles, maxManifestSubtitles, maxWidth, maxHeight, fillEmptySubtitleSegments);
   }
 
 
@@ -486,6 +519,7 @@ public class TranscodingProfile {
     StringBuilder sb = new StringBuilder();
     sb.append("class TranscodingProfile {\n");
     
+    sb.append("    applyConditions: ").append(toIndentedString(applyConditions)).append("\n");
     sb.append("    container: ").append(toIndentedString(container)).append("\n");
     sb.append("    type: ").append(toIndentedString(type)).append("\n");
     sb.append("    videoCodec: ").append(toIndentedString(videoCodec)).append("\n");

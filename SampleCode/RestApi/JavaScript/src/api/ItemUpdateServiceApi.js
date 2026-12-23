@@ -19,7 +19,7 @@ import UpdateBulkMetadata from '../model/UpdateBulkMetadata';
 /**
 * ItemUpdateService service.
 * @module api/ItemUpdateServiceApi
-* @version 4.11.0.27
+* @version 4.11.0.28
 */
 export default class ItemUpdateServiceApi {
 

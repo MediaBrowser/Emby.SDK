@@ -16,6 +16,7 @@ type ClientCapabilities struct {
 	DeviceProfile *DeviceProfile `json:"DeviceProfile,omitempty"`
 	IconUrl string `json:"IconUrl,omitempty"`
 	AppId string `json:"AppId,omitempty"`
+	AppUnlock *SerializationJsonString `json:"AppUnlock,omitempty"`
 	AttestationProvider string `json:"AttestationProvider,omitempty"`
 	AttestationReply *SecurityAttestationReply `json:"AttestationReply,omitempty"`
 }

@@ -15,7 +15,7 @@ import MediaPathInfo from './MediaPathInfo';
 /**
 * The LibraryUpdateMediaPath model module.
 * @module model/LibraryUpdateMediaPath
-* @version 4.11.0.27
+* @version 4.11.0.28
 */
 export default class LibraryUpdateMediaPath {
     /**
@@ -45,6 +45,9 @@ export default class LibraryUpdateMediaPath {
             if (data.hasOwnProperty('Id')) {
                 obj['Id'] = ApiClient.convertToType(data['Id'], 'String');
             }
+            if (data.hasOwnProperty('OriginalPath')) {
+                obj['OriginalPath'] = ApiClient.convertToType(data['OriginalPath'], 'String');
+            }
             if (data.hasOwnProperty('PathInfo')) {
                 obj['PathInfo'] = MediaPathInfo.constructFromObject(data['PathInfo']);
             }
@@ -56,6 +59,10 @@ export default class LibraryUpdateMediaPath {
     * @member {String} Id
     */
     'Id' = undefined;
+    /**
+    * @member {String} OriginalPath
+    */
+    'OriginalPath' = undefined;
     /**
     * @member {module:model/MediaPathInfo} PathInfo
     */

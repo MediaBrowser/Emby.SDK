@@ -22,6 +22,7 @@ class TranscodingProfile(object):
                             and the value is json key in definition.
     """
     swagger_types = {
+        'apply_conditions': 'list[ProfileCondition]',
         'container': 'str',
         'type': 'DlnaProfileType',
         'video_codec': 'str',
@@ -45,6 +46,7 @@ class TranscodingProfile(object):
     }
 
     attribute_map = {
+        'apply_conditions': 'ApplyConditions',
         'container': 'Container',
         'type': 'Type',
         'video_codec': 'VideoCodec',
@@ -67,8 +69,9 @@ class TranscodingProfile(object):
         'fill_empty_subtitle_segments': 'FillEmptySubtitleSegments'
     }
 
-    def __init__(self, container=None, type=None, video_codec=None, audio_codec=None, protocol=None, estimate_content_length=None, enable_mpegts_m2_ts_mode=None, transcode_seek_info=None, copy_timestamps=None, context=None, max_audio_channels=None, min_segments=None, segment_length=None, break_on_non_key_frames=None, allow_interlaced_video_stream_copy=None, manifest_subtitles=None, max_manifest_subtitles=None, max_width=None, max_height=None, fill_empty_subtitle_segments=None):  # noqa: E501
+    def __init__(self, apply_conditions=None, container=None, type=None, video_codec=None, audio_codec=None, protocol=None, estimate_content_length=None, enable_mpegts_m2_ts_mode=None, transcode_seek_info=None, copy_timestamps=None, context=None, max_audio_channels=None, min_segments=None, segment_length=None, break_on_non_key_frames=None, allow_interlaced_video_stream_copy=None, manifest_subtitles=None, max_manifest_subtitles=None, max_width=None, max_height=None, fill_empty_subtitle_segments=None):  # noqa: E501
         """TranscodingProfile - a model defined in Swagger"""  # noqa: E501
+        self._apply_conditions = None
         self._container = None
         self._type = None
         self._video_codec = None
@@ -90,6 +93,8 @@ class TranscodingProfile(object):
         self._max_height = None
         self._fill_empty_subtitle_segments = None
         self.discriminator = None
+        if apply_conditions is not None:
+            self.apply_conditions = apply_conditions
         if container is not None:
             self.container = container
         if type is not None:
@@ -130,6 +135,29 @@ class TranscodingProfile(object):
             self.max_height = max_height
         if fill_empty_subtitle_segments is not None:
             self.fill_empty_subtitle_segments = fill_empty_subtitle_segments
+
+    @property
+    def apply_conditions(self):
+        """Gets the apply_conditions of this TranscodingProfile.  # noqa: E501
+
+        All conditions must match the source for this profile to be considered.  # noqa: E501
+
+        :return: The apply_conditions of this TranscodingProfile.  # noqa: E501
+        :rtype: list[ProfileCondition]
+        """
+        return self._apply_conditions
+
+    @apply_conditions.setter
+    def apply_conditions(self, apply_conditions):
+        """Sets the apply_conditions of this TranscodingProfile.
+
+        All conditions must match the source for this profile to be considered.  # noqa: E501
+
+        :param apply_conditions: The apply_conditions of this TranscodingProfile.  # noqa: E501
+        :type: list[ProfileCondition]
+        """
+
+        self._apply_conditions = apply_conditions
 
     @property
     def container(self):

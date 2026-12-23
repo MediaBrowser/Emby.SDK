@@ -184,6 +184,18 @@ export default class ProfileConditionValue {
          */
         ExtendedVideoSubType = "ExtendedVideoSubType";
 
+        /**
+         * value: "IsLiveStream"
+         * @const
+         */
+        IsLiveStream = "IsLiveStream";
+
+        /**
+         * value: "Container"
+         * @const
+         */
+        Container = "Container";
+
 
     /**
     * Returns a <code>ProfileConditionValue</code> enum value from a Javascript object name.

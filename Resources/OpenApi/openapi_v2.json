@@ -8,7 +8,7 @@
       "name": "Emby Developer Forum",
       "url": "https://emby.media/community/index.php?/forum/47-developer-api"
     },
-    "version": "4.11.0.27"
+    "version": "4.11.0.28"
   },
   "host": "emby.media",
   "basePath": "/emby",
@@ -402,6 +402,12 @@
             "in": "query",
             "name": "SortBy",
             "description": "Optional. Specify one or more sort orders, comma delimeted. Options: Album, AlbumArtist, Artist, Budget, CommunityRating, CriticRating, DateCreated, DatePlayed, PlayCount, PremiereDate, ProductionYear, SortName, Random, Revenue, Runtime",
+            "type": "string"
+          },
+          {
+            "in": "query",
+            "name": "ChannelNumber",
+            "description": "Optional filter by exact channel number.",
             "type": "string"
           },
           {
@@ -1068,6 +1074,12 @@
           },
           {
             "in": "query",
+            "name": "ChannelNumber",
+            "description": "Optional filter by exact channel number.",
+            "type": "string"
+          },
+          {
+            "in": "query",
             "name": "IsPlayed",
             "description": "Optional filter by items that are played, or not.",
             "type": "boolean"
@@ -1726,6 +1738,12 @@
             "in": "query",
             "name": "SortBy",
             "description": "Optional. Specify one or more sort orders, comma delimeted. Options: Album, AlbumArtist, Artist, Budget, CommunityRating, CriticRating, DateCreated, DatePlayed, PlayCount, PremiereDate, ProductionYear, SortName, Random, Revenue, Runtime",
+            "type": "string"
+          },
+          {
+            "in": "query",
+            "name": "ChannelNumber",
+            "description": "Optional filter by exact channel number.",
             "type": "string"
           },
           {
@@ -2392,6 +2410,12 @@
             "in": "query",
             "name": "SortBy",
             "description": "Optional. Specify one or more sort orders, comma delimeted. Options: Album, AlbumArtist, Artist, Budget, CommunityRating, CriticRating, DateCreated, DatePlayed, PlayCount, PremiereDate, ProductionYear, SortName, Random, Revenue, Runtime",
+            "type": "string"
+          },
+          {
+            "in": "query",
+            "name": "ChannelNumber",
+            "description": "Optional filter by exact channel number.",
             "type": "string"
           },
           {
@@ -3127,6 +3151,12 @@
             "in": "query",
             "name": "SortBy",
             "description": "Optional. Specify one or more sort orders, comma delimeted. Options: Album, AlbumArtist, Artist, Budget, CommunityRating, CriticRating, DateCreated, DatePlayed, PlayCount, PremiereDate, ProductionYear, SortName, Random, Revenue, Runtime",
+            "type": "string"
+          },
+          {
+            "in": "query",
+            "name": "ChannelNumber",
+            "description": "Optional filter by exact channel number.",
             "type": "string"
           },
           {
@@ -3894,6 +3924,12 @@
           },
           {
             "in": "query",
+            "name": "ChannelNumber",
+            "description": "Optional filter by exact channel number.",
+            "type": "string"
+          },
+          {
+            "in": "query",
             "name": "IsPlayed",
             "description": "Optional filter by items that are played, or not.",
             "type": "boolean"
@@ -4610,6 +4646,12 @@
           },
           {
             "in": "query",
+            "name": "ChannelNumber",
+            "description": "Optional filter by exact channel number.",
+            "type": "string"
+          },
+          {
+            "in": "query",
             "name": "IsPlayed",
             "description": "Optional filter by items that are played, or not.",
             "type": "boolean"
@@ -5276,6 +5318,12 @@
           },
           {
             "in": "query",
+            "name": "ChannelNumber",
+            "description": "Optional filter by exact channel number.",
+            "type": "string"
+          },
+          {
+            "in": "query",
             "name": "IsPlayed",
             "description": "Optional filter by items that are played, or not.",
             "type": "boolean"
@@ -5938,6 +5986,12 @@
             "in": "query",
             "name": "SortBy",
             "description": "Optional. Specify one or more sort orders, comma delimeted. Options: Album, AlbumArtist, Artist, Budget, CommunityRating, CriticRating, DateCreated, DatePlayed, PlayCount, PremiereDate, ProductionYear, SortName, Random, Revenue, Runtime",
+            "type": "string"
+          },
+          {
+            "in": "query",
+            "name": "ChannelNumber",
+            "description": "Optional filter by exact channel number.",
             "type": "string"
           },
           {
@@ -6650,6 +6704,12 @@
           },
           {
             "in": "query",
+            "name": "ChannelNumber",
+            "description": "Optional filter by exact channel number.",
+            "type": "string"
+          },
+          {
+            "in": "query",
             "name": "IsPlayed",
             "description": "Optional filter by items that are played, or not.",
             "type": "boolean"
@@ -7316,6 +7376,12 @@
           },
           {
             "in": "query",
+            "name": "ChannelNumber",
+            "description": "Optional filter by exact channel number.",
+            "type": "string"
+          },
+          {
+            "in": "query",
             "name": "IsPlayed",
             "description": "Optional filter by items that are played, or not.",
             "type": "boolean"
@@ -7974,6 +8040,12 @@
             "in": "query",
             "name": "SortBy",
             "description": "Optional. Specify one or more sort orders, comma delimeted. Options: Album, AlbumArtist, Artist, Budget, CommunityRating, CriticRating, DateCreated, DatePlayed, PlayCount, PremiereDate, ProductionYear, SortName, Random, Revenue, Runtime",
+            "type": "string"
+          },
+          {
+            "in": "query",
+            "name": "ChannelNumber",
+            "description": "Optional filter by exact channel number.",
             "type": "string"
           },
           {
@@ -8866,6 +8938,12 @@
             "in": "query",
             "name": "SortBy",
             "description": "Optional. Specify one or more sort orders, comma delimeted. Options: Album, AlbumArtist, Artist, Budget, CommunityRating, CriticRating, DateCreated, DatePlayed, PlayCount, PremiereDate, ProductionYear, SortName, Random, Revenue, Runtime",
+            "type": "string"
+          },
+          {
+            "in": "query",
+            "name": "ChannelNumber",
+            "description": "Optional filter by exact channel number.",
             "type": "string"
           },
           {
@@ -9783,6 +9861,12 @@
           },
           {
             "in": "query",
+            "name": "ChannelNumber",
+            "description": "Optional filter by exact channel number.",
+            "type": "string"
+          },
+          {
+            "in": "query",
             "name": "IsPlayed",
             "description": "Optional filter by items that are played, or not.",
             "type": "boolean"
@@ -10449,6 +10533,12 @@
           },
           {
             "in": "query",
+            "name": "ChannelNumber",
+            "description": "Optional filter by exact channel number.",
+            "type": "string"
+          },
+          {
+            "in": "query",
             "name": "IsPlayed",
             "description": "Optional filter by items that are played, or not.",
             "type": "boolean"
@@ -11107,6 +11197,12 @@
             "in": "query",
             "name": "SortBy",
             "description": "Optional. Specify one or more sort orders, comma delimeted. Options: Album, AlbumArtist, Artist, Budget, CommunityRating, CriticRating, DateCreated, DatePlayed, PlayCount, PremiereDate, ProductionYear, SortName, Random, Revenue, Runtime",
+            "type": "string"
+          },
+          {
+            "in": "query",
+            "name": "ChannelNumber",
+            "description": "Optional filter by exact channel number.",
             "type": "string"
           },
           {
@@ -11839,6 +11935,12 @@
           },
           {
             "in": "query",
+            "name": "ChannelNumber",
+            "description": "Optional filter by exact channel number.",
+            "type": "string"
+          },
+          {
+            "in": "query",
             "name": "IsPlayed",
             "description": "Optional filter by items that are played, or not.",
             "type": "boolean"
@@ -12505,6 +12607,12 @@
           },
           {
             "in": "query",
+            "name": "ChannelNumber",
+            "description": "Optional filter by exact channel number.",
+            "type": "string"
+          },
+          {
+            "in": "query",
             "name": "IsPlayed",
             "description": "Optional filter by items that are played, or not.",
             "type": "boolean"
@@ -13167,6 +13275,12 @@
           },
           {
             "in": "query",
+            "name": "ChannelNumber",
+            "description": "Optional filter by exact channel number.",
+            "type": "string"
+          },
+          {
+            "in": "query",
             "name": "IsPlayed",
             "description": "Optional filter by items that are played, or not.",
             "type": "boolean"
@@ -13825,6 +13939,12 @@
             "in": "query",
             "name": "SortBy",
             "description": "Optional. Specify one or more sort orders, comma delimeted. Options: Album, AlbumArtist, Artist, Budget, CommunityRating, CriticRating, DateCreated, DatePlayed, PlayCount, PremiereDate, ProductionYear, SortName, Random, Revenue, Runtime",
+            "type": "string"
+          },
+          {
+            "in": "query",
+            "name": "ChannelNumber",
+            "description": "Optional filter by exact channel number.",
             "type": "string"
           },
           {
@@ -14884,6 +15004,12 @@
           },
           {
             "in": "query",
+            "name": "ChannelNumber",
+            "description": "Optional filter by exact channel number.",
+            "type": "string"
+          },
+          {
+            "in": "query",
             "name": "IsPlayed",
             "description": "Optional filter by items that are played, or not.",
             "type": "boolean"
@@ -15542,6 +15668,12 @@
             "in": "query",
             "name": "SortBy",
             "description": "Optional. Specify one or more sort orders, comma delimeted. Options: Album, AlbumArtist, Artist, Budget, CommunityRating, CriticRating, DateCreated, DatePlayed, PlayCount, PremiereDate, ProductionYear, SortName, Random, Revenue, Runtime",
+            "type": "string"
+          },
+          {
+            "in": "query",
+            "name": "ChannelNumber",
+            "description": "Optional filter by exact channel number.",
             "type": "string"
           },
           {
@@ -16211,6 +16343,12 @@
             "in": "query",
             "name": "SortBy",
             "description": "Optional. Specify one or more sort orders, comma delimeted. Options: Album, AlbumArtist, Artist, Budget, CommunityRating, CriticRating, DateCreated, DatePlayed, PlayCount, PremiereDate, ProductionYear, SortName, Random, Revenue, Runtime",
+            "type": "string"
+          },
+          {
+            "in": "query",
+            "name": "ChannelNumber",
+            "description": "Optional filter by exact channel number.",
             "type": "string"
           },
           {
@@ -17128,6 +17266,53 @@
         "x-RequiredAuthentication": "Requires authentication as user"
       },
       "x-summary": "Gets the corresponding local user from a connect user id"
+    },
+    "/Devices/Premiere": {
+      "get": {
+        "tags": [
+          "DeviceService"
+        ],
+        "summary": "Gets Premiere device counts and matching local device IDs",
+        "description": "Requires authentication as administrator",
+        "operationId": "getDevicesPremiere",
+        "produces": [
+          "application/json",
+          "application/xml"
+        ],
+        "responses": {
+          "200": {
+            "description": "Operation successful. Returning a PremiereDeviceInfo object.",
+            "schema": {
+              "$ref": "#/definitions/Devices.PremiereDeviceInfo"
+            }
+          },
+          "400": {
+            "$ref": "#/responses/400"
+          },
+          "401": {
+            "$ref": "#/responses/401"
+          },
+          "403": {
+            "$ref": "#/responses/403"
+          },
+          "404": {
+            "$ref": "#/responses/404"
+          },
+          "500": {
+            "$ref": "#/responses/500"
+          }
+        },
+        "security": [
+          {
+            "apikeyauth": [ ]
+          },
+          {
+            "embyauth": [ ]
+          }
+        ],
+        "x-RequiredAuthentication": "Requires authentication as administrator"
+      },
+      "x-summary": "Gets Premiere device counts and matching local device IDs"
     },
     "/Devices/Options": {
       "post": {
@@ -19904,6 +20089,12 @@
           },
           {
             "in": "query",
+            "name": "ChannelNumber",
+            "description": "Optional filter by exact channel number.",
+            "type": "string"
+          },
+          {
+            "in": "query",
             "name": "IsPlayed",
             "description": "Optional filter by items that are played, or not.",
             "type": "boolean"
@@ -21331,6 +21522,12 @@
             "in": "query",
             "name": "SortBy",
             "description": "Optional. Specify one or more sort orders, comma delimeted. Options: Album, AlbumArtist, Artist, Budget, CommunityRating, CriticRating, DateCreated, DatePlayed, PlayCount, PremiereDate, ProductionYear, SortName, Random, Revenue, Runtime",
+            "type": "string"
+          },
+          {
+            "in": "query",
+            "name": "ChannelNumber",
+            "description": "Optional filter by exact channel number.",
             "type": "string"
           },
           {
@@ -22927,6 +23124,12 @@
           },
           {
             "in": "query",
+            "name": "ChannelNumber",
+            "description": "Optional filter by exact channel number.",
+            "type": "string"
+          },
+          {
+            "in": "query",
             "name": "IsPlayed",
             "description": "Optional filter by items that are played, or not.",
             "type": "boolean"
@@ -23622,6 +23825,12 @@
           },
           {
             "in": "query",
+            "name": "ChannelNumber",
+            "description": "Optional filter by exact channel number.",
+            "type": "string"
+          },
+          {
+            "in": "query",
             "name": "IsPlayed",
             "description": "Optional filter by items that are played, or not.",
             "type": "boolean"
@@ -24286,6 +24495,12 @@
           },
           {
             "in": "query",
+            "name": "ChannelNumber",
+            "description": "Optional filter by exact channel number.",
+            "type": "string"
+          },
+          {
+            "in": "query",
             "name": "IsPlayed",
             "description": "Optional filter by items that are played, or not.",
             "type": "boolean"
@@ -24944,6 +25159,12 @@
             "in": "query",
             "name": "SortBy",
             "description": "Optional. Specify one or more sort orders, comma delimeted. Options: Album, AlbumArtist, Artist, Budget, CommunityRating, CriticRating, DateCreated, DatePlayed, PlayCount, PremiereDate, ProductionYear, SortName, Random, Revenue, Runtime",
+            "type": "string"
+          },
+          {
+            "in": "query",
+            "name": "ChannelNumber",
+            "description": "Optional filter by exact channel number.",
             "type": "string"
           },
           {
@@ -25631,6 +25852,12 @@
             "in": "query",
             "name": "SortBy",
             "description": "Optional. Specify one or more sort orders, comma delimeted. Options: Album, AlbumArtist, Artist, Budget, CommunityRating, CriticRating, DateCreated, DatePlayed, PlayCount, PremiereDate, ProductionYear, SortName, Random, Revenue, Runtime",
+            "type": "string"
+          },
+          {
+            "in": "query",
+            "name": "ChannelNumber",
+            "description": "Optional filter by exact channel number.",
             "type": "string"
           },
           {
@@ -27008,6 +27235,12 @@
           },
           {
             "in": "query",
+            "name": "ChannelNumber",
+            "description": "Optional filter by exact channel number.",
+            "type": "string"
+          },
+          {
+            "in": "query",
             "name": "IsPlayed",
             "description": "Optional filter by items that are played, or not.",
             "type": "boolean"
@@ -27601,6 +27834,20 @@
           "application/json",
           "application/xml"
         ],
+        "parameters": [
+          {
+            "in": "query",
+            "name": "PartyId",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "in": "query",
+            "name": "FromEnd",
+            "description": "Count StartIndex from the newest message and return the page in chronological order.",
+            "type": "boolean"
+          }
+        ],
         "responses": {
           "200": {
             "description": "Operation successful. Returning a QueryResult<PartyMessage> object.",
@@ -27649,10 +27896,10 @@
           {
             "in": "body",
             "name": "body",
-            "description": "PartyMessage: ",
+            "description": "PostMessage",
             "required": true,
             "schema": {
-              "$ref": "#/definitions/Session.PartyMessage"
+              "$ref": "#/definitions/Session.PostMessage"
             }
           }
         ],
@@ -27696,6 +27943,14 @@
         "summary": "Leaves a party",
         "description": "Requires authentication as user",
         "operationId": "postPartiesLeave",
+        "parameters": [
+          {
+            "in": "query",
+            "name": "PartyId",
+            "required": true,
+            "type": "string"
+          }
+        ],
         "responses": {
           "200": {
             "description": "Operation successful. Empty response."
@@ -28570,6 +28825,12 @@
           },
           {
             "in": "query",
+            "name": "ChannelNumber",
+            "description": "Optional filter by exact channel number.",
+            "type": "string"
+          },
+          {
+            "in": "query",
             "name": "IsPlayed",
             "description": "Optional filter by items that are played, or not.",
             "type": "boolean"
@@ -29221,6 +29482,12 @@
             "in": "query",
             "name": "SortBy",
             "description": "Optional. Specify one or more sort orders, comma delimeted. Options: Album, AlbumArtist, Artist, Budget, CommunityRating, CriticRating, DateCreated, DatePlayed, PlayCount, PremiereDate, ProductionYear, SortName, Random, Revenue, Runtime",
+            "type": "string"
+          },
+          {
+            "in": "query",
+            "name": "ChannelNumber",
+            "description": "Optional filter by exact channel number.",
             "type": "string"
           },
           {
@@ -32227,6 +32494,12 @@
           },
           {
             "in": "query",
+            "name": "ChannelNumber",
+            "description": "Optional filter by exact channel number.",
+            "type": "string"
+          },
+          {
+            "in": "query",
             "name": "IsPlayed",
             "description": "Optional filter by items that are played, or not.",
             "type": "boolean"
@@ -32900,6 +33173,12 @@
           },
           {
             "in": "query",
+            "name": "ChannelNumber",
+            "description": "Optional filter by exact channel number.",
+            "type": "string"
+          },
+          {
+            "in": "query",
             "name": "IsPlayed",
             "description": "Optional filter by items that are played, or not.",
             "type": "boolean"
@@ -33569,6 +33848,12 @@
             "in": "query",
             "name": "SortBy",
             "description": "Optional. Specify one or more sort orders, comma delimeted. Options: Album, AlbumArtist, Artist, Budget, CommunityRating, CriticRating, DateCreated, DatePlayed, PlayCount, PremiereDate, ProductionYear, SortName, Random, Revenue, Runtime",
+            "type": "string"
+          },
+          {
+            "in": "query",
+            "name": "ChannelNumber",
+            "description": "Optional filter by exact channel number.",
             "type": "string"
           },
           {
@@ -36653,6 +36938,12 @@
           },
           {
             "in": "query",
+            "name": "ChannelNumber",
+            "description": "Optional filter by exact channel number.",
+            "type": "string"
+          },
+          {
+            "in": "query",
             "name": "IsPlayed",
             "description": "Optional filter by items that are played, or not.",
             "type": "boolean"
@@ -37310,6 +37601,12 @@
             "in": "query",
             "name": "SortBy",
             "description": "Optional. Specify one or more sort orders, comma delimeted. Options: Album, AlbumArtist, Artist, Budget, CommunityRating, CriticRating, DateCreated, DatePlayed, PlayCount, PremiereDate, ProductionYear, SortName, Random, Revenue, Runtime",
+            "type": "string"
+          },
+          {
+            "in": "query",
+            "name": "ChannelNumber",
+            "description": "Optional filter by exact channel number.",
             "type": "string"
           },
           {
@@ -38535,6 +38832,12 @@
             "in": "query",
             "name": "SortBy",
             "description": "Optional. Specify one or more sort orders, comma delimeted. Options: Album, AlbumArtist, Artist, Budget, CommunityRating, CriticRating, DateCreated, DatePlayed, PlayCount, PremiereDate, ProductionYear, SortName, Random, Revenue, Runtime",
+            "type": "string"
+          },
+          {
+            "in": "query",
+            "name": "ChannelNumber",
+            "description": "Optional filter by exact channel number.",
             "type": "string"
           },
           {
@@ -40366,6 +40669,12 @@
           },
           {
             "in": "query",
+            "name": "ChannelNumber",
+            "description": "Optional filter by exact channel number.",
+            "type": "string"
+          },
+          {
+            "in": "query",
             "name": "IsPlayed",
             "description": "Optional filter by items that are played, or not.",
             "type": "boolean"
@@ -41091,6 +41400,12 @@
             "in": "query",
             "name": "SortBy",
             "description": "Optional. Specify one or more sort orders, comma delimeted. Options: Album, AlbumArtist, Artist, Budget, CommunityRating, CriticRating, DateCreated, DatePlayed, PlayCount, PremiereDate, ProductionYear, SortName, Random, Revenue, Runtime",
+            "type": "string"
+          },
+          {
+            "in": "query",
+            "name": "ChannelNumber",
+            "description": "Optional filter by exact channel number.",
             "type": "string"
           },
           {
@@ -42060,6 +42375,12 @@
           },
           {
             "in": "query",
+            "name": "ChannelNumber",
+            "description": "Optional filter by exact channel number.",
+            "type": "string"
+          },
+          {
+            "in": "query",
             "name": "IsPlayed",
             "description": "Optional filter by items that are played, or not.",
             "type": "boolean"
@@ -42735,6 +43056,12 @@
           },
           {
             "in": "query",
+            "name": "ChannelNumber",
+            "description": "Optional filter by exact channel number.",
+            "type": "string"
+          },
+          {
+            "in": "query",
             "name": "IsPlayed",
             "description": "Optional filter by items that are played, or not.",
             "type": "boolean"
@@ -43406,6 +43733,12 @@
             "in": "query",
             "name": "SortBy",
             "description": "Optional. Specify one or more sort orders, comma delimeted. Options: Album, AlbumArtist, Artist, Budget, CommunityRating, CriticRating, DateCreated, DatePlayed, PlayCount, PremiereDate, ProductionYear, SortName, Random, Revenue, Runtime",
+            "type": "string"
+          },
+          {
+            "in": "query",
+            "name": "ChannelNumber",
+            "description": "Optional filter by exact channel number.",
             "type": "string"
           },
           {
@@ -45064,6 +45397,12 @@
           },
           {
             "in": "query",
+            "name": "ChannelNumber",
+            "description": "Optional filter by exact channel number.",
+            "type": "string"
+          },
+          {
+            "in": "query",
             "name": "IsPlayed",
             "description": "Optional filter by items that are played, or not.",
             "type": "boolean"
@@ -45729,6 +46068,12 @@
             "in": "query",
             "name": "SortBy",
             "description": "Optional. Specify one or more sort orders, comma delimeted. Options: Album, AlbumArtist, Artist, Budget, CommunityRating, CriticRating, DateCreated, DatePlayed, PlayCount, PremiereDate, ProductionYear, SortName, Random, Revenue, Runtime",
+            "type": "string"
+          },
+          {
+            "in": "query",
+            "name": "ChannelNumber",
+            "description": "Optional filter by exact channel number.",
             "type": "string"
           },
           {
@@ -46778,6 +47123,12 @@
             "in": "query",
             "name": "SortBy",
             "description": "Optional. Specify one or more sort orders, comma delimeted. Options: Album, AlbumArtist, Artist, Budget, CommunityRating, CriticRating, DateCreated, DatePlayed, PlayCount, PremiereDate, ProductionYear, SortName, Random, Revenue, Runtime",
+            "type": "string"
+          },
+          {
+            "in": "query",
+            "name": "ChannelNumber",
+            "description": "Optional filter by exact channel number.",
             "type": "string"
           },
           {
@@ -48095,6 +48446,12 @@
           },
           {
             "in": "query",
+            "name": "ChannelNumber",
+            "description": "Optional filter by exact channel number.",
+            "type": "string"
+          },
+          {
+            "in": "query",
             "name": "IsPlayed",
             "description": "Optional filter by items that are played, or not.",
             "type": "boolean"
@@ -48763,6 +49120,12 @@
             "in": "path",
             "name": "Name",
             "required": true,
+            "type": "string"
+          },
+          {
+            "in": "query",
+            "name": "ChannelNumber",
+            "description": "Optional filter by exact channel number.",
             "type": "string"
           },
           {
@@ -50063,6 +50426,12 @@
             "in": "query",
             "name": "SortBy",
             "description": "Optional. Specify one or more sort orders, comma delimeted. Options: Album, AlbumArtist, Artist, Budget, CommunityRating, CriticRating, DateCreated, DatePlayed, PlayCount, PremiereDate, ProductionYear, SortName, Random, Revenue, Runtime",
+            "type": "string"
+          },
+          {
+            "in": "query",
+            "name": "ChannelNumber",
+            "description": "Optional filter by exact channel number.",
             "type": "string"
           },
           {
@@ -51679,6 +52048,12 @@
           },
           {
             "in": "query",
+            "name": "ChannelNumber",
+            "description": "Optional filter by exact channel number.",
+            "type": "string"
+          },
+          {
+            "in": "query",
             "name": "IsPlayed",
             "description": "Optional filter by items that are played, or not.",
             "type": "boolean"
@@ -52357,6 +52732,12 @@
           },
           {
             "in": "query",
+            "name": "ChannelNumber",
+            "description": "Optional filter by exact channel number.",
+            "type": "string"
+          },
+          {
+            "in": "query",
             "name": "IsPlayed",
             "description": "Optional filter by items that are played, or not.",
             "type": "boolean"
@@ -53023,6 +53404,12 @@
             "in": "query",
             "name": "SortBy",
             "description": "Optional. Specify one or more sort orders, comma delimeted. Options: Album, AlbumArtist, Artist, Budget, CommunityRating, CriticRating, DateCreated, DatePlayed, PlayCount, PremiereDate, ProductionYear, SortName, Random, Revenue, Runtime",
+            "type": "string"
+          },
+          {
+            "in": "query",
+            "name": "ChannelNumber",
+            "description": "Optional filter by exact channel number.",
             "type": "string"
           },
           {
@@ -53696,6 +54083,12 @@
             "in": "query",
             "name": "SortBy",
             "description": "Optional. Specify one or more sort orders, comma delimeted. Options: Album, AlbumArtist, Artist, Budget, CommunityRating, CriticRating, DateCreated, DatePlayed, PlayCount, PremiereDate, ProductionYear, SortName, Random, Revenue, Runtime",
+            "type": "string"
+          },
+          {
+            "in": "query",
+            "name": "ChannelNumber",
+            "description": "Optional filter by exact channel number.",
             "type": "string"
           },
           {
@@ -55254,6 +55647,12 @@
           },
           {
             "in": "query",
+            "name": "ChannelNumber",
+            "description": "Optional filter by exact channel number.",
+            "type": "string"
+          },
+          {
+            "in": "query",
             "name": "IsPlayed",
             "description": "Optional filter by items that are played, or not.",
             "type": "boolean"
@@ -55916,6 +56315,12 @@
             "in": "query",
             "name": "SortBy",
             "description": "Optional. Specify one or more sort orders, comma delimeted. Options: Album, AlbumArtist, Artist, Budget, CommunityRating, CriticRating, DateCreated, DatePlayed, PlayCount, PremiereDate, ProductionYear, SortName, Random, Revenue, Runtime",
+            "type": "string"
+          },
+          {
+            "in": "query",
+            "name": "ChannelNumber",
+            "description": "Optional filter by exact channel number.",
             "type": "string"
           },
           {
@@ -57172,6 +57577,12 @@
             "in": "query",
             "name": "SortBy",
             "description": "Optional. Specify one or more sort orders, comma delimeted. Options: Album, AlbumArtist, Artist, Budget, CommunityRating, CriticRating, DateCreated, DatePlayed, PlayCount, PremiereDate, ProductionYear, SortName, Random, Revenue, Runtime",
+            "type": "string"
+          },
+          {
+            "in": "query",
+            "name": "ChannelNumber",
+            "description": "Optional filter by exact channel number.",
             "type": "string"
           },
           {
@@ -65349,6 +65760,12 @@
           },
           {
             "in": "query",
+            "name": "ChannelNumber",
+            "description": "Optional filter by exact channel number.",
+            "type": "string"
+          },
+          {
+            "in": "query",
             "name": "IsPlayed",
             "description": "Optional filter by items that are played, or not.",
             "type": "boolean"
@@ -70794,6 +71211,12 @@
           },
           {
             "in": "query",
+            "name": "ChannelNumber",
+            "description": "Optional filter by exact channel number.",
+            "type": "string"
+          },
+          {
+            "in": "query",
             "name": "IsPlayed",
             "description": "Optional filter by items that are played, or not.",
             "type": "boolean"
@@ -75546,6 +75969,10 @@
           "format": "int64",
           "type": "integer"
         },
+        "IsAppUnlocked": {
+          "description": "True while a session on this device has a verified store playback unlock.",
+          "type": "boolean"
+        },
         "ReportedDeviceId": {
           "type": "string"
         },
@@ -75811,6 +76238,9 @@
     "Session.PartyInfoResult": {
       "type": "object",
       "properties": {
+        "SessionId": {
+          "type": "string"
+        },
         "PartyInfo": {
           "$ref": "#/definitions/Session.PartyInfo"
         }
@@ -76407,6 +76837,10 @@
     "Session.PartyMessage": {
       "type": "object",
       "properties": {
+        "Id": {
+          "format": "int64",
+          "type": "integer"
+        },
         "DateTime": {
           "format": "date-time",
           "type": "string"
@@ -77232,6 +77666,32 @@
       },
       "x-internal-ref-name": "Emby.Server.Connect.ConnectAuthenticationExchangeResult"
     },
+    "Devices.PremiereDeviceInfo": {
+      "type": "object",
+      "properties": {
+        "TotalCount": {
+          "format": "int32",
+          "type": "integer"
+        },
+        "UnmatchedCount": {
+          "format": "int32",
+          "type": "integer"
+        },
+        "DeviceIds": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "UnlockedDeviceIds": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "x-internal-ref-name": "Emby.Api.Devices.PremiereDeviceInfo"
+    },
     "Devices.DeviceOptions": {
       "type": "object",
       "properties": {
@@ -77585,6 +78045,13 @@
     "TranscodingProfile": {
       "type": "object",
       "properties": {
+        "ApplyConditions": {
+          "description": "All conditions must match the source for this profile to be considered.",
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/ProfileCondition"
+          }
+        },
         "Container": {
           "type": "string"
         },
@@ -77653,40 +78120,6 @@
       },
       "x-internal-ref-name": "MediaBrowser.Model.Dlna.TranscodingProfile"
     },
-    "TranscodeSeekInfo": {
-      "enum": [
-        "Auto",
-        "Bytes"
-      ],
-      "type": "string",
-      "x-internal-ref-name": "MediaBrowser.Model.Dlna.TranscodeSeekInfo"
-    },
-    "EncodingContext": {
-      "enum": [
-        "Streaming",
-        "Static"
-      ],
-      "type": "string",
-      "x-internal-ref-name": "MediaBrowser.Model.Dlna.EncodingContext"
-    },
-    "ContainerProfile": {
-      "type": "object",
-      "properties": {
-        "Type": {
-          "$ref": "#/definitions/DlnaProfileType"
-        },
-        "Conditions": {
-          "type": "array",
-          "items": {
-            "$ref": "#/definitions/ProfileCondition"
-          }
-        },
-        "Container": {
-          "type": "string"
-        }
-      },
-      "x-internal-ref-name": "MediaBrowser.Model.Dlna.ContainerProfile"
-    },
     "ProfileCondition": {
       "type": "object",
       "properties": {
@@ -77745,10 +78178,46 @@
         "VideoRotation",
         "IsExternalAudio",
         "ExtendedVideoType",
-        "ExtendedVideoSubType"
+        "ExtendedVideoSubType",
+        "IsLiveStream",
+        "Container"
       ],
       "type": "string",
       "x-internal-ref-name": "MediaBrowser.Model.Dlna.ProfileConditionValue"
+    },
+    "TranscodeSeekInfo": {
+      "enum": [
+        "Auto",
+        "Bytes"
+      ],
+      "type": "string",
+      "x-internal-ref-name": "MediaBrowser.Model.Dlna.TranscodeSeekInfo"
+    },
+    "EncodingContext": {
+      "enum": [
+        "Streaming",
+        "Static"
+      ],
+      "type": "string",
+      "x-internal-ref-name": "MediaBrowser.Model.Dlna.EncodingContext"
+    },
+    "ContainerProfile": {
+      "type": "object",
+      "properties": {
+        "Type": {
+          "$ref": "#/definitions/DlnaProfileType"
+        },
+        "Conditions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/ProfileCondition"
+          }
+        },
+        "Container": {
+          "type": "string"
+        }
+      },
+      "x-internal-ref-name": "MediaBrowser.Model.Dlna.ContainerProfile"
     },
     "CodecProfile": {
       "type": "object",
@@ -82028,7 +82497,7 @@
           "type": "boolean"
         },
         "GroupItemsInto": {
-          "$ref": "#/definitions/Library.ItemLinkType"
+          "$ref": "#/definitions/Entities.ItemGroupingType"
         },
         "IsStandaloneSpecial": {
           "type": "boolean"
@@ -82090,7 +82559,7 @@
       "type": "string",
       "x-internal-ref-name": "MediaBrowser.Model.LiveTv.KeywordType"
     },
-    "Library.ItemLinkType": {
+    "Entities.ItemGroupingType": {
       "enum": [
         "Artists",
         "AlbumArtists",
@@ -82102,10 +82571,11 @@
         "Albums",
         "CollectionFolders",
         "LiveTVSeries",
-        "GameSystems"
+        "GameSystems",
+        "People"
       ],
       "type": "string",
-      "x-internal-ref-name": "MediaBrowser.Controller.Library.ItemLinkType"
+      "x-internal-ref-name": "MediaBrowser.Controller.Entities.ItemGroupingType"
     },
     "LiveTv.RecordingStatus": {
       "enum": [
@@ -82774,6 +83244,18 @@
           "type": "integer"
         }
       }
+    },
+    "Session.PostMessage": {
+      "type": "object",
+      "properties": {
+        "PartyId": {
+          "type": "string"
+        },
+        "Message": {
+          "type": "string"
+        }
+      },
+      "x-internal-ref-name": "Emby.Api.Session.PostMessage"
     },
     "PlaybackStartInfo": {
       "description": "Class PlaybackStartInfo.\r\n",
@@ -83637,6 +84119,11 @@
         },
         "SimultaneousStreamLimit": {
           "format": "int32",
+          "type": "integer"
+        },
+        "PartyMessageRetentionLimit": {
+          "format": "int32",
+          "description": "Maximum chat messages stored per party. Values below 10 are treated as 10.",
           "type": "integer"
         },
         "DatabaseCacheSizeMB": {
@@ -86171,6 +86658,9 @@
         "AppId": {
           "type": "string"
         },
+        "AppUnlock": {
+          "$ref": "#/definitions/Serialization.JsonString"
+        },
         "AttestationProvider": {
           "type": "string"
         },
@@ -86179,6 +86669,16 @@
         }
       },
       "x-internal-ref-name": "MediaBrowser.Model.Session.ClientCapabilities"
+    },
+    "Serialization.JsonString": {
+      "description": "Class holding a string that will be transparently parsed or emitted when serialising from or to JSON.\r\n",
+      "type": "object",
+      "properties": {
+        "Json": {
+          "type": "string"
+        }
+      },
+      "x-internal-ref-name": "MediaBrowser.Model.Serialization.JsonString"
     },
     "Security.AttestationReply": {
       "type": "object",
@@ -86908,6 +87408,9 @@
       "type": "object",
       "properties": {
         "Id": {
+          "type": "string"
+        },
+        "OriginalPath": {
           "type": "string"
         },
         "PathInfo": {

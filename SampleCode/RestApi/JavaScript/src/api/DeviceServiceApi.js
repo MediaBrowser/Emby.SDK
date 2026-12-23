@@ -13,12 +13,13 @@ import ApiClient from "../ApiClient";
 import DevicesContentUploadHistory from '../model/DevicesContentUploadHistory';
 import DevicesDeviceInfo from '../model/DevicesDeviceInfo';
 import DevicesDeviceOptions from '../model/DevicesDeviceOptions';
+import DevicesPremiereDeviceInfo from '../model/DevicesPremiereDeviceInfo';
 import QueryResultDevicesDeviceInfo from '../model/QueryResultDevicesDeviceInfo';
 
 /**
 * DeviceService service.
 * @module api/DeviceServiceApi
-* @version 4.11.0.27
+* @version 4.11.0.28
 */
 export default class DeviceServiceApi {
 
@@ -246,6 +247,48 @@ export default class DeviceServiceApi {
      */
     getDevicesOptions() {
       return this.getDevicesOptionsWithHttpInfo()
+        .then(function(response_and_data) {
+          return response_and_data.data;
+        });
+    }
+
+
+    /**
+     * Gets Premiere device counts and matching local device IDs
+     * Requires authentication as administrator
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/DevicesPremiereDeviceInfo} and HTTP response
+     */
+    getDevicesPremiereWithHttpInfo() {
+      let postBody = null;
+
+      let pathParams = {
+      };
+      let queryParams = {
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = ['apikeyauth', 'embyauth'];
+      let contentTypes = [];
+      let accepts = ['application/json', 'application/xml'];
+      let returnType = DevicesPremiereDeviceInfo;
+
+      return this.apiClient.callApi(
+        '/Devices/Premiere', 'GET',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType
+      );
+    }
+
+    /**
+     * Gets Premiere device counts and matching local device IDs
+     * Requires authentication as administrator
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link module:model/DevicesPremiereDeviceInfo}
+     */
+    getDevicesPremiere() {
+      return this.getDevicesPremiereWithHttpInfo()
         .then(function(response_and_data) {
           return response_and_data.data;
         });

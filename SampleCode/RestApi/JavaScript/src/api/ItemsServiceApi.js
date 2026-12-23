@@ -15,7 +15,7 @@ import QueryResultBaseItemDto from '../model/QueryResultBaseItemDto';
 /**
 * ItemsService service.
 * @module api/ItemsServiceApi
-* @version 4.11.0.27
+* @version 4.11.0.28
 */
 export default class ItemsServiceApi {
 
@@ -104,6 +104,7 @@ export default class ItemsServiceApi {
         'MediaTypes': opts['MediaTypes'],
         'ImageTypes': opts['ImageTypes'],
         'SortBy': opts['SortBy'],
+        'ChannelNumber': opts['ChannelNumber'],
         'IsPlayed': opts['IsPlayed'],
         'Genres': opts['Genres'],
         'OfficialRatings': opts['OfficialRatings'],
@@ -249,6 +250,7 @@ export default class ItemsServiceApi {
         'MediaTypes': opts['MediaTypes'],
         'ImageTypes': opts['ImageTypes'],
         'SortBy': opts['SortBy'],
+        'ChannelNumber': opts['ChannelNumber'],
         'IsPlayed': opts['IsPlayed'],
         'Genres': opts['Genres'],
         'OfficialRatings': opts['OfficialRatings'],
@@ -393,6 +395,7 @@ export default class ItemsServiceApi {
         'MediaTypes': opts['MediaTypes'],
         'ImageTypes': opts['ImageTypes'],
         'SortBy': opts['SortBy'],
+        'ChannelNumber': opts['ChannelNumber'],
         'IsPlayed': opts['IsPlayed'],
         'Genres': opts['Genres'],
         'OfficialRatings': opts['OfficialRatings'],

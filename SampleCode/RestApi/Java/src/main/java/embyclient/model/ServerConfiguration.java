@@ -161,6 +161,9 @@ public class ServerConfiguration {
   @SerializedName("SimultaneousStreamLimit")
   private Integer simultaneousStreamLimit = null;
 
+  @SerializedName("PartyMessageRetentionLimit")
+  private Integer partyMessageRetentionLimit = null;
+
   @SerializedName("DatabaseCacheSizeMB")
   private Integer databaseCacheSizeMB = null;
 
@@ -1094,6 +1097,24 @@ public class ServerConfiguration {
     this.simultaneousStreamLimit = simultaneousStreamLimit;
   }
 
+  public ServerConfiguration partyMessageRetentionLimit(Integer partyMessageRetentionLimit) {
+    this.partyMessageRetentionLimit = partyMessageRetentionLimit;
+    return this;
+  }
+
+   /**
+   * Maximum chat messages stored per party. Values below 10 are treated as 10.
+   * @return partyMessageRetentionLimit
+  **/
+  @Schema(description = "Maximum chat messages stored per party. Values below 10 are treated as 10.")
+  public Integer getPartyMessageRetentionLimit() {
+    return partyMessageRetentionLimit;
+  }
+
+  public void setPartyMessageRetentionLimit(Integer partyMessageRetentionLimit) {
+    this.partyMessageRetentionLimit = partyMessageRetentionLimit;
+  }
+
   public ServerConfiguration databaseCacheSizeMB(Integer databaseCacheSizeMB) {
     this.databaseCacheSizeMB = databaseCacheSizeMB;
     return this;
@@ -1599,6 +1620,7 @@ public class ServerConfiguration {
         Objects.equals(this.enableOriginalTrackTitles, serverConfiguration.enableOriginalTrackTitles) &&
         Objects.equals(this.vacuumDatabaseOnStartup, serverConfiguration.vacuumDatabaseOnStartup) &&
         Objects.equals(this.simultaneousStreamLimit, serverConfiguration.simultaneousStreamLimit) &&
+        Objects.equals(this.partyMessageRetentionLimit, serverConfiguration.partyMessageRetentionLimit) &&
         Objects.equals(this.databaseCacheSizeMB, serverConfiguration.databaseCacheSizeMB) &&
         Objects.equals(this.enableSqLiteMmio, serverConfiguration.enableSqLiteMmio) &&
         Objects.equals(this.enablePeopleLetterSubFolders, serverConfiguration.enablePeopleLetterSubFolders) &&
@@ -1628,7 +1650,7 @@ public class ServerConfiguration {
 
   @Override
   public int hashCode() {
-    return Objects.hash(enableUPnP, publicPort, publicHttpsPort, httpServerPortNumber, httpsPortNumber, enableHttps, certificatePath, certificatePassword, bannerText, isPortAuthorized, autoRunWebApp, enableRemoteAccess, validateImageTags, logAllQueryTimes, disableOutgoingIPv6, enableCaseSensitiveItemIds, metadataPath, metadataNetworkPath, preferredMetadataLanguage, metadataCountryCode, sortRemoveWords, libraryMonitorDelaySeconds, enableDashboardResponseCaching, dashboardSourcePath, imageSavingConvention, enableAutomaticRestart, serverName, preferredDetectedRemoteAddressFamily, wanDdns, uiCulture, remoteClientBitrateLimit, localNetworkSubnets, localNetworkAddresses, enableExternalContentInSuggestions, requireHttps, isBehindProxy, remoteIPFilter, isRemoteIPFilterBlacklist, imageExtractionTimeoutMs, pathSubstitutions, uninstalledPlugins, collapseVideoFolders, enableOriginalTrackTitles, vacuumDatabaseOnStartup, simultaneousStreamLimit, databaseCacheSizeMB, enableSqLiteMmio, enablePeopleLetterSubFolders, optimizeDatabaseOnShutdown, databaseAnalysisLimit, maxLibraryDatabaseConnections, maxAuthDbConnections, maxOtherDbConnections, disableAsyncIO, migratedToUserItemShares8, migratedLibraryOptionsToDb, migratedSeriesDisplayOrder, enableSavedMetadataForPeople, tvChannelsRefreshed, proxyHeaderMode, isInMaintenanceMode, maintenanceModeMessage, keepLiveStreamFiles, enableDebugLevelLogging, revertDebugLogging, enableAutoUpdate, logFileRetentionDays, runAtStartup, isStartupWizardCompleted, cachePath);
+    return Objects.hash(enableUPnP, publicPort, publicHttpsPort, httpServerPortNumber, httpsPortNumber, enableHttps, certificatePath, certificatePassword, bannerText, isPortAuthorized, autoRunWebApp, enableRemoteAccess, validateImageTags, logAllQueryTimes, disableOutgoingIPv6, enableCaseSensitiveItemIds, metadataPath, metadataNetworkPath, preferredMetadataLanguage, metadataCountryCode, sortRemoveWords, libraryMonitorDelaySeconds, enableDashboardResponseCaching, dashboardSourcePath, imageSavingConvention, enableAutomaticRestart, serverName, preferredDetectedRemoteAddressFamily, wanDdns, uiCulture, remoteClientBitrateLimit, localNetworkSubnets, localNetworkAddresses, enableExternalContentInSuggestions, requireHttps, isBehindProxy, remoteIPFilter, isRemoteIPFilterBlacklist, imageExtractionTimeoutMs, pathSubstitutions, uninstalledPlugins, collapseVideoFolders, enableOriginalTrackTitles, vacuumDatabaseOnStartup, simultaneousStreamLimit, partyMessageRetentionLimit, databaseCacheSizeMB, enableSqLiteMmio, enablePeopleLetterSubFolders, optimizeDatabaseOnShutdown, databaseAnalysisLimit, maxLibraryDatabaseConnections, maxAuthDbConnections, maxOtherDbConnections, disableAsyncIO, migratedToUserItemShares8, migratedLibraryOptionsToDb, migratedSeriesDisplayOrder, enableSavedMetadataForPeople, tvChannelsRefreshed, proxyHeaderMode, isInMaintenanceMode, maintenanceModeMessage, keepLiveStreamFiles, enableDebugLevelLogging, revertDebugLogging, enableAutoUpdate, logFileRetentionDays, runAtStartup, isStartupWizardCompleted, cachePath);
   }
 
 
@@ -1682,6 +1704,7 @@ public class ServerConfiguration {
     sb.append("    enableOriginalTrackTitles: ").append(toIndentedString(enableOriginalTrackTitles)).append("\n");
     sb.append("    vacuumDatabaseOnStartup: ").append(toIndentedString(vacuumDatabaseOnStartup)).append("\n");
     sb.append("    simultaneousStreamLimit: ").append(toIndentedString(simultaneousStreamLimit)).append("\n");
+    sb.append("    partyMessageRetentionLimit: ").append(toIndentedString(partyMessageRetentionLimit)).append("\n");
     sb.append("    databaseCacheSizeMB: ").append(toIndentedString(databaseCacheSizeMB)).append("\n");
     sb.append("    enableSqLiteMmio: ").append(toIndentedString(enableSqLiteMmio)).append("\n");
     sb.append("    enablePeopleLetterSubFolders: ").append(toIndentedString(enablePeopleLetterSubFolders)).append("\n");

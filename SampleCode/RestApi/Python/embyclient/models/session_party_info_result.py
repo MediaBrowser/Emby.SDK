@@ -22,19 +22,45 @@ class SessionPartyInfoResult(object):
                             and the value is json key in definition.
     """
     swagger_types = {
+        'session_id': 'str',
         'party_info': 'SessionPartyInfo'
     }
 
     attribute_map = {
+        'session_id': 'SessionId',
         'party_info': 'PartyInfo'
     }
 
-    def __init__(self, party_info=None):  # noqa: E501
+    def __init__(self, session_id=None, party_info=None):  # noqa: E501
         """SessionPartyInfoResult - a model defined in Swagger"""  # noqa: E501
+        self._session_id = None
         self._party_info = None
         self.discriminator = None
+        if session_id is not None:
+            self.session_id = session_id
         if party_info is not None:
             self.party_info = party_info
+
+    @property
+    def session_id(self):
+        """Gets the session_id of this SessionPartyInfoResult.  # noqa: E501
+
+
+        :return: The session_id of this SessionPartyInfoResult.  # noqa: E501
+        :rtype: str
+        """
+        return self._session_id
+
+    @session_id.setter
+    def session_id(self, session_id):
+        """Sets the session_id of this SessionPartyInfoResult.
+
+
+        :param session_id: The session_id of this SessionPartyInfoResult.  # noqa: E501
+        :type: str
+        """
+
+        self._session_id = session_id
 
     @property
     def party_info(self):

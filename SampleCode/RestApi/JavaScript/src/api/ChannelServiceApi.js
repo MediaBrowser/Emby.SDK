@@ -15,7 +15,7 @@ import QueryResultBaseItemDto from '../model/QueryResultBaseItemDto';
 /**
 * ChannelService service.
 * @module api/ChannelServiceApi
-* @version 4.11.0.27
+* @version 4.11.0.28
 */
 export default class ChannelServiceApi {
 
@@ -104,6 +104,7 @@ export default class ChannelServiceApi {
         'MediaTypes': opts['MediaTypes'],
         'ImageTypes': opts['ImageTypes'],
         'SortBy': opts['SortBy'],
+        'ChannelNumber': opts['ChannelNumber'],
         'IsPlayed': opts['IsPlayed'],
         'Genres': opts['Genres'],
         'OfficialRatings': opts['OfficialRatings'],

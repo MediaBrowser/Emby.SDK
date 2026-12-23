@@ -81,6 +81,12 @@ namespace Emby.ApiClient.Model
         public string AppId { get; set; }
 
         /// <summary>
+        /// Gets or Sets AppUnlock
+        /// </summary>
+        /// <value>The AppUnlock.</value>
+        public SerializationJsonString AppUnlock { get; set; }
+
+        /// <summary>
         /// Gets or Sets AttestationProvider
         /// </summary>
         /// <value>The AttestationProvider.</value>
@@ -109,6 +115,7 @@ namespace Emby.ApiClient.Model
             sb.Append("  DeviceProfile: ").Append(DeviceProfile).Append("\n");
             sb.Append("  IconUrl: ").Append(IconUrl).Append("\n");
             sb.Append("  AppId: ").Append(AppId).Append("\n");
+            sb.Append("  AppUnlock: ").Append(AppUnlock).Append("\n");
             sb.Append("  AttestationProvider: ").Append(AttestationProvider).Append("\n");
             sb.Append("  AttestationReply: ").Append(AttestationReply).Append("\n");
             sb.Append("}\n");
@@ -184,6 +191,11 @@ namespace Emby.ApiClient.Model
                     this.AppId.Equals(input.AppId))
                 ) && 
                 (
+                    this.AppUnlock == input.AppUnlock ||
+                    (this.AppUnlock != null &&
+                    this.AppUnlock.Equals(input.AppUnlock))
+                ) && 
+                (
                     this.AttestationProvider == input.AttestationProvider ||
                     (this.AttestationProvider != null &&
                     this.AttestationProvider.Equals(input.AttestationProvider))
@@ -222,6 +234,8 @@ namespace Emby.ApiClient.Model
                     hashCode = hashCode * 59 + this.IconUrl.GetHashCode();
                 if (this.AppId != null)
                     hashCode = hashCode * 59 + this.AppId.GetHashCode();
+                if (this.AppUnlock != null)
+                    hashCode = hashCode * 59 + this.AppUnlock.GetHashCode();
                 if (this.AttestationProvider != null)
                     hashCode = hashCode * 59 + this.AttestationProvider.GetHashCode();
                 if (this.AttestationReply != null)

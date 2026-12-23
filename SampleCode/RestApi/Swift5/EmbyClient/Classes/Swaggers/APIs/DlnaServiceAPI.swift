@@ -95,6 +95,17 @@ open class DlnaServiceAPI {
     "MaxWidth" : 7,
     "EstimateContentLength" : true,
     "AllowInterlacedVideoStreamCopy" : true,
+    "ApplyConditions" : [ {
+      "Condition" : "Equals",
+      "IsRequired" : true,
+      "Value" : "Value",
+      "Property" : "AudioChannels"
+    }, {
+      "Condition" : "Equals",
+      "IsRequired" : true,
+      "Value" : "Value",
+      "Property" : "AudioChannels"
+    } ],
     "SegmentLength" : 2,
     "ManifestSubtitles" : "ManifestSubtitles",
     "TranscodeSeekInfo" : "Auto",
@@ -115,6 +126,17 @@ open class DlnaServiceAPI {
     "MaxWidth" : 7,
     "EstimateContentLength" : true,
     "AllowInterlacedVideoStreamCopy" : true,
+    "ApplyConditions" : [ {
+      "Condition" : "Equals",
+      "IsRequired" : true,
+      "Value" : "Value",
+      "Property" : "AudioChannels"
+    }, {
+      "Condition" : "Equals",
+      "IsRequired" : true,
+      "Value" : "Value",
+      "Property" : "AudioChannels"
+    } ],
     "SegmentLength" : 2,
     "ManifestSubtitles" : "ManifestSubtitles",
     "TranscodeSeekInfo" : "Auto",
@@ -230,30 +252,10 @@ open class DlnaServiceAPI {
   } ],
   "ContainerProfiles" : [ {
     "Container" : "Container",
-    "Conditions" : [ {
-      "Condition" : "Equals",
-      "IsRequired" : true,
-      "Value" : "Value",
-      "Property" : "AudioChannels"
-    }, {
-      "Condition" : "Equals",
-      "IsRequired" : true,
-      "Value" : "Value",
-      "Property" : "AudioChannels"
-    } ]
+    "Conditions" : [ null, null ]
   }, {
     "Container" : "Container",
-    "Conditions" : [ {
-      "Condition" : "Equals",
-      "IsRequired" : true,
-      "Value" : "Value",
-      "Property" : "AudioChannels"
-    }, {
-      "Condition" : "Equals",
-      "IsRequired" : true,
-      "Value" : "Value",
-      "Property" : "AudioChannels"
-    } ]
+    "Conditions" : [ null, null ]
   } ],
   "Id" : "Id",
   "ProtocolInfoDetection" : {
@@ -279,6 +281,17 @@ open class DlnaServiceAPI {
     "MaxWidth" : 7,
     "EstimateContentLength" : true,
     "AllowInterlacedVideoStreamCopy" : true,
+    "ApplyConditions" : [ {
+      "Condition" : "Equals",
+      "IsRequired" : true,
+      "Value" : "Value",
+      "Property" : "AudioChannels"
+    }, {
+      "Condition" : "Equals",
+      "IsRequired" : true,
+      "Value" : "Value",
+      "Property" : "AudioChannels"
+    } ],
     "SegmentLength" : 2,
     "ManifestSubtitles" : "ManifestSubtitles",
     "TranscodeSeekInfo" : "Auto",
@@ -299,6 +312,17 @@ open class DlnaServiceAPI {
     "MaxWidth" : 7,
     "EstimateContentLength" : true,
     "AllowInterlacedVideoStreamCopy" : true,
+    "ApplyConditions" : [ {
+      "Condition" : "Equals",
+      "IsRequired" : true,
+      "Value" : "Value",
+      "Property" : "AudioChannels"
+    }, {
+      "Condition" : "Equals",
+      "IsRequired" : true,
+      "Value" : "Value",
+      "Property" : "AudioChannels"
+    } ],
     "SegmentLength" : 2,
     "ManifestSubtitles" : "ManifestSubtitles",
     "TranscodeSeekInfo" : "Auto",
@@ -414,30 +438,10 @@ open class DlnaServiceAPI {
   } ],
   "ContainerProfiles" : [ {
     "Container" : "Container",
-    "Conditions" : [ {
-      "Condition" : "Equals",
-      "IsRequired" : true,
-      "Value" : "Value",
-      "Property" : "AudioChannels"
-    }, {
-      "Condition" : "Equals",
-      "IsRequired" : true,
-      "Value" : "Value",
-      "Property" : "AudioChannels"
-    } ]
+    "Conditions" : [ null, null ]
   }, {
     "Container" : "Container",
-    "Conditions" : [ {
-      "Condition" : "Equals",
-      "IsRequired" : true,
-      "Value" : "Value",
-      "Property" : "AudioChannels"
-    }, {
-      "Condition" : "Equals",
-      "IsRequired" : true,
-      "Value" : "Value",
-      "Property" : "AudioChannels"
-    } ]
+    "Conditions" : [ null, null ]
   } ],
   "Id" : "Id",
   "ProtocolInfoDetection" : {
@@ -501,6 +505,17 @@ open class DlnaServiceAPI {
     "MaxWidth" : 7,
     "EstimateContentLength" : true,
     "AllowInterlacedVideoStreamCopy" : true,
+    "ApplyConditions" : [ {
+      "Condition" : "Equals",
+      "IsRequired" : true,
+      "Value" : "Value",
+      "Property" : "AudioChannels"
+    }, {
+      "Condition" : "Equals",
+      "IsRequired" : true,
+      "Value" : "Value",
+      "Property" : "AudioChannels"
+    } ],
     "SegmentLength" : 2,
     "ManifestSubtitles" : "ManifestSubtitles",
     "TranscodeSeekInfo" : "Auto",
@@ -521,6 +536,17 @@ open class DlnaServiceAPI {
     "MaxWidth" : 7,
     "EstimateContentLength" : true,
     "AllowInterlacedVideoStreamCopy" : true,
+    "ApplyConditions" : [ {
+      "Condition" : "Equals",
+      "IsRequired" : true,
+      "Value" : "Value",
+      "Property" : "AudioChannels"
+    }, {
+      "Condition" : "Equals",
+      "IsRequired" : true,
+      "Value" : "Value",
+      "Property" : "AudioChannels"
+    } ],
     "SegmentLength" : 2,
     "ManifestSubtitles" : "ManifestSubtitles",
     "TranscodeSeekInfo" : "Auto",
@@ -636,30 +662,10 @@ open class DlnaServiceAPI {
   } ],
   "ContainerProfiles" : [ {
     "Container" : "Container",
-    "Conditions" : [ {
-      "Condition" : "Equals",
-      "IsRequired" : true,
-      "Value" : "Value",
-      "Property" : "AudioChannels"
-    }, {
-      "Condition" : "Equals",
-      "IsRequired" : true,
-      "Value" : "Value",
-      "Property" : "AudioChannels"
-    } ]
+    "Conditions" : [ null, null ]
   }, {
     "Container" : "Container",
-    "Conditions" : [ {
-      "Condition" : "Equals",
-      "IsRequired" : true,
-      "Value" : "Value",
-      "Property" : "AudioChannels"
-    }, {
-      "Condition" : "Equals",
-      "IsRequired" : true,
-      "Value" : "Value",
-      "Property" : "AudioChannels"
-    } ]
+    "Conditions" : [ null, null ]
   } ],
   "Id" : "Id",
   "ProtocolInfoDetection" : {
@@ -726,6 +732,17 @@ open class DlnaServiceAPI {
     "MaxWidth" : 7,
     "EstimateContentLength" : true,
     "AllowInterlacedVideoStreamCopy" : true,
+    "ApplyConditions" : [ {
+      "Condition" : "Equals",
+      "IsRequired" : true,
+      "Value" : "Value",
+      "Property" : "AudioChannels"
+    }, {
+      "Condition" : "Equals",
+      "IsRequired" : true,
+      "Value" : "Value",
+      "Property" : "AudioChannels"
+    } ],
     "SegmentLength" : 2,
     "ManifestSubtitles" : "ManifestSubtitles",
     "TranscodeSeekInfo" : "Auto",
@@ -746,6 +763,17 @@ open class DlnaServiceAPI {
     "MaxWidth" : 7,
     "EstimateContentLength" : true,
     "AllowInterlacedVideoStreamCopy" : true,
+    "ApplyConditions" : [ {
+      "Condition" : "Equals",
+      "IsRequired" : true,
+      "Value" : "Value",
+      "Property" : "AudioChannels"
+    }, {
+      "Condition" : "Equals",
+      "IsRequired" : true,
+      "Value" : "Value",
+      "Property" : "AudioChannels"
+    } ],
     "SegmentLength" : 2,
     "ManifestSubtitles" : "ManifestSubtitles",
     "TranscodeSeekInfo" : "Auto",
@@ -861,30 +889,10 @@ open class DlnaServiceAPI {
   } ],
   "ContainerProfiles" : [ {
     "Container" : "Container",
-    "Conditions" : [ {
-      "Condition" : "Equals",
-      "IsRequired" : true,
-      "Value" : "Value",
-      "Property" : "AudioChannels"
-    }, {
-      "Condition" : "Equals",
-      "IsRequired" : true,
-      "Value" : "Value",
-      "Property" : "AudioChannels"
-    } ]
+    "Conditions" : [ null, null ]
   }, {
     "Container" : "Container",
-    "Conditions" : [ {
-      "Condition" : "Equals",
-      "IsRequired" : true,
-      "Value" : "Value",
-      "Property" : "AudioChannels"
-    }, {
-      "Condition" : "Equals",
-      "IsRequired" : true,
-      "Value" : "Value",
-      "Property" : "AudioChannels"
-    } ]
+    "Conditions" : [ null, null ]
   } ],
   "Id" : "Id",
   "ProtocolInfoDetection" : {

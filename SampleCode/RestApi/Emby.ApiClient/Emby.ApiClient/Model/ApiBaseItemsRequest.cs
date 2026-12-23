@@ -192,7 +192,7 @@ namespace Emby.ApiClient.Model
         /// Gets or Sets GroupItemsInto
         /// </summary>
         /// <value>The GroupItemsInto.</value>
-        public LibraryItemLinkType GroupItemsInto { get; set; }
+        public EntitiesItemGroupingType GroupItemsInto { get; set; }
 
         /// <summary>
         /// Gets or Sets IsStandaloneSpecial

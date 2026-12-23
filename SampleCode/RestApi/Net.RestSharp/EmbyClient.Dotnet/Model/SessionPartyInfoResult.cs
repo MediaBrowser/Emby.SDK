@@ -26,12 +26,20 @@ namespace EmbyClient.Dotnet.Model
         /// <summary>
         /// Initializes a new instance of the <see cref="SessionPartyInfoResult" /> class.
         /// </summary>
+        /// <param name="sessionId">sessionId.</param>
         /// <param name="partyInfo">partyInfo.</param>
-        public SessionPartyInfoResult(SessionPartyInfo partyInfo = default(SessionPartyInfo))
+        public SessionPartyInfoResult(string sessionId = default(string), SessionPartyInfo partyInfo = default(SessionPartyInfo))
         {
+            this.SessionId = sessionId;
             this.PartyInfo = partyInfo;
         }
         
+        /// <summary>
+        /// Gets or Sets SessionId
+        /// </summary>
+        [DataMember(Name="SessionId", EmitDefaultValue=false)]
+        public string SessionId { get; set; }
+
         /// <summary>
         /// Gets or Sets PartyInfo
         /// </summary>
@@ -46,6 +54,7 @@ namespace EmbyClient.Dotnet.Model
         {
             var sb = new StringBuilder();
             sb.Append("class SessionPartyInfoResult {\n");
+            sb.Append("  SessionId: ").Append(SessionId).Append("\n");
             sb.Append("  PartyInfo: ").Append(PartyInfo).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
@@ -82,6 +91,11 @@ namespace EmbyClient.Dotnet.Model
 
             return 
                 (
+                    this.SessionId == input.SessionId ||
+                    (this.SessionId != null &&
+                    this.SessionId.Equals(input.SessionId))
+                ) && 
+                (
                     this.PartyInfo == input.PartyInfo ||
                     (this.PartyInfo != null &&
                     this.PartyInfo.Equals(input.PartyInfo))
@@ -97,6 +111,8 @@ namespace EmbyClient.Dotnet.Model
             unchecked // Overflow is fine, just wrap
             {
                 int hashCode = 41;
+                if (this.SessionId != null)
+                    hashCode = hashCode * 59 + this.SessionId.GetHashCode();
                 if (this.PartyInfo != null)
                     hashCode = hashCode * 59 + this.PartyInfo.GetHashCode();
                 return hashCode;

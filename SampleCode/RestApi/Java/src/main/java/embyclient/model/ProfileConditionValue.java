@@ -46,7 +46,9 @@ public enum ProfileConditionValue {
   VIDEOROTATION("VideoRotation"),
   ISEXTERNALAUDIO("IsExternalAudio"),
   EXTENDEDVIDEOTYPE("ExtendedVideoType"),
-  EXTENDEDVIDEOSUBTYPE("ExtendedVideoSubType");
+  EXTENDEDVIDEOSUBTYPE("ExtendedVideoSubType"),
+  ISLIVESTREAM("IsLiveStream"),
+  CONTAINER("Container");
 
   private String value;
 

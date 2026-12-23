@@ -14,7 +14,7 @@ import ApiClient from "../ApiClient";
 /**
 * VideosService service.
 * @module api/VideosServiceApi
-* @version 4.11.0.27
+* @version 4.11.0.28
 */
 export default class VideosServiceApi {
 

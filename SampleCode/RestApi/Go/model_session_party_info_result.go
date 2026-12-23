@@ -7,5 +7,6 @@
 package embyclient
 
 type SessionPartyInfoResult struct {
+	SessionId string `json:"SessionId,omitempty"`
 	PartyInfo *SessionPartyInfo `json:"PartyInfo,omitempty"`
 }

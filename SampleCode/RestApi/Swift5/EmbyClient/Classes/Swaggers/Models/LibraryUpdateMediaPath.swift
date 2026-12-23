@@ -12,15 +12,18 @@ import Foundation
 public struct LibraryUpdateMediaPath: Codable {
 
     public var _id: String?
+    public var originalPath: String?
     public var pathInfo: MediaPathInfo?
 
-    public init(_id: String? = nil, pathInfo: MediaPathInfo? = nil) {
+    public init(_id: String? = nil, originalPath: String? = nil, pathInfo: MediaPathInfo? = nil) {
         self._id = _id
+        self.originalPath = originalPath
         self.pathInfo = pathInfo
     }
 
     public enum CodingKeys: String, CodingKey { 
         case _id = "Id"
+        case originalPath = "OriginalPath"
         case pathInfo = "PathInfo"
     }
 

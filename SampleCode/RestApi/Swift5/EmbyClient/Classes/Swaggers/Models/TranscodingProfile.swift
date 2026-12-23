@@ -11,6 +11,8 @@ import Foundation
 
 public struct TranscodingProfile: Codable {
 
+    /** All conditions must match the source for this profile to be considered. */
+    public var applyConditions: [ProfileCondition]?
     public var container: String?
     public var type: DlnaProfileType?
     public var videoCodec: String?
@@ -32,7 +34,8 @@ public struct TranscodingProfile: Codable {
     public var maxHeight: Int?
     public var fillEmptySubtitleSegments: Bool?
 
-    public init(container: String? = nil, type: DlnaProfileType? = nil, videoCodec: String? = nil, audioCodec: String? = nil, _protocol: String? = nil, estimateContentLength: Bool? = nil, enableMpegtsM2TsMode: Bool? = nil, transcodeSeekInfo: TranscodeSeekInfo? = nil, copyTimestamps: Bool? = nil, context: EncodingContext? = nil, maxAudioChannels: String? = nil, minSegments: Int? = nil, segmentLength: Int? = nil, breakOnNonKeyFrames: Bool? = nil, allowInterlacedVideoStreamCopy: Bool? = nil, manifestSubtitles: String? = nil, maxManifestSubtitles: Int? = nil, maxWidth: Int? = nil, maxHeight: Int? = nil, fillEmptySubtitleSegments: Bool? = nil) {
+    public init(applyConditions: [ProfileCondition]? = nil, container: String? = nil, type: DlnaProfileType? = nil, videoCodec: String? = nil, audioCodec: String? = nil, _protocol: String? = nil, estimateContentLength: Bool? = nil, enableMpegtsM2TsMode: Bool? = nil, transcodeSeekInfo: TranscodeSeekInfo? = nil, copyTimestamps: Bool? = nil, context: EncodingContext? = nil, maxAudioChannels: String? = nil, minSegments: Int? = nil, segmentLength: Int? = nil, breakOnNonKeyFrames: Bool? = nil, allowInterlacedVideoStreamCopy: Bool? = nil, manifestSubtitles: String? = nil, maxManifestSubtitles: Int? = nil, maxWidth: Int? = nil, maxHeight: Int? = nil, fillEmptySubtitleSegments: Bool? = nil) {
+        self.applyConditions = applyConditions
         self.container = container
         self.type = type
         self.videoCodec = videoCodec
@@ -56,6 +59,7 @@ public struct TranscodingProfile: Codable {
     }
 
     public enum CodingKeys: String, CodingKey { 
+        case applyConditions = "ApplyConditions"
         case container = "Container"
         case type = "Type"
         case videoCodec = "VideoCodec"

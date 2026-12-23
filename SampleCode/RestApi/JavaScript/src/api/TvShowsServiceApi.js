@@ -16,7 +16,7 @@ import QueryResultBaseItemDto from '../model/QueryResultBaseItemDto';
 /**
 * TvShowsService service.
 * @module api/TvShowsServiceApi
-* @version 4.11.0.27
+* @version 4.11.0.28
 */
 export default class TvShowsServiceApi {
 
@@ -108,6 +108,7 @@ export default class TvShowsServiceApi {
         'MediaTypes': opts['MediaTypes'],
         'ImageTypes': opts['ImageTypes'],
         'SortBy': opts['SortBy'],
+        'ChannelNumber': opts['ChannelNumber'],
         'IsPlayed': opts['IsPlayed'],
         'Genres': opts['Genres'],
         'OfficialRatings': opts['OfficialRatings'],
@@ -296,6 +297,7 @@ export default class TvShowsServiceApi {
         'MediaTypes': opts['MediaTypes'],
         'ImageTypes': opts['ImageTypes'],
         'SortBy': opts['SortBy'],
+        'ChannelNumber': opts['ChannelNumber'],
         'IsPlayed': opts['IsPlayed'],
         'Genres': opts['Genres'],
         'OfficialRatings': opts['OfficialRatings'],
@@ -440,6 +442,7 @@ export default class TvShowsServiceApi {
         'MediaTypes': opts['MediaTypes'],
         'ImageTypes': opts['ImageTypes'],
         'SortBy': opts['SortBy'],
+        'ChannelNumber': opts['ChannelNumber'],
         'IsPlayed': opts['IsPlayed'],
         'Genres': opts['Genres'],
         'OfficialRatings': opts['OfficialRatings'],
@@ -639,6 +642,7 @@ export default class TvShowsServiceApi {
         'MediaTypes': opts['MediaTypes'],
         'ImageTypes': opts['ImageTypes'],
         'SortBy': opts['SortBy'],
+        'ChannelNumber': opts['ChannelNumber'],
         'IsPlayed': opts['IsPlayed'],
         'Genres': opts['Genres'],
         'OfficialRatings': opts['OfficialRatings'],

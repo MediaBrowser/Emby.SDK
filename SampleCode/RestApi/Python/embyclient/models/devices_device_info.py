@@ -25,6 +25,7 @@ class DevicesDeviceInfo(object):
         'name': 'str',
         'id': 'str',
         'internal_id': 'int',
+        'is_app_unlocked': 'bool',
         'reported_device_id': 'str',
         'last_user_name': 'str',
         'app_name': 'str',
@@ -39,6 +40,7 @@ class DevicesDeviceInfo(object):
         'name': 'Name',
         'id': 'Id',
         'internal_id': 'InternalId',
+        'is_app_unlocked': 'IsAppUnlocked',
         'reported_device_id': 'ReportedDeviceId',
         'last_user_name': 'LastUserName',
         'app_name': 'AppName',
@@ -49,11 +51,12 @@ class DevicesDeviceInfo(object):
         'ip_address': 'IpAddress'
     }
 
-    def __init__(self, name=None, id=None, internal_id=None, reported_device_id=None, last_user_name=None, app_name=None, app_version=None, last_user_id=None, date_last_activity=None, icon_url=None, ip_address=None):  # noqa: E501
+    def __init__(self, name=None, id=None, internal_id=None, is_app_unlocked=None, reported_device_id=None, last_user_name=None, app_name=None, app_version=None, last_user_id=None, date_last_activity=None, icon_url=None, ip_address=None):  # noqa: E501
         """DevicesDeviceInfo - a model defined in Swagger"""  # noqa: E501
         self._name = None
         self._id = None
         self._internal_id = None
+        self._is_app_unlocked = None
         self._reported_device_id = None
         self._last_user_name = None
         self._app_name = None
@@ -69,6 +72,8 @@ class DevicesDeviceInfo(object):
             self.id = id
         if internal_id is not None:
             self.internal_id = internal_id
+        if is_app_unlocked is not None:
+            self.is_app_unlocked = is_app_unlocked
         if reported_device_id is not None:
             self.reported_device_id = reported_device_id
         if last_user_name is not None:
@@ -150,6 +155,29 @@ class DevicesDeviceInfo(object):
         """
 
         self._internal_id = internal_id
+
+    @property
+    def is_app_unlocked(self):
+        """Gets the is_app_unlocked of this DevicesDeviceInfo.  # noqa: E501
+
+        True while a session on this device has a verified store playback unlock.  # noqa: E501
+
+        :return: The is_app_unlocked of this DevicesDeviceInfo.  # noqa: E501
+        :rtype: bool
+        """
+        return self._is_app_unlocked
+
+    @is_app_unlocked.setter
+    def is_app_unlocked(self, is_app_unlocked):
+        """Sets the is_app_unlocked of this DevicesDeviceInfo.
+
+        True while a session on this device has a verified store playback unlock.  # noqa: E501
+
+        :param is_app_unlocked: The is_app_unlocked of this DevicesDeviceInfo.  # noqa: E501
+        :type: bool
+        """
+
+        self._is_app_unlocked = is_app_unlocked
 
     @property
     def reported_device_id(self):

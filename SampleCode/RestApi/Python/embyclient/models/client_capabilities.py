@@ -31,6 +31,7 @@ class ClientCapabilities(object):
         'device_profile': 'DeviceProfile',
         'icon_url': 'str',
         'app_id': 'str',
+        'app_unlock': 'SerializationJsonString',
         'attestation_provider': 'str',
         'attestation_reply': 'SecurityAttestationReply'
     }
@@ -45,11 +46,12 @@ class ClientCapabilities(object):
         'device_profile': 'DeviceProfile',
         'icon_url': 'IconUrl',
         'app_id': 'AppId',
+        'app_unlock': 'AppUnlock',
         'attestation_provider': 'AttestationProvider',
         'attestation_reply': 'AttestationReply'
     }
 
-    def __init__(self, playable_media_types=None, supported_commands=None, supports_media_control=None, push_token=None, push_token_type=None, supports_sync=None, device_profile=None, icon_url=None, app_id=None, attestation_provider=None, attestation_reply=None):  # noqa: E501
+    def __init__(self, playable_media_types=None, supported_commands=None, supports_media_control=None, push_token=None, push_token_type=None, supports_sync=None, device_profile=None, icon_url=None, app_id=None, app_unlock=None, attestation_provider=None, attestation_reply=None):  # noqa: E501
         """ClientCapabilities - a model defined in Swagger"""  # noqa: E501
         self._playable_media_types = None
         self._supported_commands = None
@@ -60,6 +62,7 @@ class ClientCapabilities(object):
         self._device_profile = None
         self._icon_url = None
         self._app_id = None
+        self._app_unlock = None
         self._attestation_provider = None
         self._attestation_reply = None
         self.discriminator = None
@@ -81,6 +84,8 @@ class ClientCapabilities(object):
             self.icon_url = icon_url
         if app_id is not None:
             self.app_id = app_id
+        if app_unlock is not None:
+            self.app_unlock = app_unlock
         if attestation_provider is not None:
             self.attestation_provider = attestation_provider
         if attestation_reply is not None:
@@ -274,6 +279,27 @@ class ClientCapabilities(object):
         """
 
         self._app_id = app_id
+
+    @property
+    def app_unlock(self):
+        """Gets the app_unlock of this ClientCapabilities.  # noqa: E501
+
+
+        :return: The app_unlock of this ClientCapabilities.  # noqa: E501
+        :rtype: SerializationJsonString
+        """
+        return self._app_unlock
+
+    @app_unlock.setter
+    def app_unlock(self, app_unlock):
+        """Sets the app_unlock of this ClientCapabilities.
+
+
+        :param app_unlock: The app_unlock of this ClientCapabilities.  # noqa: E501
+        :type: SerializationJsonString
+        """
+
+        self._app_unlock = app_unlock
 
     @property
     def attestation_provider(self):

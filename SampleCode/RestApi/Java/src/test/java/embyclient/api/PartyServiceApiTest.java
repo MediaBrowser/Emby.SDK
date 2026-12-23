@@ -7,7 +7,7 @@ package embyclient.api;
 
 import embyclient.model.QueryResultSessionPartyMessage;
 import embyclient.model.SessionPartyInfoResult;
-import embyclient.model.SessionPartyMessage;
+import embyclient.model.SessionPostMessage;
 import org.junit.Test;
 import org.junit.Ignore;
 
@@ -64,7 +64,9 @@ public class PartyServiceApiTest {
      */
     @Test
     public void getPartiesMessagesTest() throws Exception {
-        QueryResultSessionPartyMessage response = api.getPartiesMessages();
+        String partyId = null;
+        Boolean fromEnd = null;
+        QueryResultSessionPartyMessage response = api.getPartiesMessages(partyId, fromEnd);
 
         // TODO: test validations
     }
@@ -107,7 +109,8 @@ public class PartyServiceApiTest {
      */
     @Test
     public void postPartiesLeaveTest() throws Exception {
-        api.postPartiesLeave();
+        String partyId = null;
+        api.postPartiesLeave(partyId);
 
         // TODO: test validations
     }
@@ -121,7 +124,7 @@ public class PartyServiceApiTest {
      */
     @Test
     public void postPartiesMessagesTest() throws Exception {
-        SessionPartyMessage body = null;
+        SessionPostMessage body = null;
         api.postPartiesMessages(body);
 
         // TODO: test validations

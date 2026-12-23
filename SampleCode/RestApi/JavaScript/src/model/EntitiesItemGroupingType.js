@@ -11,11 +11,11 @@
 
 import ApiClient from '../ApiClient';
 /**
-* Enum class LibraryItemLinkType.
+* Enum class EntitiesItemGroupingType.
 * @enum {}
 * @readonly
 */
-export default class LibraryItemLinkType {
+export default class EntitiesItemGroupingType {
         /**
          * value: "Artists"
          * @const
@@ -82,11 +82,17 @@ export default class LibraryItemLinkType {
          */
         GameSystems = "GameSystems";
 
+        /**
+         * value: "People"
+         * @const
+         */
+        People = "People";
+
 
     /**
-    * Returns a <code>LibraryItemLinkType</code> enum value from a Javascript object name.
+    * Returns a <code>EntitiesItemGroupingType</code> enum value from a Javascript object name.
     * @param {Object} data The plain JavaScript object containing the name of the enum value.
-    * @return {module:model/LibraryItemLinkType} The enum <code>LibraryItemLinkType</code> value.
+    * @return {module:model/EntitiesItemGroupingType} The enum <code>EntitiesItemGroupingType</code> value.
     */
     static constructFromObject(object) {
         return object;

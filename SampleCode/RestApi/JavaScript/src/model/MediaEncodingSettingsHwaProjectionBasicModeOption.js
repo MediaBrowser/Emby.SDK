@@ -14,7 +14,7 @@ import ApiClient from '../ApiClient';
 /**
 * The MediaEncodingSettingsHwaProjectionBasicModeOption model module.
 * @module model/MediaEncodingSettingsHwaProjectionBasicModeOption
-* @version 4.11.0.27
+* @version 4.11.0.28
 */
 export default class MediaEncodingSettingsHwaProjectionBasicModeOption {
     /**

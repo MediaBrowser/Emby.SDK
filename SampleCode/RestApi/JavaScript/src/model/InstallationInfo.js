@@ -15,7 +15,7 @@ import PackageVersionClass from './PackageVersionClass';
 /**
 * The InstallationInfo model module.
 * @module model/InstallationInfo
-* @version 4.11.0.27
+* @version 4.11.0.28
 */
 export default class InstallationInfo {
     /**

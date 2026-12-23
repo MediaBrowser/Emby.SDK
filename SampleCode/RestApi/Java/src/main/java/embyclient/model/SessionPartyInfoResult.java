@@ -21,8 +21,29 @@ import java.io.IOException;
 
 
 public class SessionPartyInfoResult {
+  @SerializedName("SessionId")
+  private String sessionId = null;
+
   @SerializedName("PartyInfo")
   private SessionPartyInfo partyInfo = null;
+
+  public SessionPartyInfoResult sessionId(String sessionId) {
+    this.sessionId = sessionId;
+    return this;
+  }
+
+   /**
+   * Get sessionId
+   * @return sessionId
+  **/
+  @Schema(description = "")
+  public String getSessionId() {
+    return sessionId;
+  }
+
+  public void setSessionId(String sessionId) {
+    this.sessionId = sessionId;
+  }
 
   public SessionPartyInfoResult partyInfo(SessionPartyInfo partyInfo) {
     this.partyInfo = partyInfo;
@@ -52,12 +73,13 @@ public class SessionPartyInfoResult {
       return false;
     }
     SessionPartyInfoResult sessionPartyInfoResult = (SessionPartyInfoResult) o;
-    return Objects.equals(this.partyInfo, sessionPartyInfoResult.partyInfo);
+    return Objects.equals(this.sessionId, sessionPartyInfoResult.sessionId) &&
+        Objects.equals(this.partyInfo, sessionPartyInfoResult.partyInfo);
   }
 
   @Override
   public int hashCode() {
-    return Objects.hash(partyInfo);
+    return Objects.hash(sessionId, partyInfo);
   }
 
 
@@ -66,6 +88,7 @@ public class SessionPartyInfoResult {
     StringBuilder sb = new StringBuilder();
     sb.append("class SessionPartyInfoResult {\n");
     
+    sb.append("    sessionId: ").append(toIndentedString(sessionId)).append("\n");
     sb.append("    partyInfo: ").append(toIndentedString(partyInfo)).append("\n");
     sb.append("}");
     return sb.toString();

@@ -16,7 +16,7 @@ import QueryResultBaseItemDto from '../model/QueryResultBaseItemDto';
 /**
 * ArtistsService service.
 * @module api/ArtistsServiceApi
-* @version 4.11.0.27
+* @version 4.11.0.28
 */
 export default class ArtistsServiceApi {
 
@@ -105,6 +105,7 @@ export default class ArtistsServiceApi {
         'MediaTypes': opts['MediaTypes'],
         'ImageTypes': opts['ImageTypes'],
         'SortBy': opts['SortBy'],
+        'ChannelNumber': opts['ChannelNumber'],
         'IsPlayed': opts['IsPlayed'],
         'Genres': opts['Genres'],
         'OfficialRatings': opts['OfficialRatings'],
@@ -249,6 +250,7 @@ export default class ArtistsServiceApi {
         'MediaTypes': opts['MediaTypes'],
         'ImageTypes': opts['ImageTypes'],
         'SortBy': opts['SortBy'],
+        'ChannelNumber': opts['ChannelNumber'],
         'IsPlayed': opts['IsPlayed'],
         'Genres': opts['Genres'],
         'OfficialRatings': opts['OfficialRatings'],

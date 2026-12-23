@@ -91,6 +91,7 @@ open class DeviceServiceAPI {
     "DateLastActivity" : "2000-01-23T04:56:07.000+00:00",
     "ReportedDeviceId" : "ReportedDeviceId",
     "Name" : "Name",
+    "IsAppUnlocked" : true,
     "AppName" : "AppName"
   }, {
     "AppVersion" : "AppVersion",
@@ -103,6 +104,7 @@ open class DeviceServiceAPI {
     "DateLastActivity" : "2000-01-23T04:56:07.000+00:00",
     "ReportedDeviceId" : "ReportedDeviceId",
     "Name" : "Name",
+    "IsAppUnlocked" : true,
     "AppName" : "AppName"
   } ]
 }}]
@@ -210,6 +212,7 @@ open class DeviceServiceAPI {
   "DateLastActivity" : "2000-01-23T04:56:07.000+00:00",
   "ReportedDeviceId" : "ReportedDeviceId",
   "Name" : "Name",
+  "IsAppUnlocked" : true,
   "AppName" : "AppName"
 }}]
      - parameter _id: (query) Device Id 
@@ -271,6 +274,48 @@ open class DeviceServiceAPI {
 
 
         let requestBuilder: RequestBuilder<DevicesDeviceOptions>.Type = EmbyClientAPI.requestBuilderFactory.getBuilder()
+
+        return requestBuilder.init(method: "GET", URLString: (url?.string ?? URLString), parameters: parameters, isBody: false)
+    }
+    /**
+     Gets Premiere device counts and matching local device IDs
+
+     - parameter completion: completion handler to receive the data and the error objects
+     */
+    open class func getDevicesPremiere(completion: @escaping ((_ data: DevicesPremiereDeviceInfo?,_ error: Error?) -> Void)) {
+        getDevicesPremiereWithRequestBuilder().execute { (response, error) -> Void in
+            completion(response?.body, error)
+        }
+    }
+
+
+    /**
+     Gets Premiere device counts and matching local device IDs
+     - GET /Devices/Premiere
+
+     - API Key:
+       - type: apiKey api_key (QUERY)
+       - name: apikeyauth
+     - :
+       - type: http
+       - name: embyauth
+     - examples: [{contentType=application/json, example={
+  "DeviceIds" : [ "DeviceIds", "DeviceIds" ],
+  "TotalCount" : 0,
+  "UnmatchedCount" : 6,
+  "UnlockedDeviceIds" : [ "UnlockedDeviceIds", "UnlockedDeviceIds" ]
+}}]
+
+     - returns: RequestBuilder<DevicesPremiereDeviceInfo> 
+     */
+    open class func getDevicesPremiereWithRequestBuilder() -> RequestBuilder<DevicesPremiereDeviceInfo> {
+        let path = "/Devices/Premiere"
+        let URLString = EmbyClientAPI.basePath + path
+        let parameters: [String:Any]? = nil
+        let url = URLComponents(string: URLString)
+
+
+        let requestBuilder: RequestBuilder<DevicesPremiereDeviceInfo>.Type = EmbyClientAPI.requestBuilderFactory.getBuilder()
 
         return requestBuilder.init(method: "GET", URLString: (url?.string ?? URLString), parameters: parameters, isBody: false)
     }

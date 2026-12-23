@@ -15,7 +15,7 @@ import PluginsPluginInfo from '../model/PluginsPluginInfo';
 /**
 * PluginService service.
 * @module api/PluginServiceApi
-* @version 4.11.0.27
+* @version 4.11.0.28
 */
 export default class PluginServiceApi {
 

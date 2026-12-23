@@ -15,6 +15,8 @@ public struct DevicesDeviceInfo: Codable {
     /** The identifier. */
     public var _id: String?
     public var internalId: Int64?
+    /** True while a session on this device has a verified store playback unlock. */
+    public var isAppUnlocked: Bool?
     public var reportedDeviceId: String?
     /** The last name of the user. */
     public var lastUserName: String?
@@ -28,10 +30,11 @@ public struct DevicesDeviceInfo: Codable {
     public var iconUrl: String?
     public var ipAddress: String?
 
-    public init(name: String? = nil, _id: String? = nil, internalId: Int64? = nil, reportedDeviceId: String? = nil, lastUserName: String? = nil, appName: String? = nil, appVersion: String? = nil, lastUserId: String? = nil, dateLastActivity: Date? = nil, iconUrl: String? = nil, ipAddress: String? = nil) {
+    public init(name: String? = nil, _id: String? = nil, internalId: Int64? = nil, isAppUnlocked: Bool? = nil, reportedDeviceId: String? = nil, lastUserName: String? = nil, appName: String? = nil, appVersion: String? = nil, lastUserId: String? = nil, dateLastActivity: Date? = nil, iconUrl: String? = nil, ipAddress: String? = nil) {
         self.name = name
         self._id = _id
         self.internalId = internalId
+        self.isAppUnlocked = isAppUnlocked
         self.reportedDeviceId = reportedDeviceId
         self.lastUserName = lastUserName
         self.appName = appName
@@ -46,6 +49,7 @@ public struct DevicesDeviceInfo: Codable {
         case name = "Name"
         case _id = "Id"
         case internalId = "InternalId"
+        case isAppUnlocked = "IsAppUnlocked"
         case reportedDeviceId = "ReportedDeviceId"
         case lastUserName = "LastUserName"
         case appName = "AppName"

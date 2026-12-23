@@ -30,6 +30,9 @@ public class DevicesDeviceInfo {
   @SerializedName("InternalId")
   private Long internalId = null;
 
+  @SerializedName("IsAppUnlocked")
+  private Boolean isAppUnlocked = null;
+
   @SerializedName("ReportedDeviceId")
   private String reportedDeviceId = null;
 
@@ -106,6 +109,24 @@ public class DevicesDeviceInfo {
 
   public void setInternalId(Long internalId) {
     this.internalId = internalId;
+  }
+
+  public DevicesDeviceInfo isAppUnlocked(Boolean isAppUnlocked) {
+    this.isAppUnlocked = isAppUnlocked;
+    return this;
+  }
+
+   /**
+   * True while a session on this device has a verified store playback unlock.
+   * @return isAppUnlocked
+  **/
+  @Schema(description = "True while a session on this device has a verified store playback unlock.")
+  public Boolean isIsAppUnlocked() {
+    return isAppUnlocked;
+  }
+
+  public void setIsAppUnlocked(Boolean isAppUnlocked) {
+    this.isAppUnlocked = isAppUnlocked;
   }
 
   public DevicesDeviceInfo reportedDeviceId(String reportedDeviceId) {
@@ -265,6 +286,7 @@ public class DevicesDeviceInfo {
     return Objects.equals(this.name, devicesDeviceInfo.name) &&
         Objects.equals(this.id, devicesDeviceInfo.id) &&
         Objects.equals(this.internalId, devicesDeviceInfo.internalId) &&
+        Objects.equals(this.isAppUnlocked, devicesDeviceInfo.isAppUnlocked) &&
         Objects.equals(this.reportedDeviceId, devicesDeviceInfo.reportedDeviceId) &&
         Objects.equals(this.lastUserName, devicesDeviceInfo.lastUserName) &&
         Objects.equals(this.appName, devicesDeviceInfo.appName) &&
@@ -277,7 +299,7 @@ public class DevicesDeviceInfo {
 
   @Override
   public int hashCode() {
-    return Objects.hash(name, id, internalId, reportedDeviceId, lastUserName, appName, appVersion, lastUserId, dateLastActivity, iconUrl, ipAddress);
+    return Objects.hash(name, id, internalId, isAppUnlocked, reportedDeviceId, lastUserName, appName, appVersion, lastUserId, dateLastActivity, iconUrl, ipAddress);
   }
 
 
@@ -289,6 +311,7 @@ public class DevicesDeviceInfo {
     sb.append("    name: ").append(toIndentedString(name)).append("\n");
     sb.append("    id: ").append(toIndentedString(id)).append("\n");
     sb.append("    internalId: ").append(toIndentedString(internalId)).append("\n");
+    sb.append("    isAppUnlocked: ").append(toIndentedString(isAppUnlocked)).append("\n");
     sb.append("    reportedDeviceId: ").append(toIndentedString(reportedDeviceId)).append("\n");
     sb.append("    lastUserName: ").append(toIndentedString(lastUserName)).append("\n");
     sb.append("    appName: ").append(toIndentedString(appName)).append("\n");

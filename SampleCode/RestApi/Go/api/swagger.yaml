@@ -6,7 +6,7 @@ info:
   contact:
     name: Emby Developer Forum
     url: https://emby.media/community/index.php?/forum/47-developer-api
-  version: 4.11.0.27
+  version: 4.11.0.28
 externalDocs:
   description: embyDEV - REST API Documentation
   url: https://dev.emby.media/doc/restapi/index.html
@@ -852,6 +852,14 @@ paths:
         required: false
         style: form
         explode: true
+        schema:
+          type: string
+      - name: ChannelNumber
+        in: query
+        description: Optional filter by exact channel number.
+        required: false
+        style: form
+        explode: false
         schema:
           type: string
       - name: IsPlayed
@@ -1792,6 +1800,14 @@ paths:
         explode: true
         schema:
           type: string
+      - name: ChannelNumber
+        in: query
+        description: Optional filter by exact channel number.
+        required: false
+        style: form
+        explode: false
+        schema:
+          type: string
       - name: IsPlayed
         in: query
         description: "Optional filter by items that are played, or not."
@@ -2727,6 +2743,14 @@ paths:
         required: false
         style: form
         explode: true
+        schema:
+          type: string
+      - name: ChannelNumber
+        in: query
+        description: Optional filter by exact channel number.
+        required: false
+        style: form
+        explode: false
         schema:
           type: string
       - name: IsPlayed
@@ -3667,6 +3691,14 @@ paths:
         required: false
         style: form
         explode: true
+        schema:
+          type: string
+      - name: ChannelNumber
+        in: query
+        description: Optional filter by exact channel number.
+        required: false
+        style: form
+        explode: false
         schema:
           type: string
       - name: IsPlayed
@@ -4671,6 +4703,14 @@ paths:
         required: false
         style: form
         explode: true
+        schema:
+          type: string
+      - name: ChannelNumber
+        in: query
+        description: Optional filter by exact channel number.
+        required: false
+        style: form
+        explode: false
         schema:
           type: string
       - name: IsPlayed
@@ -5683,6 +5723,14 @@ paths:
         explode: true
         schema:
           type: string
+      - name: ChannelNumber
+        in: query
+        description: Optional filter by exact channel number.
+        required: false
+        style: form
+        explode: false
+        schema:
+          type: string
       - name: IsPlayed
         in: query
         description: "Optional filter by items that are played, or not."
@@ -6660,6 +6708,14 @@ paths:
         explode: true
         schema:
           type: string
+      - name: ChannelNumber
+        in: query
+        description: Optional filter by exact channel number.
+        required: false
+        style: form
+        explode: false
+        schema:
+          type: string
       - name: IsPlayed
         in: query
         description: "Optional filter by items that are played, or not."
@@ -7601,6 +7657,14 @@ paths:
         explode: true
         schema:
           type: string
+      - name: ChannelNumber
+        in: query
+        description: Optional filter by exact channel number.
+        required: false
+        style: form
+        explode: false
+        schema:
+          type: string
       - name: IsPlayed
         in: query
         description: "Optional filter by items that are played, or not."
@@ -8540,6 +8604,14 @@ paths:
         required: false
         style: form
         explode: true
+        schema:
+          type: string
+      - name: ChannelNumber
+        in: query
+        description: Optional filter by exact channel number.
+        required: false
+        style: form
+        explode: false
         schema:
           type: string
       - name: IsPlayed
@@ -9512,6 +9584,14 @@ paths:
         explode: true
         schema:
           type: string
+      - name: ChannelNumber
+        in: query
+        description: Optional filter by exact channel number.
+        required: false
+        style: form
+        explode: false
+        schema:
+          type: string
       - name: IsPlayed
         in: query
         description: "Optional filter by items that are played, or not."
@@ -10452,6 +10532,14 @@ paths:
         explode: true
         schema:
           type: string
+      - name: ChannelNumber
+        in: query
+        description: Optional filter by exact channel number.
+        required: false
+        style: form
+        explode: false
+        schema:
+          type: string
       - name: IsPlayed
         in: query
         description: "Optional filter by items that are played, or not."
@@ -11388,6 +11476,14 @@ paths:
         required: false
         style: form
         explode: true
+        schema:
+          type: string
+      - name: ChannelNumber
+        in: query
+        description: Optional filter by exact channel number.
+        required: false
+        style: form
+        explode: false
         schema:
           type: string
       - name: IsPlayed
@@ -12509,6 +12605,14 @@ paths:
         required: false
         style: form
         explode: true
+        schema:
+          type: string
+      - name: ChannelNumber
+        in: query
+        description: Optional filter by exact channel number.
+        required: false
+        style: form
+        explode: false
         schema:
           type: string
       - name: IsPlayed
@@ -13662,6 +13766,14 @@ paths:
         explode: true
         schema:
           type: string
+      - name: ChannelNumber
+        in: query
+        description: Optional filter by exact channel number.
+        required: false
+        style: form
+        explode: false
+        schema:
+          type: string
       - name: IsPlayed
         in: query
         description: "Optional filter by items that are played, or not."
@@ -14602,6 +14714,14 @@ paths:
         explode: true
         schema:
           type: string
+      - name: ChannelNumber
+        in: query
+        description: Optional filter by exact channel number.
+        required: false
+        style: form
+        explode: false
+        schema:
+          type: string
       - name: IsPlayed
         in: query
         description: "Optional filter by items that are played, or not."
@@ -15538,6 +15658,14 @@ paths:
         required: false
         style: form
         explode: true
+        schema:
+          type: string
+      - name: ChannelNumber
+        in: query
+        description: Optional filter by exact channel number.
+        required: false
+        style: form
+        explode: false
         schema:
           type: string
       - name: IsPlayed
@@ -16529,6 +16657,14 @@ paths:
         explode: true
         schema:
           type: string
+      - name: ChannelNumber
+        in: query
+        description: Optional filter by exact channel number.
+        required: false
+        style: form
+        explode: false
+        schema:
+          type: string
       - name: IsPlayed
         in: query
         description: "Optional filter by items that are played, or not."
@@ -17469,6 +17605,14 @@ paths:
         explode: true
         schema:
           type: string
+      - name: ChannelNumber
+        in: query
+        description: Optional filter by exact channel number.
+        required: false
+        style: form
+        explode: false
+        schema:
+          type: string
       - name: IsPlayed
         in: query
         description: "Optional filter by items that are played, or not."
@@ -18407,6 +18551,14 @@ paths:
         explode: true
         schema:
           type: string
+      - name: ChannelNumber
+        in: query
+        description: Optional filter by exact channel number.
+        required: false
+        style: form
+        explode: false
+        schema:
+          type: string
       - name: IsPlayed
         in: query
         description: "Optional filter by items that are played, or not."
@@ -19342,6 +19494,14 @@ paths:
         required: false
         style: form
         explode: true
+        schema:
+          type: string
+      - name: ChannelNumber
+        in: query
+        description: Optional filter by exact channel number.
+        required: false
+        style: form
+        explode: false
         schema:
           type: string
       - name: IsPlayed
@@ -20698,6 +20858,14 @@ paths:
         explode: true
         schema:
           type: string
+      - name: ChannelNumber
+        in: query
+        description: Optional filter by exact channel number.
+        required: false
+        style: form
+        explode: false
+        schema:
+          type: string
       - name: IsPlayed
         in: query
         description: "Optional filter by items that are played, or not."
@@ -21634,6 +21802,14 @@ paths:
         required: false
         style: form
         explode: true
+        schema:
+          type: string
+      - name: ChannelNumber
+        in: query
+        description: Optional filter by exact channel number.
+        required: false
+        style: form
+        explode: false
         schema:
           type: string
       - name: IsPlayed
@@ -22581,6 +22757,14 @@ paths:
         explode: true
         schema:
           type: string
+      - name: ChannelNumber
+        in: query
+        description: Optional filter by exact channel number.
+        required: false
+        style: form
+        explode: false
+        schema:
+          type: string
       - name: IsPlayed
         in: query
         description: "Optional filter by items that are played, or not."
@@ -23445,6 +23629,38 @@ paths:
       - apikeyauth: []
       - embyauth: []
       x-RequiredAuthentication: Requires authentication as user
+  /Devices/Premiere:
+    summary: Gets Premiere device counts and matching local device IDs
+    get:
+      tags:
+      - DeviceService
+      summary: Gets Premiere device counts and matching local device IDs
+      description: Requires authentication as administrator
+      operationId: getDevicesPremiere
+      responses:
+        "200":
+          description: Operation successful. Returning a PremiereDeviceInfo object.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Devices.PremiereDeviceInfo'
+            application/xml:
+              schema:
+                $ref: '#/components/schemas/Devices.PremiereDeviceInfo'
+        "400":
+          description: Bad Request. Server cannot process request.
+        "401":
+          description: Unauthorized. Client needs to authenticate.
+        "403":
+          description: Forbidden. No permission for the reqested operation.
+        "404":
+          description: Resource not found or unavailable.
+        "500":
+          description: Server error.
+      security:
+      - apikeyauth: []
+      - embyauth: []
+      x-RequiredAuthentication: Requires authentication as administrator
   /Devices/Options:
     summary: Updates device options
     get:
@@ -25758,6 +25974,14 @@ paths:
         explode: true
         schema:
           type: string
+      - name: ChannelNumber
+        in: query
+        description: Optional filter by exact channel number.
+        required: false
+        style: form
+        explode: false
+        schema:
+          type: string
       - name: IsPlayed
         in: query
         description: "Optional filter by items that are played, or not."
@@ -27237,6 +27461,14 @@ paths:
         required: false
         style: form
         explode: true
+        schema:
+          type: string
+      - name: ChannelNumber
+        in: query
+        description: Optional filter by exact channel number.
+        required: false
+        style: form
+        explode: false
         schema:
           type: string
       - name: IsPlayed
@@ -28853,6 +29085,14 @@ paths:
         explode: true
         schema:
           type: string
+      - name: ChannelNumber
+        in: query
+        description: Optional filter by exact channel number.
+        required: false
+        style: form
+        explode: false
+        schema:
+          type: string
       - name: IsPlayed
         in: query
         description: "Optional filter by items that are played, or not."
@@ -29835,6 +30075,14 @@ paths:
         explode: true
         schema:
           type: string
+      - name: ChannelNumber
+        in: query
+        description: Optional filter by exact channel number.
+        required: false
+        style: form
+        explode: false
+        schema:
+          type: string
       - name: IsPlayed
         in: query
         description: "Optional filter by items that are played, or not."
@@ -30781,6 +31029,14 @@ paths:
         explode: true
         schema:
           type: string
+      - name: ChannelNumber
+        in: query
+        description: Optional filter by exact channel number.
+        required: false
+        style: form
+        explode: false
+        schema:
+          type: string
       - name: IsPlayed
         in: query
         description: "Optional filter by items that are played, or not."
@@ -31715,6 +31971,14 @@ paths:
         required: false
         style: form
         explode: true
+        schema:
+          type: string
+      - name: ChannelNumber
+        in: query
+        description: Optional filter by exact channel number.
+        required: false
+        style: form
+        explode: false
         schema:
           type: string
       - name: IsPlayed
@@ -32688,6 +32952,14 @@ paths:
         required: false
         style: form
         explode: true
+        schema:
+          type: string
+      - name: ChannelNumber
+        in: query
+        description: Optional filter by exact channel number.
+        required: false
+        style: form
+        explode: false
         schema:
           type: string
       - name: IsPlayed
@@ -34191,6 +34463,14 @@ paths:
         explode: true
         schema:
           type: string
+      - name: ChannelNumber
+        in: query
+        description: Optional filter by exact channel number.
+        required: false
+        style: form
+        explode: false
+        schema:
+          type: string
       - name: IsPlayed
         in: query
         description: "Optional filter by items that are played, or not."
@@ -34818,6 +35098,23 @@ paths:
       summary: Gets party messages
       description: Requires authentication as user
       operationId: getPartiesMessages
+      parameters:
+      - name: PartyId
+        in: query
+        required: true
+        style: form
+        explode: false
+        schema:
+          type: string
+      - name: FromEnd
+        in: query
+        description: Count StartIndex from the newest message and return the page
+          in chronological order.
+        required: false
+        style: form
+        explode: false
+        schema:
+          type: boolean
       responses:
         "200":
           description: Operation successful. Returning a QueryResult<PartyMessage>
@@ -34850,14 +35147,14 @@ paths:
       description: Requires authentication as user
       operationId: postPartiesMessages
       requestBody:
-        description: "PartyMessage: "
+        description: PostMessage
         content:
           application/json:
             schema:
-              $ref: '#/components/schemas/Session.PartyMessage'
+              $ref: '#/components/schemas/Session.PostMessage'
           application/xml:
             schema:
-              $ref: '#/components/schemas/Session.PartyMessage'
+              $ref: '#/components/schemas/Session.PostMessage'
         required: true
       responses:
         "200":
@@ -34884,6 +35181,14 @@ paths:
       summary: Leaves a party
       description: Requires authentication as user
       operationId: postPartiesLeave
+      parameters:
+      - name: PartyId
+        in: query
+        required: true
+        style: form
+        explode: false
+        schema:
+          type: string
       responses:
         "200":
           description: Operation successful. Empty response.
@@ -35805,6 +36110,14 @@ paths:
         required: false
         style: form
         explode: true
+        schema:
+          type: string
+      - name: ChannelNumber
+        in: query
+        description: Optional filter by exact channel number.
+        required: false
+        style: form
+        explode: false
         schema:
           type: string
       - name: IsPlayed
@@ -36735,6 +37048,14 @@ paths:
         required: false
         style: form
         explode: true
+        schema:
+          type: string
+      - name: ChannelNumber
+        in: query
+        description: Optional filter by exact channel number.
+        required: false
+        style: form
+        explode: false
         schema:
           type: string
       - name: IsPlayed
@@ -39476,6 +39797,14 @@ paths:
         explode: true
         schema:
           type: string
+      - name: ChannelNumber
+        in: query
+        description: Optional filter by exact channel number.
+        required: false
+        style: form
+        explode: false
+        schema:
+          type: string
       - name: IsPlayed
         in: query
         description: "Optional filter by items that are played, or not."
@@ -40425,6 +40754,14 @@ paths:
         explode: true
         schema:
           type: string
+      - name: ChannelNumber
+        in: query
+        description: Optional filter by exact channel number.
+        required: false
+        style: form
+        explode: false
+        schema:
+          type: string
       - name: IsPlayed
         in: query
         description: "Optional filter by items that are played, or not."
@@ -41372,6 +41709,14 @@ paths:
         required: false
         style: form
         explode: true
+        schema:
+          type: string
+      - name: ChannelNumber
+        in: query
+        description: Optional filter by exact channel number.
+        required: false
+        style: form
+        explode: false
         schema:
           type: string
       - name: IsPlayed
@@ -45277,6 +45622,14 @@ paths:
         explode: true
         schema:
           type: string
+      - name: ChannelNumber
+        in: query
+        description: Optional filter by exact channel number.
+        required: false
+        style: form
+        explode: false
+        schema:
+          type: string
       - name: IsPlayed
         in: query
         description: "Optional filter by items that are played, or not."
@@ -46212,6 +46565,14 @@ paths:
         required: false
         style: form
         explode: true
+        schema:
+          type: string
+      - name: ChannelNumber
+        in: query
+        description: Optional filter by exact channel number.
+        required: false
+        style: form
+        explode: false
         schema:
           type: string
       - name: IsPlayed
@@ -47554,6 +47915,14 @@ paths:
         required: false
         style: form
         explode: true
+        schema:
+          type: string
+      - name: ChannelNumber
+        in: query
+        description: Optional filter by exact channel number.
+        required: false
+        style: form
+        explode: false
         schema:
           type: string
       - name: IsPlayed
@@ -49358,6 +49727,14 @@ paths:
         explode: true
         schema:
           type: string
+      - name: ChannelNumber
+        in: query
+        description: Optional filter by exact channel number.
+        required: false
+        style: form
+        explode: false
+        schema:
+          type: string
       - name: IsPlayed
         in: query
         description: "Optional filter by items that are played, or not."
@@ -50346,6 +50723,14 @@ paths:
         required: false
         style: form
         explode: true
+        schema:
+          type: string
+      - name: ChannelNumber
+        in: query
+        description: Optional filter by exact channel number.
+        required: false
+        style: form
+        explode: false
         schema:
           type: string
       - name: IsPlayed
@@ -51528,6 +51913,14 @@ paths:
         explode: true
         schema:
           type: string
+      - name: ChannelNumber
+        in: query
+        description: Optional filter by exact channel number.
+        required: false
+        style: form
+        explode: false
+        schema:
+          type: string
       - name: IsPlayed
         in: query
         description: "Optional filter by items that are played, or not."
@@ -52482,6 +52875,14 @@ paths:
         explode: true
         schema:
           type: string
+      - name: ChannelNumber
+        in: query
+        description: Optional filter by exact channel number.
+        required: false
+        style: form
+        explode: false
+        schema:
+          type: string
       - name: IsPlayed
         in: query
         description: "Optional filter by items that are played, or not."
@@ -53434,6 +53835,14 @@ paths:
         required: false
         style: form
         explode: true
+        schema:
+          type: string
+      - name: ChannelNumber
+        in: query
+        description: Optional filter by exact channel number.
+        required: false
+        style: form
+        explode: false
         schema:
           type: string
       - name: IsPlayed
@@ -55105,6 +55514,14 @@ paths:
         explode: true
         schema:
           type: string
+      - name: ChannelNumber
+        in: query
+        description: Optional filter by exact channel number.
+        required: false
+        style: form
+        explode: false
+        schema:
+          type: string
       - name: IsPlayed
         in: query
         description: "Optional filter by items that are played, or not."
@@ -56048,6 +56465,14 @@ paths:
         required: false
         style: form
         explode: true
+        schema:
+          type: string
+      - name: ChannelNumber
+        in: query
+        description: Optional filter by exact channel number.
+        required: false
+        style: form
+        explode: false
         schema:
           type: string
       - name: IsPlayed
@@ -57284,6 +57709,14 @@ paths:
         required: false
         style: form
         explode: true
+        schema:
+          type: string
+      - name: ChannelNumber
+        in: query
+        description: Optional filter by exact channel number.
+        required: false
+        style: form
+        explode: false
         schema:
           type: string
       - name: IsPlayed
@@ -58699,6 +59132,14 @@ paths:
         explode: true
         schema:
           type: string
+      - name: ChannelNumber
+        in: query
+        description: Optional filter by exact channel number.
+        required: false
+        style: form
+        explode: false
+        schema:
+          type: string
       - name: IsPlayed
         in: query
         description: "Optional filter by items that are played, or not."
@@ -59644,6 +60085,14 @@ paths:
         in: path
         required: true
         style: simple
+        explode: false
+        schema:
+          type: string
+      - name: ChannelNumber
+        in: query
+        description: Optional filter by exact channel number.
+        required: false
+        style: form
         explode: false
         schema:
           type: string
@@ -61110,6 +61559,14 @@ paths:
         required: false
         style: form
         explode: true
+        schema:
+          type: string
+      - name: ChannelNumber
+        in: query
+        description: Optional filter by exact channel number.
+        required: false
+        style: form
+        explode: false
         schema:
           type: string
       - name: IsPlayed
@@ -62752,6 +63209,14 @@ paths:
         explode: true
         schema:
           type: string
+      - name: ChannelNumber
+        in: query
+        description: Optional filter by exact channel number.
+        required: false
+        style: form
+        explode: false
+        schema:
+          type: string
       - name: IsPlayed
         in: query
         description: "Optional filter by items that are played, or not."
@@ -63716,6 +64181,14 @@ paths:
         explode: true
         schema:
           type: string
+      - name: ChannelNumber
+        in: query
+        description: Optional filter by exact channel number.
+        required: false
+        style: form
+        explode: false
+        schema:
+          type: string
       - name: IsPlayed
         in: query
         description: "Optional filter by items that are played, or not."
@@ -64655,6 +65128,14 @@ paths:
         required: false
         style: form
         explode: true
+        schema:
+          type: string
+      - name: ChannelNumber
+        in: query
+        description: Optional filter by exact channel number.
+        required: false
+        style: form
+        explode: false
         schema:
           type: string
       - name: IsPlayed
@@ -65604,6 +66085,14 @@ paths:
         required: false
         style: form
         explode: true
+        schema:
+          type: string
+      - name: ChannelNumber
+        in: query
+        description: Optional filter by exact channel number.
+        required: false
+        style: form
+        explode: false
         schema:
           type: string
       - name: IsPlayed
@@ -67205,6 +67694,14 @@ paths:
         explode: true
         schema:
           type: string
+      - name: ChannelNumber
+        in: query
+        description: Optional filter by exact channel number.
+        required: false
+        style: form
+        explode: false
+        schema:
+          type: string
       - name: IsPlayed
         in: query
         description: "Optional filter by items that are played, or not."
@@ -68144,6 +68641,14 @@ paths:
         required: false
         style: form
         explode: true
+        schema:
+          type: string
+      - name: ChannelNumber
+        in: query
+        description: Optional filter by exact channel number.
+        required: false
+        style: form
+        explode: false
         schema:
           type: string
       - name: IsPlayed
@@ -69503,6 +70008,14 @@ paths:
         required: false
         style: form
         explode: true
+        schema:
+          type: string
+      - name: ChannelNumber
+        in: query
+        description: Optional filter by exact channel number.
+        required: false
+        style: form
+        explode: false
         schema:
           type: string
       - name: IsPlayed
@@ -77953,6 +78466,14 @@ paths:
         explode: true
         schema:
           type: string
+      - name: ChannelNumber
+        in: query
+        description: Optional filter by exact channel number.
+        required: false
+        style: form
+        explode: false
+        schema:
+          type: string
       - name: IsPlayed
         in: query
         description: "Optional filter by items that are played, or not."
@@ -83503,6 +84024,14 @@ paths:
         required: false
         style: form
         explode: true
+        schema:
+          type: string
+      - name: ChannelNumber
+        in: query
+        description: Optional filter by exact channel number.
+        required: false
+        style: form
+        explode: false
         schema:
           type: string
       - name: IsPlayed
@@ -89949,6 +90478,7 @@ components:
           DateLastActivity: 2000-01-23T04:56:07.000+00:00
           ReportedDeviceId: ReportedDeviceId
           Name: Name
+          IsAppUnlocked: true
           AppName: AppName
         - AppVersion: AppVersion
           IconUrl: IconUrl
@@ -89960,6 +90490,7 @@ components:
           DateLastActivity: 2000-01-23T04:56:07.000+00:00
           ReportedDeviceId: ReportedDeviceId
           Name: Name
+          IsAppUnlocked: true
           AppName: AppName
     Devices.DeviceInfo:
       type: object
@@ -89972,6 +90503,10 @@ components:
         InternalId:
           type: integer
           format: int64
+        IsAppUnlocked:
+          type: boolean
+          description: True while a session on this device has a verified store playback
+            unlock.
         ReportedDeviceId:
           type: string
         LastUserName:
@@ -90005,6 +90540,7 @@ components:
         DateLastActivity: 2000-01-23T04:56:07.000+00:00
         ReportedDeviceId: ReportedDeviceId
         Name: Name
+        IsAppUnlocked: true
         AppName: AppName
       x-internal-ref-name: MediaBrowser.Model.Devices.DeviceInfo
     FeatureInfo:
@@ -90260,14 +90796,17 @@ components:
     Session.PartyInfoResult:
       type: object
       properties:
+        SessionId:
+          type: string
         PartyInfo:
           $ref: '#/components/schemas/Session.PartyInfo'
       example:
+        SessionId: SessionId
         PartyInfo:
           Messages:
           - User:
               Policy:
-                AutoRemoteQuality: 6
+                AutoRemoteQuality: 0
                 AllowTagOrRating: true
                 EnableContentDeletion: true
                 AllowSharingPersonalItems: true
@@ -90283,18 +90822,18 @@ components:
                 - EnabledFolders
                 EnableTranscodingQuality: true
                 IsDisabled: true
-                MaxParentalRating: 7
+                MaxParentalRating: 0
                 EnablePublicSharing: true
                 AccessSchedules:
                 - DayOfWeek: Sunday
-                  StartHour: 0.8851374739011653
-                  EndHour: 7.058770351582356
+                  StartHour: 7.058770351582356
+                  EndHour: 6.519180951018382
                 - DayOfWeek: Sunday
-                  StartHour: 0.8851374739011653
-                  EndHour: 7.058770351582356
+                  StartHour: 7.058770351582356
+                  EndHour: 6.519180951018382
                 EnableContentDownloading: true
                 EnableSubtitleManagement: true
-                SimultaneousStreamLimit: 8
+                SimultaneousStreamLimit: 7
                 IncludeTags:
                 - IncludeTags
                 - IncludeTags
@@ -90305,7 +90844,7 @@ components:
                 - EnabledChannels
                 EnableAllDevices: true
                 EnableMediaConversion: true
-                InvalidLoginAttemptCount: 0
+                InvalidLoginAttemptCount: 4
                 IsTagBlockingModeInclusive: true
                 RestrictedFeatures:
                 - RestrictedFeatures
@@ -90324,7 +90863,7 @@ components:
                 EnableAllChannels: true
                 EnableUserPreferenceAccess: true
                 AuthenticationProviderId: AuthenticationProviderId
-                LockedOutDate: 3
+                LockedOutDate: 7
                 BlockedTags:
                 - BlockedTags
                 - BlockedTags
@@ -90337,7 +90876,7 @@ components:
                 EnableAudioPlaybackTranscoding: true
                 IsHiddenFromUnusedDevices: true
                 EnableSyncTranscoding: true
-                RemoteClientBitrateLimit: 4
+                RemoteClientBitrateLimit: 8
               EnableAutoLogin: true
               UserItemShareLevel: None
               Configuration:
@@ -90379,7 +90918,7 @@ components:
               HasConfiguredPassword: true
               ServerName: ServerName
               LastActivityDate: 2000-01-23T04:56:07.000+00:00
-              PrimaryImageAspectRatio: 7.740351818741173
+              PrimaryImageAspectRatio: 3.0205796992916243
               ConnectLinkType: LinkedUser
               Id: Id
               HasPassword: true
@@ -90387,12 +90926,13 @@ components:
             - MessageTranslationArguments
             - MessageTranslationArguments
             Message: Message
-            UserId: 6
+            UserId: 3
             MessageTranslationKey: MessageTranslationKey
+            Id: 6
             DateTime: 2000-01-23T04:56:07.000+00:00
           - User:
               Policy:
-                AutoRemoteQuality: 6
+                AutoRemoteQuality: 0
                 AllowTagOrRating: true
                 EnableContentDeletion: true
                 AllowSharingPersonalItems: true
@@ -90408,18 +90948,18 @@ components:
                 - EnabledFolders
                 EnableTranscodingQuality: true
                 IsDisabled: true
-                MaxParentalRating: 7
+                MaxParentalRating: 0
                 EnablePublicSharing: true
                 AccessSchedules:
                 - DayOfWeek: Sunday
-                  StartHour: 0.8851374739011653
-                  EndHour: 7.058770351582356
+                  StartHour: 7.058770351582356
+                  EndHour: 6.519180951018382
                 - DayOfWeek: Sunday
-                  StartHour: 0.8851374739011653
-                  EndHour: 7.058770351582356
+                  StartHour: 7.058770351582356
+                  EndHour: 6.519180951018382
                 EnableContentDownloading: true
                 EnableSubtitleManagement: true
-                SimultaneousStreamLimit: 8
+                SimultaneousStreamLimit: 7
                 IncludeTags:
                 - IncludeTags
                 - IncludeTags
@@ -90430,7 +90970,7 @@ components:
                 - EnabledChannels
                 EnableAllDevices: true
                 EnableMediaConversion: true
-                InvalidLoginAttemptCount: 0
+                InvalidLoginAttemptCount: 4
                 IsTagBlockingModeInclusive: true
                 RestrictedFeatures:
                 - RestrictedFeatures
@@ -90449,7 +90989,7 @@ components:
                 EnableAllChannels: true
                 EnableUserPreferenceAccess: true
                 AuthenticationProviderId: AuthenticationProviderId
-                LockedOutDate: 3
+                LockedOutDate: 7
                 BlockedTags:
                 - BlockedTags
                 - BlockedTags
@@ -90462,7 +91002,7 @@ components:
                 EnableAudioPlaybackTranscoding: true
                 IsHiddenFromUnusedDevices: true
                 EnableSyncTranscoding: true
-                RemoteClientBitrateLimit: 4
+                RemoteClientBitrateLimit: 8
               EnableAutoLogin: true
               UserItemShareLevel: None
               Configuration:
@@ -90504,7 +91044,7 @@ components:
               HasConfiguredPassword: true
               ServerName: ServerName
               LastActivityDate: 2000-01-23T04:56:07.000+00:00
-              PrimaryImageAspectRatio: 7.740351818741173
+              PrimaryImageAspectRatio: 3.0205796992916243
               ConnectLinkType: LinkedUser
               Id: Id
               HasPassword: true
@@ -90512,8 +91052,9 @@ components:
             - MessageTranslationArguments
             - MessageTranslationArguments
             Message: Message
-            UserId: 6
+            UserId: 3
             MessageTranslationKey: MessageTranslationKey
+            Id: 6
             DateTime: 2000-01-23T04:56:07.000+00:00
           InternalSessions:
           - PlaylistLength: 2
@@ -92357,7 +92898,7 @@ components:
         Messages:
         - User:
             Policy:
-              AutoRemoteQuality: 6
+              AutoRemoteQuality: 0
               AllowTagOrRating: true
               EnableContentDeletion: true
               AllowSharingPersonalItems: true
@@ -92373,18 +92914,18 @@ components:
               - EnabledFolders
               EnableTranscodingQuality: true
               IsDisabled: true
-              MaxParentalRating: 7
+              MaxParentalRating: 0
               EnablePublicSharing: true
               AccessSchedules:
               - DayOfWeek: Sunday
-                StartHour: 0.8851374739011653
-                EndHour: 7.058770351582356
+                StartHour: 7.058770351582356
+                EndHour: 6.519180951018382
               - DayOfWeek: Sunday
-                StartHour: 0.8851374739011653
-                EndHour: 7.058770351582356
+                StartHour: 7.058770351582356
+                EndHour: 6.519180951018382
               EnableContentDownloading: true
               EnableSubtitleManagement: true
-              SimultaneousStreamLimit: 8
+              SimultaneousStreamLimit: 7
               IncludeTags:
               - IncludeTags
               - IncludeTags
@@ -92395,7 +92936,7 @@ components:
               - EnabledChannels
               EnableAllDevices: true
               EnableMediaConversion: true
-              InvalidLoginAttemptCount: 0
+              InvalidLoginAttemptCount: 4
               IsTagBlockingModeInclusive: true
               RestrictedFeatures:
               - RestrictedFeatures
@@ -92414,7 +92955,7 @@ components:
               EnableAllChannels: true
               EnableUserPreferenceAccess: true
               AuthenticationProviderId: AuthenticationProviderId
-              LockedOutDate: 3
+              LockedOutDate: 7
               BlockedTags:
               - BlockedTags
               - BlockedTags
@@ -92427,7 +92968,7 @@ components:
               EnableAudioPlaybackTranscoding: true
               IsHiddenFromUnusedDevices: true
               EnableSyncTranscoding: true
-              RemoteClientBitrateLimit: 4
+              RemoteClientBitrateLimit: 8
             EnableAutoLogin: true
             UserItemShareLevel: None
             Configuration:
@@ -92469,7 +93010,7 @@ components:
             HasConfiguredPassword: true
             ServerName: ServerName
             LastActivityDate: 2000-01-23T04:56:07.000+00:00
-            PrimaryImageAspectRatio: 7.740351818741173
+            PrimaryImageAspectRatio: 3.0205796992916243
             ConnectLinkType: LinkedUser
             Id: Id
             HasPassword: true
@@ -92477,12 +93018,13 @@ components:
           - MessageTranslationArguments
           - MessageTranslationArguments
           Message: Message
-          UserId: 6
+          UserId: 3
           MessageTranslationKey: MessageTranslationKey
+          Id: 6
           DateTime: 2000-01-23T04:56:07.000+00:00
         - User:
             Policy:
-              AutoRemoteQuality: 6
+              AutoRemoteQuality: 0
               AllowTagOrRating: true
               EnableContentDeletion: true
               AllowSharingPersonalItems: true
@@ -92498,18 +93040,18 @@ components:
               - EnabledFolders
               EnableTranscodingQuality: true
               IsDisabled: true
-              MaxParentalRating: 7
+              MaxParentalRating: 0
               EnablePublicSharing: true
               AccessSchedules:
               - DayOfWeek: Sunday
-                StartHour: 0.8851374739011653
-                EndHour: 7.058770351582356
+                StartHour: 7.058770351582356
+                EndHour: 6.519180951018382
               - DayOfWeek: Sunday
-                StartHour: 0.8851374739011653
-                EndHour: 7.058770351582356
+                StartHour: 7.058770351582356
+                EndHour: 6.519180951018382
               EnableContentDownloading: true
               EnableSubtitleManagement: true
-              SimultaneousStreamLimit: 8
+              SimultaneousStreamLimit: 7
               IncludeTags:
               - IncludeTags
               - IncludeTags
@@ -92520,7 +93062,7 @@ components:
               - EnabledChannels
               EnableAllDevices: true
               EnableMediaConversion: true
-              InvalidLoginAttemptCount: 0
+              InvalidLoginAttemptCount: 4
               IsTagBlockingModeInclusive: true
               RestrictedFeatures:
               - RestrictedFeatures
@@ -92539,7 +93081,7 @@ components:
               EnableAllChannels: true
               EnableUserPreferenceAccess: true
               AuthenticationProviderId: AuthenticationProviderId
-              LockedOutDate: 3
+              LockedOutDate: 7
               BlockedTags:
               - BlockedTags
               - BlockedTags
@@ -92552,7 +93094,7 @@ components:
               EnableAudioPlaybackTranscoding: true
               IsHiddenFromUnusedDevices: true
               EnableSyncTranscoding: true
-              RemoteClientBitrateLimit: 4
+              RemoteClientBitrateLimit: 8
             EnableAutoLogin: true
             UserItemShareLevel: None
             Configuration:
@@ -92594,7 +93136,7 @@ components:
             HasConfiguredPassword: true
             ServerName: ServerName
             LastActivityDate: 2000-01-23T04:56:07.000+00:00
-            PrimaryImageAspectRatio: 7.740351818741173
+            PrimaryImageAspectRatio: 3.0205796992916243
             ConnectLinkType: LinkedUser
             Id: Id
             HasPassword: true
@@ -92602,8 +93144,9 @@ components:
           - MessageTranslationArguments
           - MessageTranslationArguments
           Message: Message
-          UserId: 6
+          UserId: 3
           MessageTranslationKey: MessageTranslationKey
+          Id: 6
           DateTime: 2000-01-23T04:56:07.000+00:00
         InternalSessions:
         - PlaylistLength: 2
@@ -96072,6 +96615,9 @@ components:
     Session.PartyMessage:
       type: object
       properties:
+        Id:
+          type: integer
+          format: int64
         DateTime:
           type: string
           format: date-time
@@ -96091,7 +96637,7 @@ components:
       example:
         User:
           Policy:
-            AutoRemoteQuality: 6
+            AutoRemoteQuality: 0
             AllowTagOrRating: true
             EnableContentDeletion: true
             AllowSharingPersonalItems: true
@@ -96107,18 +96653,18 @@ components:
             - EnabledFolders
             EnableTranscodingQuality: true
             IsDisabled: true
-            MaxParentalRating: 7
+            MaxParentalRating: 0
             EnablePublicSharing: true
             AccessSchedules:
             - DayOfWeek: Sunday
-              StartHour: 0.8851374739011653
-              EndHour: 7.058770351582356
+              StartHour: 7.058770351582356
+              EndHour: 6.519180951018382
             - DayOfWeek: Sunday
-              StartHour: 0.8851374739011653
-              EndHour: 7.058770351582356
+              StartHour: 7.058770351582356
+              EndHour: 6.519180951018382
             EnableContentDownloading: true
             EnableSubtitleManagement: true
-            SimultaneousStreamLimit: 8
+            SimultaneousStreamLimit: 7
             IncludeTags:
             - IncludeTags
             - IncludeTags
@@ -96129,7 +96675,7 @@ components:
             - EnabledChannels
             EnableAllDevices: true
             EnableMediaConversion: true
-            InvalidLoginAttemptCount: 0
+            InvalidLoginAttemptCount: 4
             IsTagBlockingModeInclusive: true
             RestrictedFeatures:
             - RestrictedFeatures
@@ -96148,7 +96694,7 @@ components:
             EnableAllChannels: true
             EnableUserPreferenceAccess: true
             AuthenticationProviderId: AuthenticationProviderId
-            LockedOutDate: 3
+            LockedOutDate: 7
             BlockedTags:
             - BlockedTags
             - BlockedTags
@@ -96161,7 +96707,7 @@ components:
             EnableAudioPlaybackTranscoding: true
             IsHiddenFromUnusedDevices: true
             EnableSyncTranscoding: true
-            RemoteClientBitrateLimit: 4
+            RemoteClientBitrateLimit: 8
           EnableAutoLogin: true
           UserItemShareLevel: None
           Configuration:
@@ -96203,7 +96749,7 @@ components:
           HasConfiguredPassword: true
           ServerName: ServerName
           LastActivityDate: 2000-01-23T04:56:07.000+00:00
-          PrimaryImageAspectRatio: 7.740351818741173
+          PrimaryImageAspectRatio: 3.0205796992916243
           ConnectLinkType: LinkedUser
           Id: Id
           HasPassword: true
@@ -96211,8 +96757,9 @@ components:
         - MessageTranslationArguments
         - MessageTranslationArguments
         Message: Message
-        UserId: 6
+        UserId: 3
         MessageTranslationKey: MessageTranslationKey
+        Id: 6
         DateTime: 2000-01-23T04:56:07.000+00:00
       x-internal-ref-name: MediaBrowser.Controller.Session.PartyMessage
     UserDto:
@@ -96280,7 +96827,7 @@ components:
       description: "Class UserDto\r\n"
       example:
         Policy:
-          AutoRemoteQuality: 6
+          AutoRemoteQuality: 0
           AllowTagOrRating: true
           EnableContentDeletion: true
           AllowSharingPersonalItems: true
@@ -96296,18 +96843,18 @@ components:
           - EnabledFolders
           EnableTranscodingQuality: true
           IsDisabled: true
-          MaxParentalRating: 7
+          MaxParentalRating: 0
           EnablePublicSharing: true
           AccessSchedules:
           - DayOfWeek: Sunday
-            StartHour: 0.8851374739011653
-            EndHour: 7.058770351582356
+            StartHour: 7.058770351582356
+            EndHour: 6.519180951018382
           - DayOfWeek: Sunday
-            StartHour: 0.8851374739011653
-            EndHour: 7.058770351582356
+            StartHour: 7.058770351582356
+            EndHour: 6.519180951018382
           EnableContentDownloading: true
           EnableSubtitleManagement: true
-          SimultaneousStreamLimit: 8
+          SimultaneousStreamLimit: 7
           IncludeTags:
           - IncludeTags
           - IncludeTags
@@ -96318,7 +96865,7 @@ components:
           - EnabledChannels
           EnableAllDevices: true
           EnableMediaConversion: true
-          InvalidLoginAttemptCount: 0
+          InvalidLoginAttemptCount: 4
           IsTagBlockingModeInclusive: true
           RestrictedFeatures:
           - RestrictedFeatures
@@ -96337,7 +96884,7 @@ components:
           EnableAllChannels: true
           EnableUserPreferenceAccess: true
           AuthenticationProviderId: AuthenticationProviderId
-          LockedOutDate: 3
+          LockedOutDate: 7
           BlockedTags:
           - BlockedTags
           - BlockedTags
@@ -96350,7 +96897,7 @@ components:
           EnableAudioPlaybackTranscoding: true
           IsHiddenFromUnusedDevices: true
           EnableSyncTranscoding: true
-          RemoteClientBitrateLimit: 4
+          RemoteClientBitrateLimit: 8
         EnableAutoLogin: true
         UserItemShareLevel: None
         Configuration:
@@ -96392,7 +96939,7 @@ components:
         HasConfiguredPassword: true
         ServerName: ServerName
         LastActivityDate: 2000-01-23T04:56:07.000+00:00
-        PrimaryImageAspectRatio: 7.740351818741173
+        PrimaryImageAspectRatio: 3.0205796992916243
         ConnectLinkType: LinkedUser
         Id: Id
         HasPassword: true
@@ -96639,7 +97186,7 @@ components:
         AllowSharingPersonalItems:
           type: boolean
       example:
-        AutoRemoteQuality: 6
+        AutoRemoteQuality: 0
         AllowTagOrRating: true
         EnableContentDeletion: true
         AllowSharingPersonalItems: true
@@ -96655,18 +97202,18 @@ components:
         - EnabledFolders
         EnableTranscodingQuality: true
         IsDisabled: true
-        MaxParentalRating: 7
+        MaxParentalRating: 0
         EnablePublicSharing: true
         AccessSchedules:
         - DayOfWeek: Sunday
-          StartHour: 0.8851374739011653
-          EndHour: 7.058770351582356
+          StartHour: 7.058770351582356
+          EndHour: 6.519180951018382
         - DayOfWeek: Sunday
-          StartHour: 0.8851374739011653
-          EndHour: 7.058770351582356
+          StartHour: 7.058770351582356
+          EndHour: 6.519180951018382
         EnableContentDownloading: true
         EnableSubtitleManagement: true
-        SimultaneousStreamLimit: 8
+        SimultaneousStreamLimit: 7
         IncludeTags:
         - IncludeTags
         - IncludeTags
@@ -96677,7 +97224,7 @@ components:
         - EnabledChannels
         EnableAllDevices: true
         EnableMediaConversion: true
-        InvalidLoginAttemptCount: 0
+        InvalidLoginAttemptCount: 4
         IsTagBlockingModeInclusive: true
         RestrictedFeatures:
         - RestrictedFeatures
@@ -96696,7 +97243,7 @@ components:
         EnableAllChannels: true
         EnableUserPreferenceAccess: true
         AuthenticationProviderId: AuthenticationProviderId
-        LockedOutDate: 3
+        LockedOutDate: 7
         BlockedTags:
         - BlockedTags
         - BlockedTags
@@ -96709,7 +97256,7 @@ components:
         EnableAudioPlaybackTranscoding: true
         IsHiddenFromUnusedDevices: true
         EnableSyncTranscoding: true
-        RemoteClientBitrateLimit: 4
+        RemoteClientBitrateLimit: 8
       x-internal-ref-name: MediaBrowser.Model.Users.UserPolicy
     AccessSchedule:
       type: object
@@ -96726,8 +97273,8 @@ components:
           format: double
       example:
         DayOfWeek: Sunday
-        StartHour: 0.8851374739011653
-        EndHour: 7.058770351582356
+        StartHour: 7.058770351582356
+        EndHour: 6.519180951018382
       x-internal-ref-name: MediaBrowser.Model.Configuration.AccessSchedule
     DynamicDayOfWeek:
       type: string
@@ -97136,6 +97683,33 @@ components:
         LocalUserId: LocalUserId
         AccessToken: AccessToken
       x-internal-ref-name: Emby.Server.Connect.ConnectAuthenticationExchangeResult
+    Devices.PremiereDeviceInfo:
+      type: object
+      properties:
+        TotalCount:
+          type: integer
+          format: int32
+        UnmatchedCount:
+          type: integer
+          format: int32
+        DeviceIds:
+          type: array
+          items:
+            type: string
+        UnlockedDeviceIds:
+          type: array
+          items:
+            type: string
+      example:
+        DeviceIds:
+        - DeviceIds
+        - DeviceIds
+        TotalCount: 0
+        UnmatchedCount: 6
+        UnlockedDeviceIds:
+        - UnlockedDeviceIds
+        - UnlockedDeviceIds
+      x-internal-ref-name: Emby.Api.Devices.PremiereDeviceInfo
     Devices.DeviceOptions:
       type: object
       properties:
@@ -97353,6 +97927,15 @@ components:
           MaxWidth: 7
           EstimateContentLength: true
           AllowInterlacedVideoStreamCopy: true
+          ApplyConditions:
+          - Condition: Equals
+            IsRequired: true
+            Value: Value
+            Property: AudioChannels
+          - Condition: Equals
+            IsRequired: true
+            Value: Value
+            Property: AudioChannels
           SegmentLength: 2
           ManifestSubtitles: ManifestSubtitles
           TranscodeSeekInfo: Auto
@@ -97373,6 +97956,15 @@ components:
           MaxWidth: 7
           EstimateContentLength: true
           AllowInterlacedVideoStreamCopy: true
+          ApplyConditions:
+          - Condition: Equals
+            IsRequired: true
+            Value: Value
+            Property: AudioChannels
+          - Condition: Equals
+            IsRequired: true
+            Value: Value
+            Property: AudioChannels
           SegmentLength: 2
           ManifestSubtitles: ManifestSubtitles
           TranscodeSeekInfo: Auto
@@ -97492,25 +98084,13 @@ components:
         - Type: null
           Container: Container
           Conditions:
-          - Condition: Equals
-            IsRequired: true
-            Value: Value
-            Property: AudioChannels
-          - Condition: Equals
-            IsRequired: true
-            Value: Value
-            Property: AudioChannels
+          - null
+          - null
         - Type: null
           Container: Container
           Conditions:
-          - Condition: Equals
-            IsRequired: true
-            Value: Value
-            Property: AudioChannels
-          - Condition: Equals
-            IsRequired: true
-            Value: Value
-            Property: AudioChannels
+          - null
+          - null
         Id: Id
         ProtocolInfoDetection:
           EnabledForVideo: true
@@ -97628,6 +98208,12 @@ components:
     TranscodingProfile:
       type: object
       properties:
+        ApplyConditions:
+          type: array
+          description: All conditions must match the source for this profile to be
+            considered.
+          items:
+            $ref: '#/components/schemas/ProfileCondition'
         Container:
           type: string
         Type:
@@ -97686,6 +98272,15 @@ components:
         MaxWidth: 7
         EstimateContentLength: true
         AllowInterlacedVideoStreamCopy: true
+        ApplyConditions:
+        - Condition: Equals
+          IsRequired: true
+          Value: Value
+          Property: AudioChannels
+        - Condition: Equals
+          IsRequired: true
+          Value: Value
+          Property: AudioChannels
         SegmentLength: 2
         ManifestSubtitles: ManifestSubtitles
         TranscodeSeekInfo: Auto
@@ -97695,42 +98290,6 @@ components:
         AudioCodec: AudioCodec
         FillEmptySubtitleSegments: true
       x-internal-ref-name: MediaBrowser.Model.Dlna.TranscodingProfile
-    TranscodeSeekInfo:
-      type: string
-      enum:
-      - Auto
-      - Bytes
-      x-internal-ref-name: MediaBrowser.Model.Dlna.TranscodeSeekInfo
-    EncodingContext:
-      type: string
-      enum:
-      - Streaming
-      - Static
-      x-internal-ref-name: MediaBrowser.Model.Dlna.EncodingContext
-    ContainerProfile:
-      type: object
-      properties:
-        Type:
-          $ref: '#/components/schemas/DlnaProfileType'
-        Conditions:
-          type: array
-          items:
-            $ref: '#/components/schemas/ProfileCondition'
-        Container:
-          type: string
-      example:
-        Type: null
-        Container: Container
-        Conditions:
-        - Condition: Equals
-          IsRequired: true
-          Value: Value
-          Property: AudioChannels
-        - Condition: Equals
-          IsRequired: true
-          Value: Value
-          Property: AudioChannels
-      x-internal-ref-name: MediaBrowser.Model.Dlna.ContainerProfile
     ProfileCondition:
       type: object
       properties:
@@ -97788,7 +98347,39 @@ components:
       - IsExternalAudio
       - ExtendedVideoType
       - ExtendedVideoSubType
+      - IsLiveStream
+      - Container
       x-internal-ref-name: MediaBrowser.Model.Dlna.ProfileConditionValue
+    TranscodeSeekInfo:
+      type: string
+      enum:
+      - Auto
+      - Bytes
+      x-internal-ref-name: MediaBrowser.Model.Dlna.TranscodeSeekInfo
+    EncodingContext:
+      type: string
+      enum:
+      - Streaming
+      - Static
+      x-internal-ref-name: MediaBrowser.Model.Dlna.EncodingContext
+    ContainerProfile:
+      type: object
+      properties:
+        Type:
+          $ref: '#/components/schemas/DlnaProfileType'
+        Conditions:
+          type: array
+          items:
+            $ref: '#/components/schemas/ProfileCondition'
+        Container:
+          type: string
+      example:
+        Type: null
+        Container: Container
+        Conditions:
+        - null
+        - null
+      x-internal-ref-name: MediaBrowser.Model.Dlna.ContainerProfile
     CodecProfile:
       type: object
       properties:
@@ -104593,7 +105184,7 @@ components:
           type: boolean
           nullable: true
         GroupItemsInto:
-          $ref: '#/components/schemas/Library.ItemLinkType'
+          $ref: '#/components/schemas/Entities.ItemGroupingType'
         IsStandaloneSpecial:
           type: boolean
           nullable: true
@@ -104644,7 +105235,7 @@ components:
       - Actor
       - Director
       x-internal-ref-name: MediaBrowser.Model.LiveTv.KeywordType
-    Library.ItemLinkType:
+    Entities.ItemGroupingType:
       type: string
       enum:
       - Artists
@@ -104658,7 +105249,8 @@ components:
       - CollectionFolders
       - LiveTVSeries
       - GameSystems
-      x-internal-ref-name: MediaBrowser.Controller.Library.ItemLinkType
+      - People
+      x-internal-ref-name: MediaBrowser.Controller.Entities.ItemGroupingType
     LiveTv.RecordingStatus:
       type: string
       enum:
@@ -108411,7 +109003,7 @@ components:
         Items:
         - User:
             Policy:
-              AutoRemoteQuality: 6
+              AutoRemoteQuality: 0
               AllowTagOrRating: true
               EnableContentDeletion: true
               AllowSharingPersonalItems: true
@@ -108427,18 +109019,18 @@ components:
               - EnabledFolders
               EnableTranscodingQuality: true
               IsDisabled: true
-              MaxParentalRating: 7
+              MaxParentalRating: 0
               EnablePublicSharing: true
               AccessSchedules:
               - DayOfWeek: Sunday
-                StartHour: 0.8851374739011653
-                EndHour: 7.058770351582356
+                StartHour: 7.058770351582356
+                EndHour: 6.519180951018382
               - DayOfWeek: Sunday
-                StartHour: 0.8851374739011653
-                EndHour: 7.058770351582356
+                StartHour: 7.058770351582356
+                EndHour: 6.519180951018382
               EnableContentDownloading: true
               EnableSubtitleManagement: true
-              SimultaneousStreamLimit: 8
+              SimultaneousStreamLimit: 7
               IncludeTags:
               - IncludeTags
               - IncludeTags
@@ -108449,7 +109041,7 @@ components:
               - EnabledChannels
               EnableAllDevices: true
               EnableMediaConversion: true
-              InvalidLoginAttemptCount: 0
+              InvalidLoginAttemptCount: 4
               IsTagBlockingModeInclusive: true
               RestrictedFeatures:
               - RestrictedFeatures
@@ -108468,7 +109060,7 @@ components:
               EnableAllChannels: true
               EnableUserPreferenceAccess: true
               AuthenticationProviderId: AuthenticationProviderId
-              LockedOutDate: 3
+              LockedOutDate: 7
               BlockedTags:
               - BlockedTags
               - BlockedTags
@@ -108481,7 +109073,7 @@ components:
               EnableAudioPlaybackTranscoding: true
               IsHiddenFromUnusedDevices: true
               EnableSyncTranscoding: true
-              RemoteClientBitrateLimit: 4
+              RemoteClientBitrateLimit: 8
             EnableAutoLogin: true
             UserItemShareLevel: None
             Configuration:
@@ -108523,7 +109115,7 @@ components:
             HasConfiguredPassword: true
             ServerName: ServerName
             LastActivityDate: 2000-01-23T04:56:07.000+00:00
-            PrimaryImageAspectRatio: 7.740351818741173
+            PrimaryImageAspectRatio: 3.0205796992916243
             ConnectLinkType: LinkedUser
             Id: Id
             HasPassword: true
@@ -108531,12 +109123,13 @@ components:
           - MessageTranslationArguments
           - MessageTranslationArguments
           Message: Message
-          UserId: 6
+          UserId: 3
           MessageTranslationKey: MessageTranslationKey
+          Id: 6
           DateTime: 2000-01-23T04:56:07.000+00:00
         - User:
             Policy:
-              AutoRemoteQuality: 6
+              AutoRemoteQuality: 0
               AllowTagOrRating: true
               EnableContentDeletion: true
               AllowSharingPersonalItems: true
@@ -108552,18 +109145,18 @@ components:
               - EnabledFolders
               EnableTranscodingQuality: true
               IsDisabled: true
-              MaxParentalRating: 7
+              MaxParentalRating: 0
               EnablePublicSharing: true
               AccessSchedules:
               - DayOfWeek: Sunday
-                StartHour: 0.8851374739011653
-                EndHour: 7.058770351582356
+                StartHour: 7.058770351582356
+                EndHour: 6.519180951018382
               - DayOfWeek: Sunday
-                StartHour: 0.8851374739011653
-                EndHour: 7.058770351582356
+                StartHour: 7.058770351582356
+                EndHour: 6.519180951018382
               EnableContentDownloading: true
               EnableSubtitleManagement: true
-              SimultaneousStreamLimit: 8
+              SimultaneousStreamLimit: 7
               IncludeTags:
               - IncludeTags
               - IncludeTags
@@ -108574,7 +109167,7 @@ components:
               - EnabledChannels
               EnableAllDevices: true
               EnableMediaConversion: true
-              InvalidLoginAttemptCount: 0
+              InvalidLoginAttemptCount: 4
               IsTagBlockingModeInclusive: true
               RestrictedFeatures:
               - RestrictedFeatures
@@ -108593,7 +109186,7 @@ components:
               EnableAllChannels: true
               EnableUserPreferenceAccess: true
               AuthenticationProviderId: AuthenticationProviderId
-              LockedOutDate: 3
+              LockedOutDate: 7
               BlockedTags:
               - BlockedTags
               - BlockedTags
@@ -108606,7 +109199,7 @@ components:
               EnableAudioPlaybackTranscoding: true
               IsHiddenFromUnusedDevices: true
               EnableSyncTranscoding: true
-              RemoteClientBitrateLimit: 4
+              RemoteClientBitrateLimit: 8
             EnableAutoLogin: true
             UserItemShareLevel: None
             Configuration:
@@ -108648,7 +109241,7 @@ components:
             HasConfiguredPassword: true
             ServerName: ServerName
             LastActivityDate: 2000-01-23T04:56:07.000+00:00
-            PrimaryImageAspectRatio: 7.740351818741173
+            PrimaryImageAspectRatio: 3.0205796992916243
             ConnectLinkType: LinkedUser
             Id: Id
             HasPassword: true
@@ -108656,9 +109249,18 @@ components:
           - MessageTranslationArguments
           - MessageTranslationArguments
           Message: Message
-          UserId: 6
+          UserId: 3
           MessageTranslationKey: MessageTranslationKey
+          Id: 6
           DateTime: 2000-01-23T04:56:07.000+00:00
+    Session.PostMessage:
+      type: object
+      properties:
+        PartyId:
+          type: string
+        Message:
+          type: string
+      x-internal-ref-name: Emby.Api.Session.PostMessage
     PlaybackStartInfo:
       type: object
       properties:
@@ -110502,6 +111104,11 @@ components:
         SimultaneousStreamLimit:
           type: integer
           format: int32
+        PartyMessageRetentionLimit:
+          type: integer
+          description: Maximum chat messages stored per party. Values below 10 are
+            treated as 10.
+          format: int32
         DatabaseCacheSizeMB:
           type: integer
           format: int32
@@ -110572,7 +111179,7 @@ components:
         - RemoteIPFilter
         IsPortAuthorized: true
         UICulture: UICulture
-        DatabaseCacheSizeMB: 3
+        DatabaseCacheSizeMB: 2
         RevertDebugLogging: RevertDebugLogging
         IsStartupWizardCompleted: true
         ImageSavingConvention: Legacy
@@ -110589,6 +111196,7 @@ components:
         LocalNetworkSubnets:
         - LocalNetworkSubnets
         - LocalNetworkSubnets
+        PartyMessageRetentionLimit: 3
         EnableDebugLevelLogging: true
         LogAllQueryTimes: true
         DisableOutgoingIPv6: true
@@ -110605,7 +111213,7 @@ components:
         TvChannelsRefreshed: true
         ImageExtractionTimeoutMs: 7
         EnableExternalContentInSuggestions: true
-        MaxAuthDbConnections: 7
+        MaxAuthDbConnections: 1
         EnableCaseSensitiveItemIds: true
         EnablePeopleLetterSubFolders: true
         DisableAsyncIO: true
@@ -110636,13 +111244,13 @@ components:
         IsRemoteIPFilterBlacklist: true
         MaintenanceModeMessage: MaintenanceModeMessage
         ValidateImageTags: true
-        DatabaseAnalysisLimit: 2
+        DatabaseAnalysisLimit: 4
         PreferredMetadataLanguage: PreferredMetadataLanguage
         PublicHttpsPort: 6
         EnableHttps: true
         VacuumDatabaseOnStartup: true
         ServerName: ServerName
-        MaxLibraryDatabaseConnections: 4
+        MaxLibraryDatabaseConnections: 7
         SortRemoveWords:
         - SortRemoveWords
         - SortRemoveWords
@@ -111141,7 +111749,7 @@ components:
         TotalRecordCount: 0
         Items:
         - Policy:
-            AutoRemoteQuality: 6
+            AutoRemoteQuality: 0
             AllowTagOrRating: true
             EnableContentDeletion: true
             AllowSharingPersonalItems: true
@@ -111157,18 +111765,18 @@ components:
             - EnabledFolders
             EnableTranscodingQuality: true
             IsDisabled: true
-            MaxParentalRating: 7
+            MaxParentalRating: 0
             EnablePublicSharing: true
             AccessSchedules:
             - DayOfWeek: Sunday
-              StartHour: 0.8851374739011653
-              EndHour: 7.058770351582356
+              StartHour: 7.058770351582356
+              EndHour: 6.519180951018382
             - DayOfWeek: Sunday
-              StartHour: 0.8851374739011653
-              EndHour: 7.058770351582356
+              StartHour: 7.058770351582356
+              EndHour: 6.519180951018382
             EnableContentDownloading: true
             EnableSubtitleManagement: true
-            SimultaneousStreamLimit: 8
+            SimultaneousStreamLimit: 7
             IncludeTags:
             - IncludeTags
             - IncludeTags
@@ -111179,7 +111787,7 @@ components:
             - EnabledChannels
             EnableAllDevices: true
             EnableMediaConversion: true
-            InvalidLoginAttemptCount: 0
+            InvalidLoginAttemptCount: 4
             IsTagBlockingModeInclusive: true
             RestrictedFeatures:
             - RestrictedFeatures
@@ -111198,7 +111806,7 @@ components:
             EnableAllChannels: true
             EnableUserPreferenceAccess: true
             AuthenticationProviderId: AuthenticationProviderId
-            LockedOutDate: 3
+            LockedOutDate: 7
             BlockedTags:
             - BlockedTags
             - BlockedTags
@@ -111211,7 +111819,7 @@ components:
             EnableAudioPlaybackTranscoding: true
             IsHiddenFromUnusedDevices: true
             EnableSyncTranscoding: true
-            RemoteClientBitrateLimit: 4
+            RemoteClientBitrateLimit: 8
           EnableAutoLogin: true
           UserItemShareLevel: None
           Configuration:
@@ -111253,12 +111861,12 @@ components:
           HasConfiguredPassword: true
           ServerName: ServerName
           LastActivityDate: 2000-01-23T04:56:07.000+00:00
-          PrimaryImageAspectRatio: 7.740351818741173
+          PrimaryImageAspectRatio: 3.0205796992916243
           ConnectLinkType: LinkedUser
           Id: Id
           HasPassword: true
         - Policy:
-            AutoRemoteQuality: 6
+            AutoRemoteQuality: 0
             AllowTagOrRating: true
             EnableContentDeletion: true
             AllowSharingPersonalItems: true
@@ -111274,18 +111882,18 @@ components:
             - EnabledFolders
             EnableTranscodingQuality: true
             IsDisabled: true
-            MaxParentalRating: 7
+            MaxParentalRating: 0
             EnablePublicSharing: true
             AccessSchedules:
             - DayOfWeek: Sunday
-              StartHour: 0.8851374739011653
-              EndHour: 7.058770351582356
+              StartHour: 7.058770351582356
+              EndHour: 6.519180951018382
             - DayOfWeek: Sunday
-              StartHour: 0.8851374739011653
-              EndHour: 7.058770351582356
+              StartHour: 7.058770351582356
+              EndHour: 6.519180951018382
             EnableContentDownloading: true
             EnableSubtitleManagement: true
-            SimultaneousStreamLimit: 8
+            SimultaneousStreamLimit: 7
             IncludeTags:
             - IncludeTags
             - IncludeTags
@@ -111296,7 +111904,7 @@ components:
             - EnabledChannels
             EnableAllDevices: true
             EnableMediaConversion: true
-            InvalidLoginAttemptCount: 0
+            InvalidLoginAttemptCount: 4
             IsTagBlockingModeInclusive: true
             RestrictedFeatures:
             - RestrictedFeatures
@@ -111315,7 +111923,7 @@ components:
             EnableAllChannels: true
             EnableUserPreferenceAccess: true
             AuthenticationProviderId: AuthenticationProviderId
-            LockedOutDate: 3
+            LockedOutDate: 7
             BlockedTags:
             - BlockedTags
             - BlockedTags
@@ -111328,7 +111936,7 @@ components:
             EnableAudioPlaybackTranscoding: true
             IsHiddenFromUnusedDevices: true
             EnableSyncTranscoding: true
-            RemoteClientBitrateLimit: 4
+            RemoteClientBitrateLimit: 8
           EnableAutoLogin: true
           UserItemShareLevel: None
           Configuration:
@@ -111370,7 +111978,7 @@ components:
           HasConfiguredPassword: true
           ServerName: ServerName
           LastActivityDate: 2000-01-23T04:56:07.000+00:00
-          PrimaryImageAspectRatio: 7.740351818741173
+          PrimaryImageAspectRatio: 3.0205796992916243
           ConnectLinkType: LinkedUser
           Id: Id
           HasPassword: true
@@ -111398,7 +112006,7 @@ components:
       example:
         User:
           Policy:
-            AutoRemoteQuality: 6
+            AutoRemoteQuality: 0
             AllowTagOrRating: true
             EnableContentDeletion: true
             AllowSharingPersonalItems: true
@@ -111414,18 +112022,18 @@ components:
             - EnabledFolders
             EnableTranscodingQuality: true
             IsDisabled: true
-            MaxParentalRating: 7
+            MaxParentalRating: 0
             EnablePublicSharing: true
             AccessSchedules:
             - DayOfWeek: Sunday
-              StartHour: 0.8851374739011653
-              EndHour: 7.058770351582356
+              StartHour: 7.058770351582356
+              EndHour: 6.519180951018382
             - DayOfWeek: Sunday
-              StartHour: 0.8851374739011653
-              EndHour: 7.058770351582356
+              StartHour: 7.058770351582356
+              EndHour: 6.519180951018382
             EnableContentDownloading: true
             EnableSubtitleManagement: true
-            SimultaneousStreamLimit: 8
+            SimultaneousStreamLimit: 7
             IncludeTags:
             - IncludeTags
             - IncludeTags
@@ -111436,7 +112044,7 @@ components:
             - EnabledChannels
             EnableAllDevices: true
             EnableMediaConversion: true
-            InvalidLoginAttemptCount: 0
+            InvalidLoginAttemptCount: 4
             IsTagBlockingModeInclusive: true
             RestrictedFeatures:
             - RestrictedFeatures
@@ -111455,7 +112063,7 @@ components:
             EnableAllChannels: true
             EnableUserPreferenceAccess: true
             AuthenticationProviderId: AuthenticationProviderId
-            LockedOutDate: 3
+            LockedOutDate: 7
             BlockedTags:
             - BlockedTags
             - BlockedTags
@@ -111468,7 +112076,7 @@ components:
             EnableAudioPlaybackTranscoding: true
             IsHiddenFromUnusedDevices: true
             EnableSyncTranscoding: true
-            RemoteClientBitrateLimit: 4
+            RemoteClientBitrateLimit: 8
           EnableAutoLogin: true
           UserItemShareLevel: None
           Configuration:
@@ -111510,7 +112118,7 @@ components:
           HasConfiguredPassword: true
           ServerName: ServerName
           LastActivityDate: 2000-01-23T04:56:07.000+00:00
-          PrimaryImageAspectRatio: 7.740351818741173
+          PrimaryImageAspectRatio: 3.0205796992916243
           ConnectLinkType: LinkedUser
           Id: Id
           HasPassword: true
@@ -117322,11 +117930,21 @@ components:
           type: string
         AppId:
           type: string
+        AppUnlock:
+          $ref: '#/components/schemas/Serialization.JsonString'
         AttestationProvider:
           type: string
         AttestationReply:
           $ref: '#/components/schemas/Security.AttestationReply'
       x-internal-ref-name: MediaBrowser.Model.Session.ClientCapabilities
+    Serialization.JsonString:
+      type: object
+      properties:
+        Json:
+          type: string
+      description: "Class holding a string that will be transparently parsed or emitted\
+        \ when serialising from or to JSON.\r\n"
+      x-internal-ref-name: MediaBrowser.Model.Serialization.JsonString
     Security.AttestationReply:
       type: object
       properties:
@@ -119221,6 +119839,8 @@ components:
       type: object
       properties:
         Id:
+          type: string
+        OriginalPath:
           type: string
         PathInfo:
           $ref: '#/components/schemas/MediaPathInfo'

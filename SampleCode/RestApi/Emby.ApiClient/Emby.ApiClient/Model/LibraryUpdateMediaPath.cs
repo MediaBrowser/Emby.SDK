@@ -33,6 +33,12 @@ namespace Emby.ApiClient.Model
         public string Id { get; set; }
 
         /// <summary>
+        /// Gets or Sets OriginalPath
+        /// </summary>
+        /// <value>The OriginalPath.</value>
+        public string OriginalPath { get; set; }
+
+        /// <summary>
         /// Gets or Sets PathInfo
         /// </summary>
         /// <value>The PathInfo.</value>
@@ -47,6 +53,7 @@ namespace Emby.ApiClient.Model
             var sb = new StringBuilder();
             sb.Append("class LibraryUpdateMediaPath {\n");
             sb.Append("  Id: ").Append(Id).Append("\n");
+            sb.Append("  OriginalPath: ").Append(OriginalPath).Append("\n");
             sb.Append("  PathInfo: ").Append(PathInfo).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
@@ -79,6 +86,11 @@ namespace Emby.ApiClient.Model
                     this.Id.Equals(input.Id))
                 ) && 
                 (
+                    this.OriginalPath == input.OriginalPath ||
+                    (this.OriginalPath != null &&
+                    this.OriginalPath.Equals(input.OriginalPath))
+                ) && 
+                (
                     this.PathInfo == input.PathInfo ||
                     (this.PathInfo != null &&
                     this.PathInfo.Equals(input.PathInfo))
@@ -96,6 +108,8 @@ namespace Emby.ApiClient.Model
                 int hashCode = 41;
                 if (this.Id != null)
                     hashCode = hashCode * 59 + this.Id.GetHashCode();
+                if (this.OriginalPath != null)
+                    hashCode = hashCode * 59 + this.OriginalPath.GetHashCode();
                 if (this.PathInfo != null)
                     hashCode = hashCode * 59 + this.PathInfo.GetHashCode();
                 return hashCode;

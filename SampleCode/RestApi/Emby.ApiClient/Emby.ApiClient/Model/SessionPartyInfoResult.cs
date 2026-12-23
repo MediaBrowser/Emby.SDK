@@ -27,6 +27,12 @@ namespace Emby.ApiClient.Model
         }
         
         /// <summary>
+        /// Gets or Sets SessionId
+        /// </summary>
+        /// <value>The SessionId.</value>
+        public string SessionId { get; set; }
+
+        /// <summary>
         /// Gets or Sets PartyInfo
         /// </summary>
         /// <value>The PartyInfo.</value>
@@ -40,6 +46,7 @@ namespace Emby.ApiClient.Model
         {
             var sb = new StringBuilder();
             sb.Append("class SessionPartyInfoResult {\n");
+            sb.Append("  SessionId: ").Append(SessionId).Append("\n");
             sb.Append("  PartyInfo: ").Append(PartyInfo).Append("\n");
             sb.Append("}\n");
             return sb.ToString();
@@ -67,6 +74,11 @@ namespace Emby.ApiClient.Model
 
             return 
                 (
+                    this.SessionId == input.SessionId ||
+                    (this.SessionId != null &&
+                    this.SessionId.Equals(input.SessionId))
+                ) && 
+                (
                     this.PartyInfo == input.PartyInfo ||
                     (this.PartyInfo != null &&
                     this.PartyInfo.Equals(input.PartyInfo))
@@ -82,6 +94,8 @@ namespace Emby.ApiClient.Model
             unchecked // Overflow is fine, just wrap
             {
                 int hashCode = 41;
+                if (this.SessionId != null)
+                    hashCode = hashCode * 59 + this.SessionId.GetHashCode();
                 if (this.PartyInfo != null)
                     hashCode = hashCode * 59 + this.PartyInfo.GetHashCode();
                 return hashCode;

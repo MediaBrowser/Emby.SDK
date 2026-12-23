@@ -23,7 +23,7 @@ import MediaEncodingSettingsHwaProjectionNodesUiNodeMoveTargets from './MediaEnc
 /**
 * The MediaEncodingSettingsHwaProjectionNodesUiNodeRoot model module.
 * @module model/MediaEncodingSettingsHwaProjectionNodesUiNodeRoot
-* @version 4.11.0.27
+* @version 4.11.0.28
 */
 export default class MediaEncodingSettingsHwaProjectionNodesUiNodeRoot {
     /**

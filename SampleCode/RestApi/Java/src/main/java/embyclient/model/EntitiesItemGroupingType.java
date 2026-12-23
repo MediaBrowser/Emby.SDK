@@ -15,10 +15,10 @@ import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
 
 /**
- * Gets or Sets Library.ItemLinkType
+ * Gets or Sets Entities.ItemGroupingType
  */
-@JsonAdapter(LibraryItemLinkType.Adapter.class)
-public enum LibraryItemLinkType {
+@JsonAdapter(EntitiesItemGroupingType.Adapter.class)
+public enum EntitiesItemGroupingType {
   ARTISTS("Artists"),
   ALBUMARTISTS("AlbumArtists"),
   GENRES("Genres"),
@@ -29,11 +29,12 @@ public enum LibraryItemLinkType {
   ALBUMS("Albums"),
   COLLECTIONFOLDERS("CollectionFolders"),
   LIVETVSERIES("LiveTVSeries"),
-  GAMESYSTEMS("GameSystems");
+  GAMESYSTEMS("GameSystems"),
+  PEOPLE("People");
 
   private String value;
 
-  LibraryItemLinkType(String value) {
+  EntitiesItemGroupingType(String value) {
     this.value = value;
   }
 
@@ -46,8 +47,8 @@ public enum LibraryItemLinkType {
     return String.valueOf(value);
   }
 
-  public static LibraryItemLinkType fromValue(String input) {
-    for (LibraryItemLinkType b : LibraryItemLinkType.values()) {
+  public static EntitiesItemGroupingType fromValue(String input) {
+    for (EntitiesItemGroupingType b : EntitiesItemGroupingType.values()) {
       if (b.value.equals(input)) {
         return b;
       }
@@ -55,16 +56,16 @@ public enum LibraryItemLinkType {
     return null;
   }
 
-  public static class Adapter extends TypeAdapter<LibraryItemLinkType> {
+  public static class Adapter extends TypeAdapter<EntitiesItemGroupingType> {
     @Override
-    public void write(final JsonWriter jsonWriter, final LibraryItemLinkType enumeration) throws IOException {
+    public void write(final JsonWriter jsonWriter, final EntitiesItemGroupingType enumeration) throws IOException {
       jsonWriter.value(String.valueOf(enumeration.getValue()));
     }
 
     @Override
-    public LibraryItemLinkType read(final JsonReader jsonReader) throws IOException {
+    public EntitiesItemGroupingType read(final JsonReader jsonReader) throws IOException {
       Object value = jsonReader.nextString();
-      return LibraryItemLinkType.fromValue((String)(value));
+      return EntitiesItemGroupingType.fromValue((String)(value));
     }
   }
 }

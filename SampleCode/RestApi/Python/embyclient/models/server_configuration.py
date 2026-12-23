@@ -67,6 +67,7 @@ class ServerConfiguration(object):
         'enable_original_track_titles': 'bool',
         'vacuum_database_on_startup': 'bool',
         'simultaneous_stream_limit': 'int',
+        'party_message_retention_limit': 'int',
         'database_cache_size_mb': 'int',
         'enable_sq_lite_mmio': 'bool',
         'enable_people_letter_sub_folders': 'bool',
@@ -140,6 +141,7 @@ class ServerConfiguration(object):
         'enable_original_track_titles': 'EnableOriginalTrackTitles',
         'vacuum_database_on_startup': 'VacuumDatabaseOnStartup',
         'simultaneous_stream_limit': 'SimultaneousStreamLimit',
+        'party_message_retention_limit': 'PartyMessageRetentionLimit',
         'database_cache_size_mb': 'DatabaseCacheSizeMB',
         'enable_sq_lite_mmio': 'EnableSqLiteMmio',
         'enable_people_letter_sub_folders': 'EnablePeopleLetterSubFolders',
@@ -167,7 +169,7 @@ class ServerConfiguration(object):
         'cache_path': 'CachePath'
     }
 
-    def __init__(self, enable_upn_p=None, public_port=None, public_https_port=None, http_server_port_number=None, https_port_number=None, enable_https=None, certificate_path=None, certificate_password=None, banner_text=None, is_port_authorized=None, auto_run_web_app=None, enable_remote_access=None, validate_image_tags=None, log_all_query_times=None, disable_outgoing_ipv6=None, enable_case_sensitive_item_ids=None, metadata_path=None, metadata_network_path=None, preferred_metadata_language=None, metadata_country_code=None, sort_remove_words=None, library_monitor_delay_seconds=None, enable_dashboard_response_caching=None, dashboard_source_path=None, image_saving_convention=None, enable_automatic_restart=None, server_name=None, preferred_detected_remote_address_family=None, wan_ddns=None, ui_culture=None, remote_client_bitrate_limit=None, local_network_subnets=None, local_network_addresses=None, enable_external_content_in_suggestions=None, require_https=None, is_behind_proxy=None, remote_ip_filter=None, is_remote_ip_filter_blacklist=None, image_extraction_timeout_ms=None, path_substitutions=None, uninstalled_plugins=None, collapse_video_folders=None, enable_original_track_titles=None, vacuum_database_on_startup=None, simultaneous_stream_limit=None, database_cache_size_mb=None, enable_sq_lite_mmio=None, enable_people_letter_sub_folders=None, optimize_database_on_shutdown=None, database_analysis_limit=None, max_library_database_connections=None, max_auth_db_connections=None, max_other_db_connections=None, disable_async_io=None, migrated_to_user_item_shares8=None, migrated_library_options_to_db=None, migrated_series_display_order=None, enable_saved_metadata_for_people=None, tv_channels_refreshed=None, proxy_header_mode=None, is_in_maintenance_mode=None, maintenance_mode_message=None, keep_live_stream_files=None, enable_debug_level_logging=None, revert_debug_logging=None, enable_auto_update=None, log_file_retention_days=None, run_at_startup=None, is_startup_wizard_completed=None, cache_path=None):  # noqa: E501
+    def __init__(self, enable_upn_p=None, public_port=None, public_https_port=None, http_server_port_number=None, https_port_number=None, enable_https=None, certificate_path=None, certificate_password=None, banner_text=None, is_port_authorized=None, auto_run_web_app=None, enable_remote_access=None, validate_image_tags=None, log_all_query_times=None, disable_outgoing_ipv6=None, enable_case_sensitive_item_ids=None, metadata_path=None, metadata_network_path=None, preferred_metadata_language=None, metadata_country_code=None, sort_remove_words=None, library_monitor_delay_seconds=None, enable_dashboard_response_caching=None, dashboard_source_path=None, image_saving_convention=None, enable_automatic_restart=None, server_name=None, preferred_detected_remote_address_family=None, wan_ddns=None, ui_culture=None, remote_client_bitrate_limit=None, local_network_subnets=None, local_network_addresses=None, enable_external_content_in_suggestions=None, require_https=None, is_behind_proxy=None, remote_ip_filter=None, is_remote_ip_filter_blacklist=None, image_extraction_timeout_ms=None, path_substitutions=None, uninstalled_plugins=None, collapse_video_folders=None, enable_original_track_titles=None, vacuum_database_on_startup=None, simultaneous_stream_limit=None, party_message_retention_limit=None, database_cache_size_mb=None, enable_sq_lite_mmio=None, enable_people_letter_sub_folders=None, optimize_database_on_shutdown=None, database_analysis_limit=None, max_library_database_connections=None, max_auth_db_connections=None, max_other_db_connections=None, disable_async_io=None, migrated_to_user_item_shares8=None, migrated_library_options_to_db=None, migrated_series_display_order=None, enable_saved_metadata_for_people=None, tv_channels_refreshed=None, proxy_header_mode=None, is_in_maintenance_mode=None, maintenance_mode_message=None, keep_live_stream_files=None, enable_debug_level_logging=None, revert_debug_logging=None, enable_auto_update=None, log_file_retention_days=None, run_at_startup=None, is_startup_wizard_completed=None, cache_path=None):  # noqa: E501
         """ServerConfiguration - a model defined in Swagger"""  # noqa: E501
         self._enable_upn_p = None
         self._public_port = None
@@ -214,6 +216,7 @@ class ServerConfiguration(object):
         self._enable_original_track_titles = None
         self._vacuum_database_on_startup = None
         self._simultaneous_stream_limit = None
+        self._party_message_retention_limit = None
         self._database_cache_size_mb = None
         self._enable_sq_lite_mmio = None
         self._enable_people_letter_sub_folders = None
@@ -330,6 +333,8 @@ class ServerConfiguration(object):
             self.vacuum_database_on_startup = vacuum_database_on_startup
         if simultaneous_stream_limit is not None:
             self.simultaneous_stream_limit = simultaneous_stream_limit
+        if party_message_retention_limit is not None:
+            self.party_message_retention_limit = party_message_retention_limit
         if database_cache_size_mb is not None:
             self.database_cache_size_mb = database_cache_size_mb
         if enable_sq_lite_mmio is not None:
@@ -1357,6 +1362,29 @@ class ServerConfiguration(object):
         """
 
         self._simultaneous_stream_limit = simultaneous_stream_limit
+
+    @property
+    def party_message_retention_limit(self):
+        """Gets the party_message_retention_limit of this ServerConfiguration.  # noqa: E501
+
+        Maximum chat messages stored per party. Values below 10 are treated as 10.  # noqa: E501
+
+        :return: The party_message_retention_limit of this ServerConfiguration.  # noqa: E501
+        :rtype: int
+        """
+        return self._party_message_retention_limit
+
+    @party_message_retention_limit.setter
+    def party_message_retention_limit(self, party_message_retention_limit):
+        """Sets the party_message_retention_limit of this ServerConfiguration.
+
+        Maximum chat messages stored per party. Values below 10 are treated as 10.  # noqa: E501
+
+        :param party_message_retention_limit: The party_message_retention_limit of this ServerConfiguration.  # noqa: E501
+        :type: int
+        """
+
+        self._party_message_retention_limit = party_message_retention_limit
 
     @property
     def database_cache_size_mb(self):

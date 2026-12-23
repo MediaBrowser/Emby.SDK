@@ -630,6 +630,16 @@
       </thead>
       <tbody>
           <tr>
+              <td><span class="parametername">ApplyConditions</span></td>
+              <td>
+  
+                      <a href="#MediaBrowser_Model_Dlna_ProfileCondition" class="typelink">ProfileCondition[]</a>
+                  
+              </td>
+              <td><p>All conditions must match the source for this profile to be considered.</p>
+</td>
+          </tr>
+          <tr>
               <td><span class="parametername">Container</span></td>
               <td>
                     string
@@ -817,72 +827,6 @@
       </tbody>
   </table>
   
-  <h3 id="MediaBrowser_Model_Dlna_TranscodeSeekInfo" class="text-capitalize">TranscodeSeekInfo</h3>
-  <div>
-      <p>see also <a href="../../pluginapi/MediaBrowser.Model.Dlna.TranscodeSeekInfo.html">MediaBrowser.Model.Dlna.TranscodeSeekInfo</a></p>
-
-  </div>
-  <h5>Enum Values</h5>
-  <ul>
-  <li>Auto</li>
-  <li>Bytes</li>
-  </ul>
-  
-  <h3 id="MediaBrowser_Model_Dlna_EncodingContext" class="text-capitalize">EncodingContext</h3>
-  <div>
-      <p>see also <a href="../../pluginapi/MediaBrowser.Model.Dlna.EncodingContext.html">MediaBrowser.Model.Dlna.EncodingContext</a></p>
-
-  </div>
-  <h5>Enum Values</h5>
-  <ul>
-  <li>Streaming</li>
-  <li>Static</li>
-  </ul>
-  
-  <h3 id="MediaBrowser_Model_Dlna_ContainerProfile" class="text-capitalize">ContainerProfile</h3>
-  <div>
-      <p>see also <a href="../../pluginapi/MediaBrowser.Model.Dlna.ContainerProfile.html">MediaBrowser.Model.Dlna.ContainerProfile</a></p>
-
-  </div>
-  <table class="table table-bordered table-striped table-condensed">
-      <thead>
-          <tr>
-              <th>Name</th>
-              <th>Type</th>
-              <th>Notes</th>
-          </tr>
-      </thead>
-      <tbody>
-          <tr>
-              <td><span class="parametername">Type</span></td>
-              <td>
-  
-                      <a href="#MediaBrowser_Model_Dlna_DlnaProfileType" class="typelink">DlnaProfileType</a>
-                  
-              </td>
-              <td></td>
-          </tr>
-          <tr>
-              <td><span class="parametername">Conditions</span></td>
-              <td>
-  
-                      <a href="#MediaBrowser_Model_Dlna_ProfileCondition" class="typelink">ProfileCondition[]</a>
-                  
-              </td>
-              <td></td>
-          </tr>
-          <tr>
-              <td><span class="parametername">Container</span></td>
-              <td>
-                    string
-  
-                  
-              </td>
-              <td></td>
-          </tr>
-      </tbody>
-  </table>
-  
   <h3 id="MediaBrowser_Model_Dlna_ProfileCondition" class="text-capitalize">ProfileCondition</h3>
   <div>
       <p>see also <a href="../../pluginapi/MediaBrowser.Model.Dlna.ProfileCondition.html">MediaBrowser.Model.Dlna.ProfileCondition</a></p>
@@ -985,7 +929,75 @@
   <li>IsExternalAudio</li>
   <li>ExtendedVideoType</li>
   <li>ExtendedVideoSubType</li>
+  <li>IsLiveStream</li>
+  <li>Container</li>
   </ul>
+  
+  <h3 id="MediaBrowser_Model_Dlna_TranscodeSeekInfo" class="text-capitalize">TranscodeSeekInfo</h3>
+  <div>
+      <p>see also <a href="../../pluginapi/MediaBrowser.Model.Dlna.TranscodeSeekInfo.html">MediaBrowser.Model.Dlna.TranscodeSeekInfo</a></p>
+
+  </div>
+  <h5>Enum Values</h5>
+  <ul>
+  <li>Auto</li>
+  <li>Bytes</li>
+  </ul>
+  
+  <h3 id="MediaBrowser_Model_Dlna_EncodingContext" class="text-capitalize">EncodingContext</h3>
+  <div>
+      <p>see also <a href="../../pluginapi/MediaBrowser.Model.Dlna.EncodingContext.html">MediaBrowser.Model.Dlna.EncodingContext</a></p>
+
+  </div>
+  <h5>Enum Values</h5>
+  <ul>
+  <li>Streaming</li>
+  <li>Static</li>
+  </ul>
+  
+  <h3 id="MediaBrowser_Model_Dlna_ContainerProfile" class="text-capitalize">ContainerProfile</h3>
+  <div>
+      <p>see also <a href="../../pluginapi/MediaBrowser.Model.Dlna.ContainerProfile.html">MediaBrowser.Model.Dlna.ContainerProfile</a></p>
+
+  </div>
+  <table class="table table-bordered table-striped table-condensed">
+      <thead>
+          <tr>
+              <th>Name</th>
+              <th>Type</th>
+              <th>Notes</th>
+          </tr>
+      </thead>
+      <tbody>
+          <tr>
+              <td><span class="parametername">Type</span></td>
+              <td>
+  
+                      <a href="#MediaBrowser_Model_Dlna_DlnaProfileType" class="typelink">DlnaProfileType</a>
+                  
+              </td>
+              <td></td>
+          </tr>
+          <tr>
+              <td><span class="parametername">Conditions</span></td>
+              <td>
+  
+                      <a href="#MediaBrowser_Model_Dlna_ProfileCondition" class="typelink">ProfileCondition[]</a>
+                  
+              </td>
+              <td></td>
+          </tr>
+          <tr>
+              <td><span class="parametername">Container</span></td>
+              <td>
+                    string
+  
+                  
+              </td>
+              <td></td>
+          </tr>
+      </tbody>
+  </table>
   
   <h3 id="MediaBrowser_Model_Dlna_CodecProfile" class="text-capitalize">CodecProfile</h3>
   <div>

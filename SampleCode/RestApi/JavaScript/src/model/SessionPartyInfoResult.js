@@ -15,7 +15,7 @@ import SessionPartyInfo from './SessionPartyInfo';
 /**
 * The SessionPartyInfoResult model module.
 * @module model/SessionPartyInfoResult
-* @version 4.11.0.27
+* @version 4.11.0.28
 */
 export default class SessionPartyInfoResult {
     /**
@@ -42,6 +42,9 @@ export default class SessionPartyInfoResult {
             obj = obj || new SessionPartyInfoResult();
                         
             
+            if (data.hasOwnProperty('SessionId')) {
+                obj['SessionId'] = ApiClient.convertToType(data['SessionId'], 'String');
+            }
             if (data.hasOwnProperty('PartyInfo')) {
                 obj['PartyInfo'] = SessionPartyInfo.constructFromObject(data['PartyInfo']);
             }
@@ -49,6 +52,10 @@ export default class SessionPartyInfoResult {
         return obj;
     }
 
+    /**
+    * @member {String} SessionId
+    */
+    'SessionId' = undefined;
     /**
     * @member {module:model/SessionPartyInfo} PartyInfo
     */

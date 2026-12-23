@@ -14,7 +14,7 @@ import ApiClient from '../ApiClient';
 /**
 * The DevicesDeviceInfo model module.
 * @module model/DevicesDeviceInfo
-* @version 4.11.0.27
+* @version 4.11.0.28
 */
 export default class DevicesDeviceInfo {
     /**
@@ -49,6 +49,9 @@ export default class DevicesDeviceInfo {
             }
             if (data.hasOwnProperty('InternalId')) {
                 obj['InternalId'] = ApiClient.convertToType(data['InternalId'], 'Number');
+            }
+            if (data.hasOwnProperty('IsAppUnlocked')) {
+                obj['IsAppUnlocked'] = ApiClient.convertToType(data['IsAppUnlocked'], 'Boolean');
             }
             if (data.hasOwnProperty('ReportedDeviceId')) {
                 obj['ReportedDeviceId'] = ApiClient.convertToType(data['ReportedDeviceId'], 'String');
@@ -91,6 +94,11 @@ export default class DevicesDeviceInfo {
     * @member {Number} InternalId
     */
     'InternalId' = undefined;
+    /**
+    * True while a session on this device has a verified store playback unlock.
+    * @member {Boolean} IsAppUnlocked
+    */
+    'IsAppUnlocked' = undefined;
     /**
     * @member {String} ReportedDeviceId
     */

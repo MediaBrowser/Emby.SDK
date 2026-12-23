@@ -24,6 +24,9 @@ import java.util.List;
 
 
 public class SessionPartyMessage {
+  @SerializedName("Id")
+  private Long id = null;
+
   @SerializedName("DateTime")
   private OffsetDateTime dateTime = null;
 
@@ -41,6 +44,24 @@ public class SessionPartyMessage {
 
   @SerializedName("User")
   private UserDto user = null;
+
+  public SessionPartyMessage id(Long id) {
+    this.id = id;
+    return this;
+  }
+
+   /**
+   * Get id
+   * @return id
+  **/
+  @Schema(description = "")
+  public Long getId() {
+    return id;
+  }
+
+  public void setId(Long id) {
+    this.id = id;
+  }
 
   public SessionPartyMessage dateTime(OffsetDateTime dateTime) {
     this.dateTime = dateTime;
@@ -168,7 +189,8 @@ public class SessionPartyMessage {
       return false;
     }
     SessionPartyMessage sessionPartyMessage = (SessionPartyMessage) o;
-    return Objects.equals(this.dateTime, sessionPartyMessage.dateTime) &&
+    return Objects.equals(this.id, sessionPartyMessage.id) &&
+        Objects.equals(this.dateTime, sessionPartyMessage.dateTime) &&
         Objects.equals(this.messageTranslationKey, sessionPartyMessage.messageTranslationKey) &&
         Objects.equals(this.messageTranslationArguments, sessionPartyMessage.messageTranslationArguments) &&
         Objects.equals(this.message, sessionPartyMessage.message) &&
@@ -178,7 +200,7 @@ public class SessionPartyMessage {
 
   @Override
   public int hashCode() {
-    return Objects.hash(dateTime, messageTranslationKey, messageTranslationArguments, message, userId, user);
+    return Objects.hash(id, dateTime, messageTranslationKey, messageTranslationArguments, message, userId, user);
   }
 
 
@@ -187,6 +209,7 @@ public class SessionPartyMessage {
     StringBuilder sb = new StringBuilder();
     sb.append("class SessionPartyMessage {\n");
     
+    sb.append("    id: ").append(toIndentedString(id)).append("\n");
     sb.append("    dateTime: ").append(toIndentedString(dateTime)).append("\n");
     sb.append("    messageTranslationKey: ").append(toIndentedString(messageTranslationKey)).append("\n");
     sb.append("    messageTranslationArguments: ").append(toIndentedString(messageTranslationArguments)).append("\n");

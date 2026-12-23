@@ -14,7 +14,7 @@ import ApiClient from '../ApiClient';
 /**
 * The MediaEncodingSettingsApiHwaSaveHwaConfig model module.
 * @module model/MediaEncodingSettingsApiHwaSaveHwaConfig
-* @version 4.11.0.27
+* @version 4.11.0.28
 */
 export default class MediaEncodingSettingsApiHwaSaveHwaConfig {
     /**

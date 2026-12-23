@@ -136,6 +136,7 @@ from embyclient.models.devices_content_upload_history import DevicesContentUploa
 from embyclient.models.devices_device_info import DevicesDeviceInfo
 from embyclient.models.devices_device_options import DevicesDeviceOptions
 from embyclient.models.devices_local_file_info import DevicesLocalFileInfo
+from embyclient.models.devices_premiere_device_info import DevicesPremiereDeviceInfo
 from embyclient.models.direct_play_profile import DirectPlayProfile
 from embyclient.models.display_preferences import DisplayPreferences
 from embyclient.models.dlna_profile_type import DlnaProfileType
@@ -153,6 +154,7 @@ from embyclient.models.editors_editor_button_item import EditorsEditorButtonItem
 from embyclient.models.editors_editor_root import EditorsEditorRoot
 from embyclient.models.elements_icon_names import ElementsIconNames
 from embyclient.models.encoding_context import EncodingContext
+from embyclient.models.entities_item_grouping_type import EntitiesItemGroupingType
 from embyclient.models.entities_tv_series_order_info import EntitiesTVSeriesOrderInfo
 from embyclient.models.enums_ui_command_type import EnumsUICommandType
 from embyclient.models.enums_ui_view_type import EnumsUIViewType
@@ -192,7 +194,6 @@ from embyclient.models.library_add_media_path import LibraryAddMediaPath
 from embyclient.models.library_add_virtual_folder import LibraryAddVirtualFolder
 from embyclient.models.library_delete_info import LibraryDeleteInfo
 from embyclient.models.library_full_user_copy_data_options import LibraryFullUserCopyDataOptions
-from embyclient.models.library_item_link_type import LibraryItemLinkType
 from embyclient.models.library_media_folder import LibraryMediaFolder
 from embyclient.models.library_media_update_info import LibraryMediaUpdateInfo
 from embyclient.models.library_option_info import LibraryOptionInfo
@@ -350,12 +351,14 @@ from embyclient.models.run_ui_command import RunUICommand
 from embyclient.models.scroll_direction import ScrollDirection
 from embyclient.models.security_attestation_reply import SecurityAttestationReply
 from embyclient.models.segment_skip_mode import SegmentSkipMode
+from embyclient.models.serialization_json_string import SerializationJsonString
 from embyclient.models.series_info import SeriesInfo
 from embyclient.models.server_configuration import ServerConfiguration
 from embyclient.models.session_party_info import SessionPartyInfo
 from embyclient.models.session_party_info_result import SessionPartyInfoResult
 from embyclient.models.session_party_message import SessionPartyMessage
 from embyclient.models.session_party_session_info import SessionPartySessionInfo
+from embyclient.models.session_post_message import SessionPostMessage
 from embyclient.models.session_session_info import SessionSessionInfo
 from embyclient.models.session_user_info import SessionUserInfo
 from embyclient.models.sleep_timer_mode import SleepTimerMode

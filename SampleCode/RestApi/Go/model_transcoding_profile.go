@@ -7,6 +7,8 @@
 package embyclient
 
 type TranscodingProfile struct {
+	// All conditions must match the source for this profile to be considered.
+	ApplyConditions []ProfileCondition `json:"ApplyConditions,omitempty"`
 	Container string `json:"Container,omitempty"`
 	Type_ *DlnaProfileType `json:"Type,omitempty"`
 	VideoCodec string `json:"VideoCodec,omitempty"`

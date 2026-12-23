@@ -14,7 +14,7 @@ import ApiClient from "../ApiClient";
 /**
 * LogDownloadService service.
 * @module api/LogDownloadServiceApi
-* @version 4.11.0.27
+* @version 4.11.0.28
 */
 export default class LogDownloadServiceApi {
 

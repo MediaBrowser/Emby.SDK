@@ -27,6 +27,12 @@ namespace Emby.ApiClient.Model
         }
         
         /// <summary>
+        /// Gets or Sets Id
+        /// </summary>
+        /// <value>The Id.</value>
+        public long? Id { get; set; }
+
+        /// <summary>
         /// Gets or Sets DateTime
         /// </summary>
         /// <value>The DateTime.</value>
@@ -70,6 +76,7 @@ namespace Emby.ApiClient.Model
         {
             var sb = new StringBuilder();
             sb.Append("class SessionPartyMessage {\n");
+            sb.Append("  Id: ").Append(Id).Append("\n");
             sb.Append("  DateTime: ").Append(DateTime).Append("\n");
             sb.Append("  MessageTranslationKey: ").Append(MessageTranslationKey).Append("\n");
             sb.Append("  MessageTranslationArguments: ").Append(MessageTranslationArguments).Append("\n");
@@ -101,6 +108,11 @@ namespace Emby.ApiClient.Model
                 return false;
 
             return 
+                (
+                    this.Id == input.Id ||
+                    (this.Id != null &&
+                    this.Id.Equals(input.Id))
+                ) && 
                 (
                     this.DateTime == input.DateTime ||
                     (this.DateTime != null &&
@@ -143,6 +155,8 @@ namespace Emby.ApiClient.Model
             unchecked // Overflow is fine, just wrap
             {
                 int hashCode = 41;
+                if (this.Id != null)
+                    hashCode = hashCode * 59 + this.Id.GetHashCode();
                 if (this.DateTime != null)
                     hashCode = hashCode * 59 + this.DateTime.GetHashCode();
                 if (this.MessageTranslationKey != null)

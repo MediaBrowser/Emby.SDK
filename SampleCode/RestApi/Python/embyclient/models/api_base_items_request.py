@@ -49,7 +49,7 @@ class ApiBaseItemsRequest(object):
         'audio_languages': 'str',
         'subtitle_languages': 'str',
         'can_edit_items': 'bool',
-        'group_items_into': 'LibraryItemLinkType',
+        'group_items_into': 'EntitiesItemGroupingType',
         'is_standalone_special': 'bool',
         'min_width': 'int',
         'min_height': 'int',
@@ -804,7 +804,7 @@ class ApiBaseItemsRequest(object):
 
 
         :return: The group_items_into of this ApiBaseItemsRequest.  # noqa: E501
-        :rtype: LibraryItemLinkType
+        :rtype: EntitiesItemGroupingType
         """
         return self._group_items_into
 
@@ -814,7 +814,7 @@ class ApiBaseItemsRequest(object):
 
 
         :param group_items_into: The group_items_into of this ApiBaseItemsRequest.  # noqa: E501
-        :type: LibraryItemLinkType
+        :type: EntitiesItemGroupingType
         """
 
         self._group_items_into = group_items_into

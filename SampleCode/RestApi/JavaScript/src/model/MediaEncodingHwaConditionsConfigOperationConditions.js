@@ -14,7 +14,7 @@ import ApiClient from '../ApiClient';
 /**
 * The MediaEncodingHwaConditionsConfigOperationConditions model module.
 * @module model/MediaEncodingHwaConditionsConfigOperationConditions
-* @version 4.11.0.27
+* @version 4.11.0.28
 */
 export default class MediaEncodingHwaConditionsConfigOperationConditions {
     /**

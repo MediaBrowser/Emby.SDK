@@ -15,7 +15,7 @@ import UserDto from './UserDto';
 /**
 * The SessionPartyMessage model module.
 * @module model/SessionPartyMessage
-* @version 4.11.0.27
+* @version 4.11.0.28
 */
 export default class SessionPartyMessage {
     /**
@@ -42,6 +42,9 @@ export default class SessionPartyMessage {
             obj = obj || new SessionPartyMessage();
                         
             
+            if (data.hasOwnProperty('Id')) {
+                obj['Id'] = ApiClient.convertToType(data['Id'], 'Number');
+            }
             if (data.hasOwnProperty('DateTime')) {
                 obj['DateTime'] = ApiClient.convertToType(data['DateTime'], 'Date');
             }
@@ -64,6 +67,10 @@ export default class SessionPartyMessage {
         return obj;
     }
 
+    /**
+    * @member {Number} Id
+    */
+    'Id' = undefined;
     /**
     * @member {Date} DateTime
     */

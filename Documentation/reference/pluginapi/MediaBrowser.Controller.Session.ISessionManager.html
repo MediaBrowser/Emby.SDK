@@ -503,6 +503,68 @@
   </table>
   
   
+  <a id="MediaBrowser_Controller_Session_ISessionManager_GetPartyMessages_" data-uid="MediaBrowser.Controller.Session.ISessionManager.GetPartyMessages*"></a>
+  <h4 id="MediaBrowser_Controller_Session_ISessionManager_GetPartyMessages_MediaBrowser_Controller_Session_SessionInfo_System_String_System_Int32_System_Nullable_System_Int32__System_Boolean_" data-uid="MediaBrowser.Controller.Session.ISessionManager.GetPartyMessages(MediaBrowser.Controller.Session.SessionInfo,System.String,System.Int32,System.Nullable{System.Int32},System.Boolean)">GetPartyMessages(SessionInfo, String, Int32, Nullable&lt;Int32&gt;, Boolean)</h4>
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">QueryResult&lt;PartyMessage&gt; GetPartyMessages(SessionInfo sessionInfo, string partyId, int startIndex, int? limit, bool fromEnd)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="MediaBrowser.Controller.Session.SessionInfo.html">SessionInfo</a></td>
+        <td><span class="parametername">sessionInfo</span></td>
+        <td></td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.String</span></td>
+        <td><span class="parametername">partyId</span></td>
+        <td></td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Int32</span></td>
+        <td><span class="parametername">startIndex</span></td>
+        <td></td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Nullable</span>&lt;<span class="xref">System.Int32</span>&gt;</td>
+        <td><span class="parametername">limit</span></td>
+        <td></td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Boolean</span></td>
+        <td><span class="parametername">fromEnd</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 class="returns">Returns</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="MediaBrowser.Model.Querying.QueryResult-1.html">QueryResult</a>&lt;<a class="xref" href="MediaBrowser.Controller.Session.PartyMessage.html">PartyMessage</a>&gt;</td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  
+  
   <a id="MediaBrowser_Controller_Session_ISessionManager_GetSession_" data-uid="MediaBrowser.Controller.Session.ISessionManager.GetSession*"></a>
   <h4 id="MediaBrowser_Controller_Session_ISessionManager_GetSession_System_String_System_String_System_String_" data-uid="MediaBrowser.Controller.Session.ISessionManager.GetSession(System.String,System.String,System.String)">GetSession(String, String, String)</h4>
   <div class="markdown level1 summary"><p>Gets the session.</p>
@@ -738,12 +800,12 @@
   
   
   <a id="MediaBrowser_Controller_Session_ISessionManager_LeaveParty_" data-uid="MediaBrowser.Controller.Session.ISessionManager.LeaveParty*"></a>
-  <h4 id="MediaBrowser_Controller_Session_ISessionManager_LeaveParty_MediaBrowser_Controller_Session_SessionInfo_" data-uid="MediaBrowser.Controller.Session.ISessionManager.LeaveParty(MediaBrowser.Controller.Session.SessionInfo)">LeaveParty(SessionInfo)</h4>
+  <h4 id="MediaBrowser_Controller_Session_ISessionManager_LeaveParty_MediaBrowser_Controller_Session_SessionInfo_System_String_" data-uid="MediaBrowser.Controller.Session.ISessionManager.LeaveParty(MediaBrowser.Controller.Session.SessionInfo,System.String)">LeaveParty(SessionInfo, String)</h4>
   <div class="markdown level1 summary"></div>
   <div class="markdown level1 conceptual"></div>
   <h5 class="decalaration">Declaration</h5>
   <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">void LeaveParty(SessionInfo sessionInfo)</code></pre>
+    <pre><code class="lang-csharp hljs">void LeaveParty(SessionInfo sessionInfo, string partyId)</code></pre>
   </div>
   <h5 class="parameters">Parameters</h5>
   <table class="table table-bordered table-striped table-condensed">
@@ -758,6 +820,11 @@
       <tr>
         <td><a class="xref" href="MediaBrowser.Controller.Session.SessionInfo.html">SessionInfo</a></td>
         <td><span class="parametername">sessionInfo</span></td>
+        <td></td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.String</span></td>
+        <td><span class="parametername">partyId</span></td>
         <td></td>
       </tr>
     </tbody>
@@ -1465,12 +1532,12 @@
   
   
   <a id="MediaBrowser_Controller_Session_ISessionManager_PostMessage_" data-uid="MediaBrowser.Controller.Session.ISessionManager.PostMessage*"></a>
-  <h4 id="MediaBrowser_Controller_Session_ISessionManager_PostMessage_MediaBrowser_Controller_Session_SessionInfo_MediaBrowser_Controller_Session_PartyMessage_" data-uid="MediaBrowser.Controller.Session.ISessionManager.PostMessage(MediaBrowser.Controller.Session.SessionInfo,MediaBrowser.Controller.Session.PartyMessage)">PostMessage(SessionInfo, PartyMessage)</h4>
+  <h4 id="MediaBrowser_Controller_Session_ISessionManager_PostMessage_MediaBrowser_Controller_Session_SessionInfo_System_String_MediaBrowser_Controller_Session_PartyMessage_" data-uid="MediaBrowser.Controller.Session.ISessionManager.PostMessage(MediaBrowser.Controller.Session.SessionInfo,System.String,MediaBrowser.Controller.Session.PartyMessage)">PostMessage(SessionInfo, String, PartyMessage)</h4>
   <div class="markdown level1 summary"></div>
   <div class="markdown level1 conceptual"></div>
   <h5 class="decalaration">Declaration</h5>
   <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">void PostMessage(SessionInfo sessionInfo, PartyMessage message)</code></pre>
+    <pre><code class="lang-csharp hljs">void PostMessage(SessionInfo sessionInfo, string partyId, PartyMessage message)</code></pre>
   </div>
   <h5 class="parameters">Parameters</h5>
   <table class="table table-bordered table-striped table-condensed">
@@ -1485,6 +1552,11 @@
       <tr>
         <td><a class="xref" href="MediaBrowser.Controller.Session.SessionInfo.html">SessionInfo</a></td>
         <td><span class="parametername">sessionInfo</span></td>
+        <td></td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.String</span></td>
+        <td><span class="parametername">partyId</span></td>
         <td></td>
       </tr>
       <tr>

@@ -12,12 +12,12 @@
 import ApiClient from "../ApiClient";
 import QueryResultSessionPartyMessage from '../model/QueryResultSessionPartyMessage';
 import SessionPartyInfoResult from '../model/SessionPartyInfoResult';
-import SessionPartyMessage from '../model/SessionPartyMessage';
+import SessionPostMessage from '../model/SessionPostMessage';
 
 /**
 * PartyService service.
 * @module api/PartyServiceApi
-* @version 4.11.0.27
+* @version 4.11.0.28
 */
 export default class PartyServiceApi {
 
@@ -121,14 +121,18 @@ export default class PartyServiceApi {
     /**
      * Gets party messages
      * Requires authentication as user
+     * @param {Object} opts Optional parameters
      * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/QueryResultSessionPartyMessage} and HTTP response
      */
     getPartiesMessagesWithHttpInfo() {
+      opts = opts || {};
       let postBody = null;
 
       let pathParams = {
       };
       let queryParams = {
+        'PartyId': PartyId,
+        'FromEnd': opts['FromEnd']
       };
       let headerParams = {
       };
@@ -150,6 +154,7 @@ export default class PartyServiceApi {
     /**
      * Gets party messages
      * Requires authentication as user
+     * @param {Object} opts Optional parameters
      * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link module:model/QueryResultSessionPartyMessage}
      */
     getPartiesMessages() {
@@ -256,6 +261,7 @@ export default class PartyServiceApi {
       let pathParams = {
       };
       let queryParams = {
+        'PartyId': PartyId
       };
       let headerParams = {
       };

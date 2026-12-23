@@ -16109,6 +16109,9 @@ references:
 - uid: emby.restapi/getDevicesOptions
   name: getDevicesOptions
   href: reference/RestAPI/DeviceService/getDevicesOptions.html
+- uid: emby.restapi/getDevicesPremiere
+  name: getDevicesPremiere
+  href: reference/RestAPI/DeviceService/getDevicesPremiere.html
 - uid: emby.restapi/getDisplaypreferencesById
   name: getDisplaypreferencesById
   href: reference/RestAPI/DisplayPreferencesService/getDisplaypreferencesById.html
@@ -38495,12 +38498,30 @@ references:
   commentId: M:MediaBrowser.Common.Security.ISecurityManager.ForgetAttestedSession(System.String)
   fullName: MediaBrowser.Common.Security.ISecurityManager.ForgetAttestedSession(System.String)
   nameWithType: ISecurityManager.ForgetAttestedSession(String)
+- uid: MediaBrowser.Common.Security.ISecurityManager.GetPremiereDeviceHashes(System.Threading.CancellationToken)
+  name: GetPremiereDeviceHashes(CancellationToken)
+  href: reference/pluginapi/MediaBrowser.Common.Security.ISecurityManager.html#MediaBrowser_Common_Security_ISecurityManager_GetPremiereDeviceHashes_System_Threading_CancellationToken_
+  commentId: M:MediaBrowser.Common.Security.ISecurityManager.GetPremiereDeviceHashes(System.Threading.CancellationToken)
+  fullName: MediaBrowser.Common.Security.ISecurityManager.GetPremiereDeviceHashes(System.Threading.CancellationToken)
+  nameWithType: ISecurityManager.GetPremiereDeviceHashes(CancellationToken)
 - uid: MediaBrowser.Common.Security.ISecurityManager.GetRegistrationStatus(System.String,System.Threading.CancellationToken)
   name: GetRegistrationStatus(String, CancellationToken)
   href: reference/pluginapi/MediaBrowser.Common.Security.ISecurityManager.html#MediaBrowser_Common_Security_ISecurityManager_GetRegistrationStatus_System_String_System_Threading_CancellationToken_
   commentId: M:MediaBrowser.Common.Security.ISecurityManager.GetRegistrationStatus(System.String,System.Threading.CancellationToken)
   fullName: MediaBrowser.Common.Security.ISecurityManager.GetRegistrationStatus(System.String, System.Threading.CancellationToken)
   nameWithType: ISecurityManager.GetRegistrationStatus(String, CancellationToken)
+- uid: MediaBrowser.Common.Security.ISecurityManager.GetUnlockedDeviceIds
+  name: GetUnlockedDeviceIds()
+  href: reference/pluginapi/MediaBrowser.Common.Security.ISecurityManager.html#MediaBrowser_Common_Security_ISecurityManager_GetUnlockedDeviceIds
+  commentId: M:MediaBrowser.Common.Security.ISecurityManager.GetUnlockedDeviceIds
+  fullName: MediaBrowser.Common.Security.ISecurityManager.GetUnlockedDeviceIds()
+  nameWithType: ISecurityManager.GetUnlockedDeviceIds()
+- uid: MediaBrowser.Common.Security.ISecurityManager.HandleAppUnlockAsync(MediaBrowser.Model.Session.ISessionInfo,System.String,MediaBrowser.Model.Serialization.JsonString,System.Threading.CancellationToken)
+  name: HandleAppUnlockAsync(ISessionInfo, String, JsonString, CancellationToken)
+  href: reference/pluginapi/MediaBrowser.Common.Security.ISecurityManager.html#MediaBrowser_Common_Security_ISecurityManager_HandleAppUnlockAsync_MediaBrowser_Model_Session_ISessionInfo_System_String_MediaBrowser_Model_Serialization_JsonString_System_Threading_CancellationToken_
+  commentId: M:MediaBrowser.Common.Security.ISecurityManager.HandleAppUnlockAsync(MediaBrowser.Model.Session.ISessionInfo,System.String,MediaBrowser.Model.Serialization.JsonString,System.Threading.CancellationToken)
+  fullName: MediaBrowser.Common.Security.ISecurityManager.HandleAppUnlockAsync(MediaBrowser.Model.Session.ISessionInfo, System.String, MediaBrowser.Model.Serialization.JsonString, System.Threading.CancellationToken)
+  nameWithType: ISecurityManager.HandleAppUnlockAsync(ISessionInfo, String, JsonString, CancellationToken)
 - uid: MediaBrowser.Common.Security.ISecurityManager.HandleAttestationAsync(MediaBrowser.Model.Session.ISessionInfo,System.String,System.String,MediaBrowser.Model.Security.AttestationReply,System.Threading.CancellationToken)
   name: HandleAttestationAsync(ISessionInfo, String, String, AttestationReply, CancellationToken)
   href: reference/pluginapi/MediaBrowser.Common.Security.ISecurityManager.html#MediaBrowser_Common_Security_ISecurityManager_HandleAttestationAsync_MediaBrowser_Model_Session_ISessionInfo_System_String_System_String_MediaBrowser_Model_Security_AttestationReply_System_Threading_CancellationToken_
@@ -39647,6 +39668,12 @@ references:
   commentId: P:MediaBrowser.Controller.Api.BaseItemsRequest.CanEditItems
   fullName: MediaBrowser.Controller.Api.BaseItemsRequest.CanEditItems
   nameWithType: BaseItemsRequest.CanEditItems
+- uid: MediaBrowser.Controller.Api.BaseItemsRequest.ChannelNumber
+  name: ChannelNumber
+  href: reference/pluginapi/MediaBrowser.Controller.Api.BaseItemsRequest.html#MediaBrowser_Controller_Api_BaseItemsRequest_ChannelNumber
+  commentId: P:MediaBrowser.Controller.Api.BaseItemsRequest.ChannelNumber
+  fullName: MediaBrowser.Controller.Api.BaseItemsRequest.ChannelNumber
+  nameWithType: BaseItemsRequest.ChannelNumber
 - uid: MediaBrowser.Controller.Api.BaseItemsRequest.CollectionIds
   name: CollectionIds
   href: reference/pluginapi/MediaBrowser.Controller.Api.BaseItemsRequest.html#MediaBrowser_Controller_Api_BaseItemsRequest_CollectionIds
@@ -47290,6 +47317,15 @@ references:
   commentId: M:MediaBrowser.Controller.Entities.CollectionFolder.UpdateLibraryOptions(MediaBrowser.Model.Configuration.LibraryOptions)
   fullName: MediaBrowser.Controller.Entities.CollectionFolder.UpdateLibraryOptions(MediaBrowser.Model.Configuration.LibraryOptions)
   nameWithType: CollectionFolder.UpdateLibraryOptions(LibraryOptions)
+- uid: MediaBrowser.Controller.Entities.CollectionFolder.UpdateMediaPath(System.Int64,System.String,System.String,System.Collections.Generic.Dictionary{MediaBrowser.Controller.Entities.CollectionFolder,MediaBrowser.Model.Configuration.MediaPathInfo[]})
+  name: UpdateMediaPath(Int64, String, String, Dictionary<CollectionFolder, MediaPathInfo[]>)
+  href: reference/pluginapi/MediaBrowser.Controller.Entities.CollectionFolder.html#MediaBrowser_Controller_Entities_CollectionFolder_UpdateMediaPath_System_Int64_System_String_System_String_System_Collections_Generic_Dictionary_MediaBrowser_Controller_Entities_CollectionFolder_MediaBrowser_Model_Configuration_MediaPathInfo____
+  commentId: M:MediaBrowser.Controller.Entities.CollectionFolder.UpdateMediaPath(System.Int64,System.String,System.String,System.Collections.Generic.Dictionary{MediaBrowser.Controller.Entities.CollectionFolder,MediaBrowser.Model.Configuration.MediaPathInfo[]})
+  name.vb: UpdateMediaPath(Int64, String, String, Dictionary(Of CollectionFolder, MediaPathInfo()))
+  fullName: MediaBrowser.Controller.Entities.CollectionFolder.UpdateMediaPath(System.Int64, System.String, System.String, System.Collections.Generic.Dictionary<MediaBrowser.Controller.Entities.CollectionFolder, MediaBrowser.Model.Configuration.MediaPathInfo[]>)
+  fullName.vb: MediaBrowser.Controller.Entities.CollectionFolder.UpdateMediaPath(System.Int64, System.String, System.String, System.Collections.Generic.Dictionary(Of MediaBrowser.Controller.Entities.CollectionFolder, MediaBrowser.Model.Configuration.MediaPathInfo()))
+  nameWithType: CollectionFolder.UpdateMediaPath(Int64, String, String, Dictionary<CollectionFolder, MediaPathInfo[]>)
+  nameWithType.vb: CollectionFolder.UpdateMediaPath(Int64, String, String, Dictionary(Of CollectionFolder, MediaPathInfo()))
 - uid: MediaBrowser.Controller.Entities.CollectionFolder.ValidatesChildren
   name: ValidatesChildren
   href: reference/pluginapi/MediaBrowser.Controller.Entities.CollectionFolder.html#MediaBrowser_Controller_Entities_CollectionFolder_ValidatesChildren
@@ -48505,12 +48541,6 @@ references:
   commentId: P:MediaBrowser.Controller.Entities.InternalItemsQuery.AllowGlobalLists
   fullName: MediaBrowser.Controller.Entities.InternalItemsQuery.AllowGlobalLists
   nameWithType: InternalItemsQuery.AllowGlobalLists
-- uid: MediaBrowser.Controller.Entities.InternalItemsQuery.AllowGlobalPeople
-  name: AllowGlobalPeople
-  href: reference/pluginapi/MediaBrowser.Controller.Entities.InternalItemsQuery.html#MediaBrowser_Controller_Entities_InternalItemsQuery_AllowGlobalPeople
-  commentId: P:MediaBrowser.Controller.Entities.InternalItemsQuery.AllowGlobalPeople
-  fullName: MediaBrowser.Controller.Entities.InternalItemsQuery.AllowGlobalPeople
-  nameWithType: InternalItemsQuery.AllowGlobalPeople
 - uid: MediaBrowser.Controller.Entities.InternalItemsQuery.AllowOwnedItems
   name: AllowOwnedItems
   href: reference/pluginapi/MediaBrowser.Controller.Entities.InternalItemsQuery.html#MediaBrowser_Controller_Entities_InternalItemsQuery_AllowOwnedItems
@@ -48595,6 +48625,12 @@ references:
   commentId: P:MediaBrowser.Controller.Entities.InternalItemsQuery.CanEditItems
   fullName: MediaBrowser.Controller.Entities.InternalItemsQuery.CanEditItems
   nameWithType: InternalItemsQuery.CanEditItems
+- uid: MediaBrowser.Controller.Entities.InternalItemsQuery.ChannelNumber
+  name: ChannelNumber
+  href: reference/pluginapi/MediaBrowser.Controller.Entities.InternalItemsQuery.html#MediaBrowser_Controller_Entities_InternalItemsQuery_ChannelNumber
+  commentId: P:MediaBrowser.Controller.Entities.InternalItemsQuery.ChannelNumber
+  fullName: MediaBrowser.Controller.Entities.InternalItemsQuery.ChannelNumber
+  nameWithType: InternalItemsQuery.ChannelNumber
 - uid: MediaBrowser.Controller.Entities.InternalItemsQuery.CollectionIds
   name: CollectionIds
   href: reference/pluginapi/MediaBrowser.Controller.Entities.InternalItemsQuery.html#MediaBrowser_Controller_Entities_InternalItemsQuery_CollectionIds
@@ -49981,6 +50017,84 @@ references:
   commentId: M:MediaBrowser.Controller.Entities.ItemByNameExtensions.GetTaggedItemsResult(MediaBrowser.Controller.Entities.IItemByName,MediaBrowser.Controller.Entities.InternalItemsQuery,System.Threading.CancellationToken)
   fullName: MediaBrowser.Controller.Entities.ItemByNameExtensions.GetTaggedItemsResult(MediaBrowser.Controller.Entities.IItemByName, MediaBrowser.Controller.Entities.InternalItemsQuery, System.Threading.CancellationToken)
   nameWithType: ItemByNameExtensions.GetTaggedItemsResult(IItemByName, InternalItemsQuery, CancellationToken)
+- uid: MediaBrowser.Controller.Entities.ItemGroupingType
+  name: ItemGroupingType
+  href: reference/pluginapi/MediaBrowser.Controller.Entities.ItemGroupingType.html
+  commentId: T:MediaBrowser.Controller.Entities.ItemGroupingType
+  fullName: MediaBrowser.Controller.Entities.ItemGroupingType
+  nameWithType: ItemGroupingType
+- uid: MediaBrowser.Controller.Entities.ItemGroupingType.AlbumArtists
+  name: AlbumArtists
+  href: reference/pluginapi/MediaBrowser.Controller.Entities.ItemGroupingType.html#MediaBrowser_Controller_Entities_ItemGroupingType_AlbumArtists
+  commentId: F:MediaBrowser.Controller.Entities.ItemGroupingType.AlbumArtists
+  fullName: MediaBrowser.Controller.Entities.ItemGroupingType.AlbumArtists
+  nameWithType: ItemGroupingType.AlbumArtists
+- uid: MediaBrowser.Controller.Entities.ItemGroupingType.Albums
+  name: Albums
+  href: reference/pluginapi/MediaBrowser.Controller.Entities.ItemGroupingType.html#MediaBrowser_Controller_Entities_ItemGroupingType_Albums
+  commentId: F:MediaBrowser.Controller.Entities.ItemGroupingType.Albums
+  fullName: MediaBrowser.Controller.Entities.ItemGroupingType.Albums
+  nameWithType: ItemGroupingType.Albums
+- uid: MediaBrowser.Controller.Entities.ItemGroupingType.Artists
+  name: Artists
+  href: reference/pluginapi/MediaBrowser.Controller.Entities.ItemGroupingType.html#MediaBrowser_Controller_Entities_ItemGroupingType_Artists
+  commentId: F:MediaBrowser.Controller.Entities.ItemGroupingType.Artists
+  fullName: MediaBrowser.Controller.Entities.ItemGroupingType.Artists
+  nameWithType: ItemGroupingType.Artists
+- uid: MediaBrowser.Controller.Entities.ItemGroupingType.CollectionFolders
+  name: CollectionFolders
+  href: reference/pluginapi/MediaBrowser.Controller.Entities.ItemGroupingType.html#MediaBrowser_Controller_Entities_ItemGroupingType_CollectionFolders
+  commentId: F:MediaBrowser.Controller.Entities.ItemGroupingType.CollectionFolders
+  fullName: MediaBrowser.Controller.Entities.ItemGroupingType.CollectionFolders
+  nameWithType: ItemGroupingType.CollectionFolders
+- uid: MediaBrowser.Controller.Entities.ItemGroupingType.Collections
+  name: Collections
+  href: reference/pluginapi/MediaBrowser.Controller.Entities.ItemGroupingType.html#MediaBrowser_Controller_Entities_ItemGroupingType_Collections
+  commentId: F:MediaBrowser.Controller.Entities.ItemGroupingType.Collections
+  fullName: MediaBrowser.Controller.Entities.ItemGroupingType.Collections
+  nameWithType: ItemGroupingType.Collections
+- uid: MediaBrowser.Controller.Entities.ItemGroupingType.Composers
+  name: Composers
+  href: reference/pluginapi/MediaBrowser.Controller.Entities.ItemGroupingType.html#MediaBrowser_Controller_Entities_ItemGroupingType_Composers
+  commentId: F:MediaBrowser.Controller.Entities.ItemGroupingType.Composers
+  fullName: MediaBrowser.Controller.Entities.ItemGroupingType.Composers
+  nameWithType: ItemGroupingType.Composers
+- uid: MediaBrowser.Controller.Entities.ItemGroupingType.GameSystems
+  name: GameSystems
+  href: reference/pluginapi/MediaBrowser.Controller.Entities.ItemGroupingType.html#MediaBrowser_Controller_Entities_ItemGroupingType_GameSystems
+  commentId: F:MediaBrowser.Controller.Entities.ItemGroupingType.GameSystems
+  fullName: MediaBrowser.Controller.Entities.ItemGroupingType.GameSystems
+  nameWithType: ItemGroupingType.GameSystems
+- uid: MediaBrowser.Controller.Entities.ItemGroupingType.Genres
+  name: Genres
+  href: reference/pluginapi/MediaBrowser.Controller.Entities.ItemGroupingType.html#MediaBrowser_Controller_Entities_ItemGroupingType_Genres
+  commentId: F:MediaBrowser.Controller.Entities.ItemGroupingType.Genres
+  fullName: MediaBrowser.Controller.Entities.ItemGroupingType.Genres
+  nameWithType: ItemGroupingType.Genres
+- uid: MediaBrowser.Controller.Entities.ItemGroupingType.LiveTVSeries
+  name: LiveTVSeries
+  href: reference/pluginapi/MediaBrowser.Controller.Entities.ItemGroupingType.html#MediaBrowser_Controller_Entities_ItemGroupingType_LiveTVSeries
+  commentId: F:MediaBrowser.Controller.Entities.ItemGroupingType.LiveTVSeries
+  fullName: MediaBrowser.Controller.Entities.ItemGroupingType.LiveTVSeries
+  nameWithType: ItemGroupingType.LiveTVSeries
+- uid: MediaBrowser.Controller.Entities.ItemGroupingType.People
+  name: People
+  href: reference/pluginapi/MediaBrowser.Controller.Entities.ItemGroupingType.html#MediaBrowser_Controller_Entities_ItemGroupingType_People
+  commentId: F:MediaBrowser.Controller.Entities.ItemGroupingType.People
+  fullName: MediaBrowser.Controller.Entities.ItemGroupingType.People
+  nameWithType: ItemGroupingType.People
+- uid: MediaBrowser.Controller.Entities.ItemGroupingType.Studios
+  name: Studios
+  href: reference/pluginapi/MediaBrowser.Controller.Entities.ItemGroupingType.html#MediaBrowser_Controller_Entities_ItemGroupingType_Studios
+  commentId: F:MediaBrowser.Controller.Entities.ItemGroupingType.Studios
+  fullName: MediaBrowser.Controller.Entities.ItemGroupingType.Studios
+  nameWithType: ItemGroupingType.Studios
+- uid: MediaBrowser.Controller.Entities.ItemGroupingType.Tags
+  name: Tags
+  href: reference/pluginapi/MediaBrowser.Controller.Entities.ItemGroupingType.html#MediaBrowser_Controller_Entities_ItemGroupingType_Tags
+  commentId: F:MediaBrowser.Controller.Entities.ItemGroupingType.Tags
+  fullName: MediaBrowser.Controller.Entities.ItemGroupingType.Tags
+  nameWithType: ItemGroupingType.Tags
 - uid: MediaBrowser.Controller.Entities.ItemImageInfo
   name: ItemImageInfo
   href: reference/pluginapi/MediaBrowser.Controller.Entities.ItemImageInfo.html
@@ -54112,12 +54226,12 @@ references:
   fullName.vb: MediaBrowser.Controller.Library.ILibraryManager.UpdateListItems(MediaBrowser.Controller.Entities.BaseItem, MediaBrowser.Controller.Entities.LinkedChild())
   nameWithType: ILibraryManager.UpdateListItems(BaseItem, LinkedChild[])
   nameWithType.vb: ILibraryManager.UpdateListItems(BaseItem, LinkedChild())
-- uid: MediaBrowser.Controller.Library.ILibraryManager.UpdateMediaPath(System.Int64,MediaBrowser.Model.Configuration.MediaPathInfo)
-  name: UpdateMediaPath(Int64, MediaPathInfo)
-  href: reference/pluginapi/MediaBrowser.Controller.Library.ILibraryManager.html#MediaBrowser_Controller_Library_ILibraryManager_UpdateMediaPath_System_Int64_MediaBrowser_Model_Configuration_MediaPathInfo_
-  commentId: M:MediaBrowser.Controller.Library.ILibraryManager.UpdateMediaPath(System.Int64,MediaBrowser.Model.Configuration.MediaPathInfo)
-  fullName: MediaBrowser.Controller.Library.ILibraryManager.UpdateMediaPath(System.Int64, MediaBrowser.Model.Configuration.MediaPathInfo)
-  nameWithType: ILibraryManager.UpdateMediaPath(Int64, MediaPathInfo)
+- uid: MediaBrowser.Controller.Library.ILibraryManager.UpdateMediaPath(System.Int64,MediaBrowser.Model.Configuration.MediaPathInfo,System.String)
+  name: UpdateMediaPath(Int64, MediaPathInfo, String)
+  href: reference/pluginapi/MediaBrowser.Controller.Library.ILibraryManager.html#MediaBrowser_Controller_Library_ILibraryManager_UpdateMediaPath_System_Int64_MediaBrowser_Model_Configuration_MediaPathInfo_System_String_
+  commentId: M:MediaBrowser.Controller.Library.ILibraryManager.UpdateMediaPath(System.Int64,MediaBrowser.Model.Configuration.MediaPathInfo,System.String)
+  fullName: MediaBrowser.Controller.Library.ILibraryManager.UpdateMediaPath(System.Int64, MediaBrowser.Model.Configuration.MediaPathInfo, System.String)
+  nameWithType: ILibraryManager.UpdateMediaPath(Int64, MediaPathInfo, String)
 - uid: MediaBrowser.Controller.Library.ILibraryManager.UpdatePeople(MediaBrowser.Controller.Entities.BaseItem,System.Collections.Generic.List{MediaBrowser.Controller.Entities.PersonInfo},System.Boolean)
   name: UpdatePeople(BaseItem, List<PersonInfo>, Boolean)
   href: reference/pluginapi/MediaBrowser.Controller.Library.ILibraryManager.html#MediaBrowser_Controller_Library_ILibraryManager_UpdatePeople_MediaBrowser_Controller_Entities_BaseItem_System_Collections_Generic_List_MediaBrowser_Controller_Entities_PersonInfo__System_Boolean_
@@ -62360,6 +62474,15 @@ references:
   fullName.vb: MediaBrowser.Controller.Persistence.IItemRepository.UpdateListItems(MediaBrowser.Controller.Entities.BaseItem, MediaBrowser.Controller.Entities.LinkedChild())
   nameWithType: IItemRepository.UpdateListItems(BaseItem, LinkedChild[])
   nameWithType.vb: IItemRepository.UpdateListItems(BaseItem, LinkedChild())
+- uid: MediaBrowser.Controller.Persistence.IItemRepository.UpdateMediaPath(System.Int64,System.String,System.String,System.Int64,System.Collections.Generic.Dictionary{System.Int64,System.String})
+  name: UpdateMediaPath(Int64, String, String, Int64, Dictionary<Int64, String>)
+  href: reference/pluginapi/MediaBrowser.Controller.Persistence.IItemRepository.html#MediaBrowser_Controller_Persistence_IItemRepository_UpdateMediaPath_System_Int64_System_String_System_String_System_Int64_System_Collections_Generic_Dictionary_System_Int64_System_String__
+  commentId: M:MediaBrowser.Controller.Persistence.IItemRepository.UpdateMediaPath(System.Int64,System.String,System.String,System.Int64,System.Collections.Generic.Dictionary{System.Int64,System.String})
+  name.vb: UpdateMediaPath(Int64, String, String, Int64, Dictionary(Of Int64, String))
+  fullName: MediaBrowser.Controller.Persistence.IItemRepository.UpdateMediaPath(System.Int64, System.String, System.String, System.Int64, System.Collections.Generic.Dictionary<System.Int64, System.String>)
+  fullName.vb: MediaBrowser.Controller.Persistence.IItemRepository.UpdateMediaPath(System.Int64, System.String, System.String, System.Int64, System.Collections.Generic.Dictionary(Of System.Int64, System.String))
+  nameWithType: IItemRepository.UpdateMediaPath(Int64, String, String, Int64, Dictionary<Int64, String>)
+  nameWithType.vb: IItemRepository.UpdateMediaPath(Int64, String, String, Int64, Dictionary(Of Int64, String))
 - uid: MediaBrowser.Controller.Persistence.IItemRepository.UpdatePeople(System.Int64,System.Collections.Generic.List{MediaBrowser.Controller.Entities.PersonInfo})
   name: UpdatePeople(Int64, List<PersonInfo>)
   href: reference/pluginapi/MediaBrowser.Controller.Persistence.IItemRepository.html#MediaBrowser_Controller_Persistence_IItemRepository_UpdatePeople_System_Int64_System_Collections_Generic_List_MediaBrowser_Controller_Entities_PersonInfo__
@@ -66464,6 +66587,15 @@ references:
   commentId: M:MediaBrowser.Controller.Session.ISessionManager.GetPartyInfo(System.String)
   fullName: MediaBrowser.Controller.Session.ISessionManager.GetPartyInfo(System.String)
   nameWithType: ISessionManager.GetPartyInfo(String)
+- uid: MediaBrowser.Controller.Session.ISessionManager.GetPartyMessages(MediaBrowser.Controller.Session.SessionInfo,System.String,System.Int32,System.Nullable{System.Int32},System.Boolean)
+  name: GetPartyMessages(SessionInfo, String, Int32, Nullable<Int32>, Boolean)
+  href: reference/pluginapi/MediaBrowser.Controller.Session.ISessionManager.html#MediaBrowser_Controller_Session_ISessionManager_GetPartyMessages_MediaBrowser_Controller_Session_SessionInfo_System_String_System_Int32_System_Nullable_System_Int32__System_Boolean_
+  commentId: M:MediaBrowser.Controller.Session.ISessionManager.GetPartyMessages(MediaBrowser.Controller.Session.SessionInfo,System.String,System.Int32,System.Nullable{System.Int32},System.Boolean)
+  name.vb: GetPartyMessages(SessionInfo, String, Int32, Nullable(Of Int32), Boolean)
+  fullName: MediaBrowser.Controller.Session.ISessionManager.GetPartyMessages(MediaBrowser.Controller.Session.SessionInfo, System.String, System.Int32, System.Nullable<System.Int32>, System.Boolean)
+  fullName.vb: MediaBrowser.Controller.Session.ISessionManager.GetPartyMessages(MediaBrowser.Controller.Session.SessionInfo, System.String, System.Int32, System.Nullable(Of System.Int32), System.Boolean)
+  nameWithType: ISessionManager.GetPartyMessages(SessionInfo, String, Int32, Nullable<Int32>, Boolean)
+  nameWithType.vb: ISessionManager.GetPartyMessages(SessionInfo, String, Int32, Nullable(Of Int32), Boolean)
 - uid: MediaBrowser.Controller.Session.ISessionManager.GetSession(System.String,System.String,System.String)
   name: GetSession(String, String, String)
   href: reference/pluginapi/MediaBrowser.Controller.Session.ISessionManager.html#MediaBrowser_Controller_Session_ISessionManager_GetSession_System_String_System_String_System_String_
@@ -66488,12 +66620,12 @@ references:
   commentId: M:MediaBrowser.Controller.Session.ISessionManager.JoinParty(MediaBrowser.Controller.Session.SessionInfo,System.String)
   fullName: MediaBrowser.Controller.Session.ISessionManager.JoinParty(MediaBrowser.Controller.Session.SessionInfo, System.String)
   nameWithType: ISessionManager.JoinParty(SessionInfo, String)
-- uid: MediaBrowser.Controller.Session.ISessionManager.LeaveParty(MediaBrowser.Controller.Session.SessionInfo)
-  name: LeaveParty(SessionInfo)
-  href: reference/pluginapi/MediaBrowser.Controller.Session.ISessionManager.html#MediaBrowser_Controller_Session_ISessionManager_LeaveParty_MediaBrowser_Controller_Session_SessionInfo_
-  commentId: M:MediaBrowser.Controller.Session.ISessionManager.LeaveParty(MediaBrowser.Controller.Session.SessionInfo)
-  fullName: MediaBrowser.Controller.Session.ISessionManager.LeaveParty(MediaBrowser.Controller.Session.SessionInfo)
-  nameWithType: ISessionManager.LeaveParty(SessionInfo)
+- uid: MediaBrowser.Controller.Session.ISessionManager.LeaveParty(MediaBrowser.Controller.Session.SessionInfo,System.String)
+  name: LeaveParty(SessionInfo, String)
+  href: reference/pluginapi/MediaBrowser.Controller.Session.ISessionManager.html#MediaBrowser_Controller_Session_ISessionManager_LeaveParty_MediaBrowser_Controller_Session_SessionInfo_System_String_
+  commentId: M:MediaBrowser.Controller.Session.ISessionManager.LeaveParty(MediaBrowser.Controller.Session.SessionInfo,System.String)
+  fullName: MediaBrowser.Controller.Session.ISessionManager.LeaveParty(MediaBrowser.Controller.Session.SessionInfo, System.String)
+  nameWithType: ISessionManager.LeaveParty(SessionInfo, String)
 - uid: MediaBrowser.Controller.Session.ISessionManager.Logout(MediaBrowser.Controller.Security.AuthenticationInfo)
   name: Logout(AuthenticationInfo)
   href: reference/pluginapi/MediaBrowser.Controller.Session.ISessionManager.html#MediaBrowser_Controller_Session_ISessionManager_Logout_MediaBrowser_Controller_Security_AuthenticationInfo_
@@ -66626,12 +66758,12 @@ references:
   commentId: E:MediaBrowser.Controller.Session.ISessionManager.PlaybackStopped
   fullName: MediaBrowser.Controller.Session.ISessionManager.PlaybackStopped
   nameWithType: ISessionManager.PlaybackStopped
-- uid: MediaBrowser.Controller.Session.ISessionManager.PostMessage(MediaBrowser.Controller.Session.SessionInfo,MediaBrowser.Controller.Session.PartyMessage)
-  name: PostMessage(SessionInfo, PartyMessage)
-  href: reference/pluginapi/MediaBrowser.Controller.Session.ISessionManager.html#MediaBrowser_Controller_Session_ISessionManager_PostMessage_MediaBrowser_Controller_Session_SessionInfo_MediaBrowser_Controller_Session_PartyMessage_
-  commentId: M:MediaBrowser.Controller.Session.ISessionManager.PostMessage(MediaBrowser.Controller.Session.SessionInfo,MediaBrowser.Controller.Session.PartyMessage)
-  fullName: MediaBrowser.Controller.Session.ISessionManager.PostMessage(MediaBrowser.Controller.Session.SessionInfo, MediaBrowser.Controller.Session.PartyMessage)
-  nameWithType: ISessionManager.PostMessage(SessionInfo, PartyMessage)
+- uid: MediaBrowser.Controller.Session.ISessionManager.PostMessage(MediaBrowser.Controller.Session.SessionInfo,System.String,MediaBrowser.Controller.Session.PartyMessage)
+  name: PostMessage(SessionInfo, String, PartyMessage)
+  href: reference/pluginapi/MediaBrowser.Controller.Session.ISessionManager.html#MediaBrowser_Controller_Session_ISessionManager_PostMessage_MediaBrowser_Controller_Session_SessionInfo_System_String_MediaBrowser_Controller_Session_PartyMessage_
+  commentId: M:MediaBrowser.Controller.Session.ISessionManager.PostMessage(MediaBrowser.Controller.Session.SessionInfo,System.String,MediaBrowser.Controller.Session.PartyMessage)
+  fullName: MediaBrowser.Controller.Session.ISessionManager.PostMessage(MediaBrowser.Controller.Session.SessionInfo, System.String, MediaBrowser.Controller.Session.PartyMessage)
+  nameWithType: ISessionManager.PostMessage(SessionInfo, String, PartyMessage)
 - uid: MediaBrowser.Controller.Session.ISessionManager.RegisterPlaySession(MediaBrowser.Model.Session.PlaybackStartInfo,MediaBrowser.Controller.Session.SessionInfo,MediaBrowser.Controller.Session.PlaySessionInfo)
   name: RegisterPlaySession(PlaybackStartInfo, SessionInfo, PlaySessionInfo)
   href: reference/pluginapi/MediaBrowser.Controller.Session.ISessionManager.html#MediaBrowser_Controller_Session_ISessionManager_RegisterPlaySession_MediaBrowser_Model_Session_PlaybackStartInfo_MediaBrowser_Controller_Session_SessionInfo_MediaBrowser_Controller_Session_PlaySessionInfo_
@@ -66875,6 +67007,21 @@ references:
   commentId: T:MediaBrowser.Controller.Session.PartyInfo
   fullName: MediaBrowser.Controller.Session.PartyInfo
   nameWithType: PartyInfo
+- uid: MediaBrowser.Controller.Session.PartyInfo.AddMessage(MediaBrowser.Controller.Session.PartyMessage,System.Int32)
+  name: AddMessage(PartyMessage, Int32)
+  href: reference/pluginapi/MediaBrowser.Controller.Session.PartyInfo.html#MediaBrowser_Controller_Session_PartyInfo_AddMessage_MediaBrowser_Controller_Session_PartyMessage_System_Int32_
+  commentId: M:MediaBrowser.Controller.Session.PartyInfo.AddMessage(MediaBrowser.Controller.Session.PartyMessage,System.Int32)
+  fullName: MediaBrowser.Controller.Session.PartyInfo.AddMessage(MediaBrowser.Controller.Session.PartyMessage, System.Int32)
+  nameWithType: PartyInfo.AddMessage(PartyMessage, Int32)
+- uid: MediaBrowser.Controller.Session.PartyInfo.GetMessages(System.Int32,System.Nullable{System.Int32},System.Boolean)
+  name: GetMessages(Int32, Nullable<Int32>, Boolean)
+  href: reference/pluginapi/MediaBrowser.Controller.Session.PartyInfo.html#MediaBrowser_Controller_Session_PartyInfo_GetMessages_System_Int32_System_Nullable_System_Int32__System_Boolean_
+  commentId: M:MediaBrowser.Controller.Session.PartyInfo.GetMessages(System.Int32,System.Nullable{System.Int32},System.Boolean)
+  name.vb: GetMessages(Int32, Nullable(Of Int32), Boolean)
+  fullName: MediaBrowser.Controller.Session.PartyInfo.GetMessages(System.Int32, System.Nullable<System.Int32>, System.Boolean)
+  fullName.vb: MediaBrowser.Controller.Session.PartyInfo.GetMessages(System.Int32, System.Nullable(Of System.Int32), System.Boolean)
+  nameWithType: PartyInfo.GetMessages(Int32, Nullable<Int32>, Boolean)
+  nameWithType.vb: PartyInfo.GetMessages(Int32, Nullable(Of Int32), Boolean)
 - uid: MediaBrowser.Controller.Session.PartyInfo.Id
   name: Id
   href: reference/pluginapi/MediaBrowser.Controller.Session.PartyInfo.html#MediaBrowser_Controller_Session_PartyInfo_Id
@@ -66917,6 +67064,12 @@ references:
   commentId: P:MediaBrowser.Controller.Session.PartyInfo.Sessions
   fullName: MediaBrowser.Controller.Session.PartyInfo.Sessions
   nameWithType: PartyInfo.Sessions
+- uid: MediaBrowser.Controller.Session.PartyInfo.UpdateSessions
+  name: UpdateSessions()
+  href: reference/pluginapi/MediaBrowser.Controller.Session.PartyInfo.html#MediaBrowser_Controller_Session_PartyInfo_UpdateSessions
+  commentId: M:MediaBrowser.Controller.Session.PartyInfo.UpdateSessions
+  fullName: MediaBrowser.Controller.Session.PartyInfo.UpdateSessions()
+  nameWithType: PartyInfo.UpdateSessions()
 - uid: MediaBrowser.Controller.Session.PartyInfoResult
   name: PartyInfoResult
   href: reference/pluginapi/MediaBrowser.Controller.Session.PartyInfoResult.html
@@ -66929,6 +67082,12 @@ references:
   commentId: P:MediaBrowser.Controller.Session.PartyInfoResult.PartyInfo
   fullName: MediaBrowser.Controller.Session.PartyInfoResult.PartyInfo
   nameWithType: PartyInfoResult.PartyInfo
+- uid: MediaBrowser.Controller.Session.PartyInfoResult.SessionId
+  name: SessionId
+  href: reference/pluginapi/MediaBrowser.Controller.Session.PartyInfoResult.html#MediaBrowser_Controller_Session_PartyInfoResult_SessionId
+  commentId: P:MediaBrowser.Controller.Session.PartyInfoResult.SessionId
+  fullName: MediaBrowser.Controller.Session.PartyInfoResult.SessionId
+  nameWithType: PartyInfoResult.SessionId
 - uid: MediaBrowser.Controller.Session.PartyMessage
   name: PartyMessage
   href: reference/pluginapi/MediaBrowser.Controller.Session.PartyMessage.html
@@ -66941,6 +67100,12 @@ references:
   commentId: P:MediaBrowser.Controller.Session.PartyMessage.DateTime
   fullName: MediaBrowser.Controller.Session.PartyMessage.DateTime
   nameWithType: PartyMessage.DateTime
+- uid: MediaBrowser.Controller.Session.PartyMessage.Id
+  name: Id
+  href: reference/pluginapi/MediaBrowser.Controller.Session.PartyMessage.html#MediaBrowser_Controller_Session_PartyMessage_Id
+  commentId: P:MediaBrowser.Controller.Session.PartyMessage.Id
+  fullName: MediaBrowser.Controller.Session.PartyMessage.Id
+  nameWithType: PartyMessage.Id
 - uid: MediaBrowser.Controller.Session.PartyMessage.Message
   name: Message
   href: reference/pluginapi/MediaBrowser.Controller.Session.PartyMessage.html#MediaBrowser_Controller_Session_PartyMessage_Message
@@ -70502,6 +70667,12 @@ references:
   commentId: P:MediaBrowser.Model.Configuration.ServerConfiguration.OptimizeDatabaseOnShutdown
   fullName: MediaBrowser.Model.Configuration.ServerConfiguration.OptimizeDatabaseOnShutdown
   nameWithType: ServerConfiguration.OptimizeDatabaseOnShutdown
+- uid: MediaBrowser.Model.Configuration.ServerConfiguration.PartyMessageRetentionLimit
+  name: PartyMessageRetentionLimit
+  href: reference/pluginapi/MediaBrowser.Model.Configuration.ServerConfiguration.html#MediaBrowser_Model_Configuration_ServerConfiguration_PartyMessageRetentionLimit
+  commentId: P:MediaBrowser.Model.Configuration.ServerConfiguration.PartyMessageRetentionLimit
+  fullName: MediaBrowser.Model.Configuration.ServerConfiguration.PartyMessageRetentionLimit
+  nameWithType: ServerConfiguration.PartyMessageRetentionLimit
 - uid: MediaBrowser.Model.Configuration.ServerConfiguration.PathSubstitutions
   name: PathSubstitutions
   href: reference/pluginapi/MediaBrowser.Model.Configuration.ServerConfiguration.html#MediaBrowser_Model_Configuration_ServerConfiguration_PathSubstitutions
@@ -71195,6 +71366,12 @@ references:
   commentId: P:MediaBrowser.Model.Devices.DeviceInfo.IpAddress
   fullName: MediaBrowser.Model.Devices.DeviceInfo.IpAddress
   nameWithType: DeviceInfo.IpAddress
+- uid: MediaBrowser.Model.Devices.DeviceInfo.IsAppUnlocked
+  name: IsAppUnlocked
+  href: reference/pluginapi/MediaBrowser.Model.Devices.DeviceInfo.html#MediaBrowser_Model_Devices_DeviceInfo_IsAppUnlocked
+  commentId: P:MediaBrowser.Model.Devices.DeviceInfo.IsAppUnlocked
+  fullName: MediaBrowser.Model.Devices.DeviceInfo.IsAppUnlocked
+  nameWithType: DeviceInfo.IsAppUnlocked
 - uid: MediaBrowser.Model.Devices.DeviceInfo.LastUserId
   name: LastUserId
   href: reference/pluginapi/MediaBrowser.Model.Devices.DeviceInfo.html#MediaBrowser_Model_Devices_DeviceInfo_LastUserId
@@ -73022,6 +73199,12 @@ references:
   commentId: F:MediaBrowser.Model.Dlna.ProfileConditionValue.AudioSampleRate
   fullName: MediaBrowser.Model.Dlna.ProfileConditionValue.AudioSampleRate
   nameWithType: ProfileConditionValue.AudioSampleRate
+- uid: MediaBrowser.Model.Dlna.ProfileConditionValue.Container
+  name: Container
+  href: reference/pluginapi/MediaBrowser.Model.Dlna.ProfileConditionValue.html#MediaBrowser_Model_Dlna_ProfileConditionValue_Container
+  commentId: F:MediaBrowser.Model.Dlna.ProfileConditionValue.Container
+  fullName: MediaBrowser.Model.Dlna.ProfileConditionValue.Container
+  nameWithType: ProfileConditionValue.Container
 - uid: MediaBrowser.Model.Dlna.ProfileConditionValue.ExtendedVideoSubType
   name: ExtendedVideoSubType
   href: reference/pluginapi/MediaBrowser.Model.Dlna.ProfileConditionValue.html#MediaBrowser_Model_Dlna_ProfileConditionValue_ExtendedVideoSubType
@@ -73070,6 +73253,12 @@ references:
   commentId: F:MediaBrowser.Model.Dlna.ProfileConditionValue.IsInterlaced
   fullName: MediaBrowser.Model.Dlna.ProfileConditionValue.IsInterlaced
   nameWithType: ProfileConditionValue.IsInterlaced
+- uid: MediaBrowser.Model.Dlna.ProfileConditionValue.IsLiveStream
+  name: IsLiveStream
+  href: reference/pluginapi/MediaBrowser.Model.Dlna.ProfileConditionValue.html#MediaBrowser_Model_Dlna_ProfileConditionValue_IsLiveStream
+  commentId: F:MediaBrowser.Model.Dlna.ProfileConditionValue.IsLiveStream
+  fullName: MediaBrowser.Model.Dlna.ProfileConditionValue.IsLiveStream
+  nameWithType: ProfileConditionValue.IsLiveStream
 - uid: MediaBrowser.Model.Dlna.ProfileConditionValue.IsSecondaryAudio
   name: IsSecondaryAudio
   href: reference/pluginapi/MediaBrowser.Model.Dlna.ProfileConditionValue.html#MediaBrowser_Model_Dlna_ProfileConditionValue_IsSecondaryAudio
@@ -74021,6 +74210,12 @@ references:
   commentId: P:MediaBrowser.Model.Dlna.TranscodingProfile.AllowInterlacedVideoStreamCopy
   fullName: MediaBrowser.Model.Dlna.TranscodingProfile.AllowInterlacedVideoStreamCopy
   nameWithType: TranscodingProfile.AllowInterlacedVideoStreamCopy
+- uid: MediaBrowser.Model.Dlna.TranscodingProfile.ApplyConditions
+  name: ApplyConditions
+  href: reference/pluginapi/MediaBrowser.Model.Dlna.TranscodingProfile.html#MediaBrowser_Model_Dlna_TranscodingProfile_ApplyConditions
+  commentId: P:MediaBrowser.Model.Dlna.TranscodingProfile.ApplyConditions
+  fullName: MediaBrowser.Model.Dlna.TranscodingProfile.ApplyConditions
+  nameWithType: TranscodingProfile.ApplyConditions
 - uid: MediaBrowser.Model.Dlna.TranscodingProfile.AudioCodec
   name: AudioCodec
   href: reference/pluginapi/MediaBrowser.Model.Dlna.TranscodingProfile.html#MediaBrowser_Model_Dlna_TranscodingProfile_AudioCodec
@@ -74123,6 +74318,12 @@ references:
   commentId: P:MediaBrowser.Model.Dlna.TranscodingProfile.SegmentLength
   fullName: MediaBrowser.Model.Dlna.TranscodingProfile.SegmentLength
   nameWithType: TranscodingProfile.SegmentLength
+- uid: MediaBrowser.Model.Dlna.TranscodingProfile.SupportsVideoCodec(MediaBrowser.Model.Dto.MediaSourceInfo,MediaBrowser.Model.Entities.MediaStream)
+  name: SupportsVideoCodec(MediaSourceInfo, MediaStream)
+  href: reference/pluginapi/MediaBrowser.Model.Dlna.TranscodingProfile.html#MediaBrowser_Model_Dlna_TranscodingProfile_SupportsVideoCodec_MediaBrowser_Model_Dto_MediaSourceInfo_MediaBrowser_Model_Entities_MediaStream_
+  commentId: M:MediaBrowser.Model.Dlna.TranscodingProfile.SupportsVideoCodec(MediaBrowser.Model.Dto.MediaSourceInfo,MediaBrowser.Model.Entities.MediaStream)
+  fullName: MediaBrowser.Model.Dlna.TranscodingProfile.SupportsVideoCodec(MediaBrowser.Model.Dto.MediaSourceInfo, MediaBrowser.Model.Entities.MediaStream)
+  nameWithType: TranscodingProfile.SupportsVideoCodec(MediaSourceInfo, MediaStream)
 - uid: MediaBrowser.Model.Dlna.TranscodingProfile.TranscodeSeekInfo
   name: TranscodeSeekInfo
   href: reference/pluginapi/MediaBrowser.Model.Dlna.TranscodingProfile.html#MediaBrowser_Model_Dlna_TranscodingProfile_TranscodeSeekInfo
@@ -87670,6 +87871,42 @@ references:
   commentId: N:MediaBrowser.Model.Security
   fullName: MediaBrowser.Model.Security
   nameWithType: MediaBrowser.Model.Security
+- uid: MediaBrowser.Model.Security.AppUnlock
+  name: AppUnlock
+  href: reference/pluginapi/MediaBrowser.Model.Security.AppUnlock.html
+  commentId: T:MediaBrowser.Model.Security.AppUnlock
+  fullName: MediaBrowser.Model.Security.AppUnlock
+  nameWithType: AppUnlock
+- uid: MediaBrowser.Model.Security.AppUnlock.applicationId
+  name: applicationId
+  href: reference/pluginapi/MediaBrowser.Model.Security.AppUnlock.html#MediaBrowser_Model_Security_AppUnlock_applicationId
+  commentId: P:MediaBrowser.Model.Security.AppUnlock.applicationId
+  fullName: MediaBrowser.Model.Security.AppUnlock.applicationId
+  nameWithType: AppUnlock.applicationId
+- uid: MediaBrowser.Model.Security.AppUnlock.productId
+  name: productId
+  href: reference/pluginapi/MediaBrowser.Model.Security.AppUnlock.html#MediaBrowser_Model_Security_AppUnlock_productId
+  commentId: P:MediaBrowser.Model.Security.AppUnlock.productId
+  fullName: MediaBrowser.Model.Security.AppUnlock.productId
+  nameWithType: AppUnlock.productId
+- uid: MediaBrowser.Model.Security.AppUnlock.provider
+  name: provider
+  href: reference/pluginapi/MediaBrowser.Model.Security.AppUnlock.html#MediaBrowser_Model_Security_AppUnlock_provider
+  commentId: P:MediaBrowser.Model.Security.AppUnlock.provider
+  fullName: MediaBrowser.Model.Security.AppUnlock.provider
+  nameWithType: AppUnlock.provider
+- uid: MediaBrowser.Model.Security.AppUnlock.purchaseToken
+  name: purchaseToken
+  href: reference/pluginapi/MediaBrowser.Model.Security.AppUnlock.html#MediaBrowser_Model_Security_AppUnlock_purchaseToken
+  commentId: P:MediaBrowser.Model.Security.AppUnlock.purchaseToken
+  fullName: MediaBrowser.Model.Security.AppUnlock.purchaseToken
+  nameWithType: AppUnlock.purchaseToken
+- uid: MediaBrowser.Model.Security.AppUnlock.transactionId
+  name: transactionId
+  href: reference/pluginapi/MediaBrowser.Model.Security.AppUnlock.html#MediaBrowser_Model_Security_AppUnlock_transactionId
+  commentId: P:MediaBrowser.Model.Security.AppUnlock.transactionId
+  fullName: MediaBrowser.Model.Security.AppUnlock.transactionId
+  nameWithType: AppUnlock.transactionId
 - uid: MediaBrowser.Model.Security.AttestationReply
   name: AttestationReply
   href: reference/pluginapi/MediaBrowser.Model.Security.AttestationReply.html
@@ -88816,6 +89053,12 @@ references:
   commentId: P:MediaBrowser.Model.Session.ClientCapabilities.AppId
   fullName: MediaBrowser.Model.Session.ClientCapabilities.AppId
   nameWithType: ClientCapabilities.AppId
+- uid: MediaBrowser.Model.Session.ClientCapabilities.AppUnlock
+  name: AppUnlock
+  href: reference/pluginapi/MediaBrowser.Model.Session.ClientCapabilities.html#MediaBrowser_Model_Session_ClientCapabilities_AppUnlock
+  commentId: P:MediaBrowser.Model.Session.ClientCapabilities.AppUnlock
+  fullName: MediaBrowser.Model.Session.ClientCapabilities.AppUnlock
+  nameWithType: ClientCapabilities.AppUnlock
 - uid: MediaBrowser.Model.Session.ClientCapabilities.AttestationProvider
   name: AttestationProvider
   href: reference/pluginapi/MediaBrowser.Model.Session.ClientCapabilities.html#MediaBrowser_Model_Session_ClientCapabilities_AttestationProvider

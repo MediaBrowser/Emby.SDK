@@ -10,6 +10,7 @@ import (
 )
 
 type SessionPartyMessage struct {
+	Id int64 `json:"Id,omitempty"`
 	DateTime time.Time `json:"DateTime,omitempty"`
 	MessageTranslationKey string `json:"MessageTranslationKey,omitempty"`
 	MessageTranslationArguments []string `json:"MessageTranslationArguments,omitempty"`

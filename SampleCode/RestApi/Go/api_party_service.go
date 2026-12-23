@@ -14,6 +14,7 @@ import (
 	"net/url"
 	"strings"
 	"fmt"
+	"github.com/antihax/optional"
 )
 
 // Linger please
@@ -201,9 +202,17 @@ func (a *PartyServiceApiService) GetPartiesInfo(ctx context.Context) (SessionPar
 PartyServiceApiService Gets party messages
 Requires authentication as user
  * @param ctx context.Context - for authentication, logging, cancellation, deadlines, tracing, etc. Passed from http.Request or context.Background().
+ * @param partyId
+ * @param optional nil or *PartyServiceApiGetPartiesMessagesOpts - Optional Parameters:
+     * @param "FromEnd" (optional.Bool) -  Count StartIndex from the newest message and return the page in chronological order.
 @return QueryResultSessionPartyMessage
 */
-func (a *PartyServiceApiService) GetPartiesMessages(ctx context.Context) (QueryResultSessionPartyMessage, *http.Response, error) {
+
+type PartyServiceApiGetPartiesMessagesOpts struct {
+    FromEnd optional.Bool
+}
+
+func (a *PartyServiceApiService) GetPartiesMessages(ctx context.Context, partyId string, localVarOptionals *PartyServiceApiGetPartiesMessagesOpts) (QueryResultSessionPartyMessage, *http.Response, error) {
 	var (
 		localVarHttpMethod = strings.ToUpper("Get")
 		localVarPostBody   interface{}
@@ -219,6 +228,10 @@ func (a *PartyServiceApiService) GetPartiesMessages(ctx context.Context) (QueryR
 	localVarQueryParams := url.Values{}
 	localVarFormParams := url.Values{}
 
+	localVarQueryParams.Add("PartyId", parameterToString(partyId, ""))
+	if localVarOptionals != nil && localVarOptionals.FromEnd.IsSet() {
+		localVarQueryParams.Add("FromEnd", parameterToString(localVarOptionals.FromEnd.Value(), ""))
+	}
 	// to determine the Content-Type header
 	localVarHttpContentTypes := []string{}
 
@@ -491,9 +504,10 @@ func (a *PartyServiceApiService) PostPartiesByIdJoin(ctx context.Context, id str
 PartyServiceApiService Leaves a party
 Requires authentication as user
  * @param ctx context.Context - for authentication, logging, cancellation, deadlines, tracing, etc. Passed from http.Request or context.Background().
+ * @param partyId
 
 */
-func (a *PartyServiceApiService) PostPartiesLeave(ctx context.Context) (*http.Response, error) {
+func (a *PartyServiceApiService) PostPartiesLeave(ctx context.Context, partyId string) (*http.Response, error) {
 	var (
 		localVarHttpMethod = strings.ToUpper("Post")
 		localVarPostBody   interface{}
@@ -509,6 +523,7 @@ func (a *PartyServiceApiService) PostPartiesLeave(ctx context.Context) (*http.Re
 	localVarQueryParams := url.Values{}
 	localVarFormParams := url.Values{}
 
+	localVarQueryParams.Add("PartyId", parameterToString(partyId, ""))
 	// to determine the Content-Type header
 	localVarHttpContentTypes := []string{}
 
@@ -570,10 +585,10 @@ func (a *PartyServiceApiService) PostPartiesLeave(ctx context.Context) (*http.Re
 PartyServiceApiService Posts a message to the party
 Requires authentication as user
  * @param ctx context.Context - for authentication, logging, cancellation, deadlines, tracing, etc. Passed from http.Request or context.Background().
- * @param body PartyMessage: 
+ * @param body PostMessage
 
 */
-func (a *PartyServiceApiService) PostPartiesMessages(ctx context.Context, body SessionPartyMessage) (*http.Response, error) {
+func (a *PartyServiceApiService) PostPartiesMessages(ctx context.Context, body SessionPostMessage) (*http.Response, error) {
 	var (
 		localVarHttpMethod = strings.ToUpper("Post")
 		localVarPostBody   interface{}

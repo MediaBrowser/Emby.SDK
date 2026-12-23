@@ -71,6 +71,7 @@ namespace EmbyClient.Dotnet.Model
         /// <param name="enableOriginalTrackTitles">enableOriginalTrackTitles.</param>
         /// <param name="vacuumDatabaseOnStartup">vacuumDatabaseOnStartup.</param>
         /// <param name="simultaneousStreamLimit">simultaneousStreamLimit.</param>
+        /// <param name="partyMessageRetentionLimit">Maximum chat messages stored per party. Values below 10 are treated as 10..</param>
         /// <param name="databaseCacheSizeMB">databaseCacheSizeMB.</param>
         /// <param name="enableSqLiteMmio">enableSqLiteMmio.</param>
         /// <param name="enablePeopleLetterSubFolders">enablePeopleLetterSubFolders.</param>
@@ -96,7 +97,7 @@ namespace EmbyClient.Dotnet.Model
         /// <param name="runAtStartup">A value indicating whether \\[run at startup\\]..</param>
         /// <param name="isStartupWizardCompleted">A value indicating whether this instance is first run..</param>
         /// <param name="cachePath">The cache path..</param>
-        public ServerConfiguration(bool? enableUPnP = default(bool?), int? publicPort = default(int?), int? publicHttpsPort = default(int?), int? httpServerPortNumber = default(int?), int? httpsPortNumber = default(int?), bool? enableHttps = default(bool?), string certificatePath = default(string), string certificatePassword = default(string), string bannerText = default(string), bool? isPortAuthorized = default(bool?), bool? autoRunWebApp = default(bool?), bool? enableRemoteAccess = default(bool?), bool? validateImageTags = default(bool?), bool? logAllQueryTimes = default(bool?), bool? disableOutgoingIPv6 = default(bool?), bool? enableCaseSensitiveItemIds = default(bool?), string metadataPath = default(string), string metadataNetworkPath = default(string), string preferredMetadataLanguage = default(string), string metadataCountryCode = default(string), List<string> sortRemoveWords = default(List<string>), int? libraryMonitorDelaySeconds = default(int?), bool? enableDashboardResponseCaching = default(bool?), string dashboardSourcePath = default(string), ImageSavingConvention imageSavingConvention = default(ImageSavingConvention), bool? enableAutomaticRestart = default(bool?), string serverName = default(string), NetSocketsAddressFamily preferredDetectedRemoteAddressFamily = default(NetSocketsAddressFamily), string wanDdns = default(string), string uICulture = default(string), int? remoteClientBitrateLimit = default(int?), List<string> localNetworkSubnets = default(List<string>), List<string> localNetworkAddresses = default(List<string>), bool? enableExternalContentInSuggestions = default(bool?), bool? requireHttps = default(bool?), bool? isBehindProxy = default(bool?), List<string> remoteIPFilter = default(List<string>), bool? isRemoteIPFilterBlacklist = default(bool?), int? imageExtractionTimeoutMs = default(int?), List<PathSubstitution> pathSubstitutions = default(List<PathSubstitution>), List<string> uninstalledPlugins = default(List<string>), bool? collapseVideoFolders = default(bool?), bool? enableOriginalTrackTitles = default(bool?), bool? vacuumDatabaseOnStartup = default(bool?), int? simultaneousStreamLimit = default(int?), int? databaseCacheSizeMB = default(int?), bool? enableSqLiteMmio = default(bool?), bool? enablePeopleLetterSubFolders = default(bool?), bool? optimizeDatabaseOnShutdown = default(bool?), int? databaseAnalysisLimit = default(int?), int? maxLibraryDatabaseConnections = default(int?), int? maxAuthDbConnections = default(int?), int? maxOtherDbConnections = default(int?), bool? disableAsyncIO = default(bool?), bool? migratedToUserItemShares8 = default(bool?), bool? migratedLibraryOptionsToDb = default(bool?), bool? migratedSeriesDisplayOrder = default(bool?), bool? enableSavedMetadataForPeople = default(bool?), bool? tvChannelsRefreshed = default(bool?), ProxyHeaderMode proxyHeaderMode = default(ProxyHeaderMode), bool? isInMaintenanceMode = default(bool?), string maintenanceModeMessage = default(string), bool? keepLiveStreamFiles = default(bool?), bool? enableDebugLevelLogging = default(bool?), string revertDebugLogging = default(string), bool? enableAutoUpdate = default(bool?), int? logFileRetentionDays = default(int?), bool? runAtStartup = default(bool?), bool? isStartupWizardCompleted = default(bool?), string cachePath = default(string))
+        public ServerConfiguration(bool? enableUPnP = default(bool?), int? publicPort = default(int?), int? publicHttpsPort = default(int?), int? httpServerPortNumber = default(int?), int? httpsPortNumber = default(int?), bool? enableHttps = default(bool?), string certificatePath = default(string), string certificatePassword = default(string), string bannerText = default(string), bool? isPortAuthorized = default(bool?), bool? autoRunWebApp = default(bool?), bool? enableRemoteAccess = default(bool?), bool? validateImageTags = default(bool?), bool? logAllQueryTimes = default(bool?), bool? disableOutgoingIPv6 = default(bool?), bool? enableCaseSensitiveItemIds = default(bool?), string metadataPath = default(string), string metadataNetworkPath = default(string), string preferredMetadataLanguage = default(string), string metadataCountryCode = default(string), List<string> sortRemoveWords = default(List<string>), int? libraryMonitorDelaySeconds = default(int?), bool? enableDashboardResponseCaching = default(bool?), string dashboardSourcePath = default(string), ImageSavingConvention imageSavingConvention = default(ImageSavingConvention), bool? enableAutomaticRestart = default(bool?), string serverName = default(string), NetSocketsAddressFamily preferredDetectedRemoteAddressFamily = default(NetSocketsAddressFamily), string wanDdns = default(string), string uICulture = default(string), int? remoteClientBitrateLimit = default(int?), List<string> localNetworkSubnets = default(List<string>), List<string> localNetworkAddresses = default(List<string>), bool? enableExternalContentInSuggestions = default(bool?), bool? requireHttps = default(bool?), bool? isBehindProxy = default(bool?), List<string> remoteIPFilter = default(List<string>), bool? isRemoteIPFilterBlacklist = default(bool?), int? imageExtractionTimeoutMs = default(int?), List<PathSubstitution> pathSubstitutions = default(List<PathSubstitution>), List<string> uninstalledPlugins = default(List<string>), bool? collapseVideoFolders = default(bool?), bool? enableOriginalTrackTitles = default(bool?), bool? vacuumDatabaseOnStartup = default(bool?), int? simultaneousStreamLimit = default(int?), int? partyMessageRetentionLimit = default(int?), int? databaseCacheSizeMB = default(int?), bool? enableSqLiteMmio = default(bool?), bool? enablePeopleLetterSubFolders = default(bool?), bool? optimizeDatabaseOnShutdown = default(bool?), int? databaseAnalysisLimit = default(int?), int? maxLibraryDatabaseConnections = default(int?), int? maxAuthDbConnections = default(int?), int? maxOtherDbConnections = default(int?), bool? disableAsyncIO = default(bool?), bool? migratedToUserItemShares8 = default(bool?), bool? migratedLibraryOptionsToDb = default(bool?), bool? migratedSeriesDisplayOrder = default(bool?), bool? enableSavedMetadataForPeople = default(bool?), bool? tvChannelsRefreshed = default(bool?), ProxyHeaderMode proxyHeaderMode = default(ProxyHeaderMode), bool? isInMaintenanceMode = default(bool?), string maintenanceModeMessage = default(string), bool? keepLiveStreamFiles = default(bool?), bool? enableDebugLevelLogging = default(bool?), string revertDebugLogging = default(string), bool? enableAutoUpdate = default(bool?), int? logFileRetentionDays = default(int?), bool? runAtStartup = default(bool?), bool? isStartupWizardCompleted = default(bool?), string cachePath = default(string))
         {
             this.EnableUPnP = enableUPnP;
             this.PublicPort = publicPort;
@@ -143,6 +144,7 @@ namespace EmbyClient.Dotnet.Model
             this.EnableOriginalTrackTitles = enableOriginalTrackTitles;
             this.VacuumDatabaseOnStartup = vacuumDatabaseOnStartup;
             this.SimultaneousStreamLimit = simultaneousStreamLimit;
+            this.PartyMessageRetentionLimit = partyMessageRetentionLimit;
             this.DatabaseCacheSizeMB = databaseCacheSizeMB;
             this.EnableSqLiteMmio = enableSqLiteMmio;
             this.EnablePeopleLetterSubFolders = enablePeopleLetterSubFolders;
@@ -457,6 +459,13 @@ namespace EmbyClient.Dotnet.Model
         public int? SimultaneousStreamLimit { get; set; }
 
         /// <summary>
+        /// Maximum chat messages stored per party. Values below 10 are treated as 10.
+        /// </summary>
+        /// <value>Maximum chat messages stored per party. Values below 10 are treated as 10.</value>
+        [DataMember(Name="PartyMessageRetentionLimit", EmitDefaultValue=false)]
+        public int? PartyMessageRetentionLimit { get; set; }
+
+        /// <summary>
         /// Gets or Sets DatabaseCacheSizeMB
         /// </summary>
         [DataMember(Name="DatabaseCacheSizeMB", EmitDefaultValue=false)]
@@ -665,6 +674,7 @@ namespace EmbyClient.Dotnet.Model
             sb.Append("  EnableOriginalTrackTitles: ").Append(EnableOriginalTrackTitles).Append("\n");
             sb.Append("  VacuumDatabaseOnStartup: ").Append(VacuumDatabaseOnStartup).Append("\n");
             sb.Append("  SimultaneousStreamLimit: ").Append(SimultaneousStreamLimit).Append("\n");
+            sb.Append("  PartyMessageRetentionLimit: ").Append(PartyMessageRetentionLimit).Append("\n");
             sb.Append("  DatabaseCacheSizeMB: ").Append(DatabaseCacheSizeMB).Append("\n");
             sb.Append("  EnableSqLiteMmio: ").Append(EnableSqLiteMmio).Append("\n");
             sb.Append("  EnablePeopleLetterSubFolders: ").Append(EnablePeopleLetterSubFolders).Append("\n");
@@ -956,6 +966,11 @@ namespace EmbyClient.Dotnet.Model
                     this.SimultaneousStreamLimit.Equals(input.SimultaneousStreamLimit))
                 ) && 
                 (
+                    this.PartyMessageRetentionLimit == input.PartyMessageRetentionLimit ||
+                    (this.PartyMessageRetentionLimit != null &&
+                    this.PartyMessageRetentionLimit.Equals(input.PartyMessageRetentionLimit))
+                ) && 
+                (
                     this.DatabaseCacheSizeMB == input.DatabaseCacheSizeMB ||
                     (this.DatabaseCacheSizeMB != null &&
                     this.DatabaseCacheSizeMB.Equals(input.DatabaseCacheSizeMB))
@@ -1181,6 +1196,8 @@ namespace EmbyClient.Dotnet.Model
                     hashCode = hashCode * 59 + this.VacuumDatabaseOnStartup.GetHashCode();
                 if (this.SimultaneousStreamLimit != null)
                     hashCode = hashCode * 59 + this.SimultaneousStreamLimit.GetHashCode();
+                if (this.PartyMessageRetentionLimit != null)
+                    hashCode = hashCode * 59 + this.PartyMessageRetentionLimit.GetHashCode();
                 if (this.DatabaseCacheSizeMB != null)
                     hashCode = hashCode * 59 + this.DatabaseCacheSizeMB.GetHashCode();
                 if (this.EnableSqLiteMmio != null)

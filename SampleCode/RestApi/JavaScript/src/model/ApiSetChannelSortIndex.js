@@ -14,7 +14,7 @@ import ApiClient from '../ApiClient';
 /**
 * The ApiSetChannelSortIndex model module.
 * @module model/ApiSetChannelSortIndex
-* @version 4.11.0.27
+* @version 4.11.0.28
 */
 export default class ApiSetChannelSortIndex {
     /**

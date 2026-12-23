@@ -12,11 +12,12 @@
 import ApiClient from '../ApiClient';
 import DeviceProfile from './DeviceProfile';
 import SecurityAttestationReply from './SecurityAttestationReply';
+import SerializationJsonString from './SerializationJsonString';
 
 /**
 * The ClientCapabilities model module.
 * @module model/ClientCapabilities
-* @version 4.11.0.27
+* @version 4.11.0.28
 */
 export default class ClientCapabilities {
     /**
@@ -70,6 +71,9 @@ export default class ClientCapabilities {
             if (data.hasOwnProperty('AppId')) {
                 obj['AppId'] = ApiClient.convertToType(data['AppId'], 'String');
             }
+            if (data.hasOwnProperty('AppUnlock')) {
+                obj['AppUnlock'] = SerializationJsonString.constructFromObject(data['AppUnlock']);
+            }
             if (data.hasOwnProperty('AttestationProvider')) {
                 obj['AttestationProvider'] = ApiClient.convertToType(data['AttestationProvider'], 'String');
             }
@@ -116,6 +120,10 @@ export default class ClientCapabilities {
     * @member {String} AppId
     */
     'AppId' = undefined;
+    /**
+    * @member {module:model/SerializationJsonString} AppUnlock
+    */
+    'AppUnlock' = undefined;
     /**
     * @member {String} AttestationProvider
     */

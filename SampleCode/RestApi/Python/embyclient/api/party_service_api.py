@@ -193,43 +193,47 @@ class PartyServiceApi(object):
             _request_timeout=params.get('_request_timeout'),
             collection_formats=collection_formats)
 
-    def get_parties_messages(self, **kwargs):  # noqa: E501
+    def get_parties_messages(self, party_id, **kwargs):  # noqa: E501
         """Gets party messages  # noqa: E501
 
         Requires authentication as user  # noqa: E501
         This method makes a synchronous HTTP request by default. To make an
         asynchronous HTTP request, please pass async_req=True
-        >>> thread = api.get_parties_messages(async_req=True)
+        >>> thread = api.get_parties_messages(party_id, async_req=True)
         >>> result = thread.get()
 
         :param async_req bool
+        :param str party_id: (required)
+        :param bool from_end: Count StartIndex from the newest message and return the page in chronological order.
         :return: QueryResultSessionPartyMessage
                  If the method is called asynchronously,
                  returns the request thread.
         """
         kwargs['_return_http_data_only'] = True
         if kwargs.get('async_req'):
-            return self.get_parties_messages_with_http_info(**kwargs)  # noqa: E501
+            return self.get_parties_messages_with_http_info(party_id, **kwargs)  # noqa: E501
         else:
-            (data) = self.get_parties_messages_with_http_info(**kwargs)  # noqa: E501
+            (data) = self.get_parties_messages_with_http_info(party_id, **kwargs)  # noqa: E501
             return data
 
-    def get_parties_messages_with_http_info(self, **kwargs):  # noqa: E501
+    def get_parties_messages_with_http_info(self, party_id, **kwargs):  # noqa: E501
         """Gets party messages  # noqa: E501
 
         Requires authentication as user  # noqa: E501
         This method makes a synchronous HTTP request by default. To make an
         asynchronous HTTP request, please pass async_req=True
-        >>> thread = api.get_parties_messages_with_http_info(async_req=True)
+        >>> thread = api.get_parties_messages_with_http_info(party_id, async_req=True)
         >>> result = thread.get()
 
         :param async_req bool
+        :param str party_id: (required)
+        :param bool from_end: Count StartIndex from the newest message and return the page in chronological order.
         :return: QueryResultSessionPartyMessage
                  If the method is called asynchronously,
                  returns the request thread.
         """
 
-        all_params = []  # noqa: E501
+        all_params = ['party_id', 'from_end']  # noqa: E501
         all_params.append('async_req')
         all_params.append('_return_http_data_only')
         all_params.append('_preload_content')
@@ -244,12 +248,20 @@ class PartyServiceApi(object):
                 )
             params[key] = val
         del params['kwargs']
+        # verify the required parameter 'party_id' is set
+        if ('party_id' not in params or
+                params['party_id'] is None):
+            raise ValueError("Missing the required parameter `party_id` when calling `get_parties_messages`")  # noqa: E501
 
         collection_formats = {}
 
         path_params = {}
 
         query_params = []
+        if 'party_id' in params:
+            query_params.append(('PartyId', params['party_id']))  # noqa: E501
+        if 'from_end' in params:
+            query_params.append(('FromEnd', params['from_end']))  # noqa: E501
 
         header_params = {}
 
@@ -462,43 +474,45 @@ class PartyServiceApi(object):
             _request_timeout=params.get('_request_timeout'),
             collection_formats=collection_formats)
 
-    def post_parties_leave(self, **kwargs):  # noqa: E501
+    def post_parties_leave(self, party_id, **kwargs):  # noqa: E501
         """Leaves a party  # noqa: E501
 
         Requires authentication as user  # noqa: E501
         This method makes a synchronous HTTP request by default. To make an
         asynchronous HTTP request, please pass async_req=True
-        >>> thread = api.post_parties_leave(async_req=True)
+        >>> thread = api.post_parties_leave(party_id, async_req=True)
         >>> result = thread.get()
 
         :param async_req bool
+        :param str party_id: (required)
         :return: None
                  If the method is called asynchronously,
                  returns the request thread.
         """
         kwargs['_return_http_data_only'] = True
         if kwargs.get('async_req'):
-            return self.post_parties_leave_with_http_info(**kwargs)  # noqa: E501
+            return self.post_parties_leave_with_http_info(party_id, **kwargs)  # noqa: E501
         else:
-            (data) = self.post_parties_leave_with_http_info(**kwargs)  # noqa: E501
+            (data) = self.post_parties_leave_with_http_info(party_id, **kwargs)  # noqa: E501
             return data
 
-    def post_parties_leave_with_http_info(self, **kwargs):  # noqa: E501
+    def post_parties_leave_with_http_info(self, party_id, **kwargs):  # noqa: E501
         """Leaves a party  # noqa: E501
 
         Requires authentication as user  # noqa: E501
         This method makes a synchronous HTTP request by default. To make an
         asynchronous HTTP request, please pass async_req=True
-        >>> thread = api.post_parties_leave_with_http_info(async_req=True)
+        >>> thread = api.post_parties_leave_with_http_info(party_id, async_req=True)
         >>> result = thread.get()
 
         :param async_req bool
+        :param str party_id: (required)
         :return: None
                  If the method is called asynchronously,
                  returns the request thread.
         """
 
-        all_params = []  # noqa: E501
+        all_params = ['party_id']  # noqa: E501
         all_params.append('async_req')
         all_params.append('_return_http_data_only')
         all_params.append('_preload_content')
@@ -513,12 +527,18 @@ class PartyServiceApi(object):
                 )
             params[key] = val
         del params['kwargs']
+        # verify the required parameter 'party_id' is set
+        if ('party_id' not in params or
+                params['party_id'] is None):
+            raise ValueError("Missing the required parameter `party_id` when calling `post_parties_leave`")  # noqa: E501
 
         collection_formats = {}
 
         path_params = {}
 
         query_params = []
+        if 'party_id' in params:
+            query_params.append(('PartyId', params['party_id']))  # noqa: E501
 
         header_params = {}
 
@@ -555,7 +575,7 @@ class PartyServiceApi(object):
         >>> result = thread.get()
 
         :param async_req bool
-        :param SessionPartyMessage body: PartyMessage:  (required)
+        :param SessionPostMessage body: PostMessage (required)
         :return: None
                  If the method is called asynchronously,
                  returns the request thread.
@@ -577,7 +597,7 @@ class PartyServiceApi(object):
         >>> result = thread.get()
 
         :param async_req bool
-        :param SessionPartyMessage body: PartyMessage:  (required)
+        :param SessionPostMessage body: PostMessage (required)
         :return: None
                  If the method is called asynchronously,
                  returns the request thread.

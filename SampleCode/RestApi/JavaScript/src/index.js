@@ -63,6 +63,7 @@ import DevicesContentUploadHistory from './model/DevicesContentUploadHistory';
 import DevicesDeviceInfo from './model/DevicesDeviceInfo';
 import DevicesDeviceOptions from './model/DevicesDeviceOptions';
 import DevicesLocalFileInfo from './model/DevicesLocalFileInfo';
+import DevicesPremiereDeviceInfo from './model/DevicesPremiereDeviceInfo';
 import DirectPlayProfile from './model/DirectPlayProfile';
 import DisplayPreferences from './model/DisplayPreferences';
 import DlnaProfileType from './model/DlnaProfileType';
@@ -80,6 +81,7 @@ import EditorsEditorButtonItem from './model/EditorsEditorButtonItem';
 import EditorsEditorRoot from './model/EditorsEditorRoot';
 import ElementsIconNames from './model/ElementsIconNames';
 import EncodingContext from './model/EncodingContext';
+import EntitiesItemGroupingType from './model/EntitiesItemGroupingType';
 import EntitiesTVSeriesOrderInfo from './model/EntitiesTVSeriesOrderInfo';
 import EnumsUICommandType from './model/EnumsUICommandType';
 import EnumsUIViewType from './model/EnumsUIViewType';
@@ -119,7 +121,6 @@ import LibraryAddMediaPath from './model/LibraryAddMediaPath';
 import LibraryAddVirtualFolder from './model/LibraryAddVirtualFolder';
 import LibraryDeleteInfo from './model/LibraryDeleteInfo';
 import LibraryFullUserCopyDataOptions from './model/LibraryFullUserCopyDataOptions';
-import LibraryItemLinkType from './model/LibraryItemLinkType';
 import LibraryMediaFolder from './model/LibraryMediaFolder';
 import LibraryMediaUpdateInfo from './model/LibraryMediaUpdateInfo';
 import LibraryOptionInfo from './model/LibraryOptionInfo';
@@ -277,12 +278,14 @@ import RunUICommand from './model/RunUICommand';
 import ScrollDirection from './model/ScrollDirection';
 import SecurityAttestationReply from './model/SecurityAttestationReply';
 import SegmentSkipMode from './model/SegmentSkipMode';
+import SerializationJsonString from './model/SerializationJsonString';
 import SeriesInfo from './model/SeriesInfo';
 import ServerConfiguration from './model/ServerConfiguration';
 import SessionPartyInfo from './model/SessionPartyInfo';
 import SessionPartyInfoResult from './model/SessionPartyInfoResult';
 import SessionPartyMessage from './model/SessionPartyMessage';
 import SessionPartySessionInfo from './model/SessionPartySessionInfo';
+import SessionPostMessage from './model/SessionPostMessage';
 import SessionSessionInfo from './model/SessionSessionInfo';
 import SessionUserInfo from './model/SessionUserInfo';
 import SleepTimerMode from './model/SleepTimerMode';
@@ -459,7 +462,7 @@ import WebAppServiceApi from './api/WebAppServiceApi';
 * </pre>
 * </p>
 * @module index
-* @version 4.11.0.27
+* @version 4.11.0.28
 */
 export {
     /**
@@ -787,6 +790,12 @@ export {
     DevicesLocalFileInfo,
 
     /**
+     * The DevicesPremiereDeviceInfo model constructor.
+     * @property {module:model/DevicesPremiereDeviceInfo}
+     */
+    DevicesPremiereDeviceInfo,
+
+    /**
      * The DirectPlayProfile model constructor.
      * @property {module:model/DirectPlayProfile}
      */
@@ -887,6 +896,12 @@ export {
      * @property {module:model/EncodingContext}
      */
     EncodingContext,
+
+    /**
+     * The EntitiesItemGroupingType model constructor.
+     * @property {module:model/EntitiesItemGroupingType}
+     */
+    EntitiesItemGroupingType,
 
     /**
      * The EntitiesTVSeriesOrderInfo model constructor.
@@ -1121,12 +1136,6 @@ export {
      * @property {module:model/LibraryFullUserCopyDataOptions}
      */
     LibraryFullUserCopyDataOptions,
-
-    /**
-     * The LibraryItemLinkType model constructor.
-     * @property {module:model/LibraryItemLinkType}
-     */
-    LibraryItemLinkType,
 
     /**
      * The LibraryMediaFolder model constructor.
@@ -2071,6 +2080,12 @@ export {
     SegmentSkipMode,
 
     /**
+     * The SerializationJsonString model constructor.
+     * @property {module:model/SerializationJsonString}
+     */
+    SerializationJsonString,
+
+    /**
      * The SeriesInfo model constructor.
      * @property {module:model/SeriesInfo}
      */
@@ -2105,6 +2120,12 @@ export {
      * @property {module:model/SessionPartySessionInfo}
      */
     SessionPartySessionInfo,
+
+    /**
+     * The SessionPostMessage model constructor.
+     * @property {module:model/SessionPostMessage}
+     */
+    SessionPostMessage,
 
     /**
      * The SessionSessionInfo model constructor.

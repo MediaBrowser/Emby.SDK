@@ -69,6 +69,8 @@ type ServerConfiguration struct {
 	EnableOriginalTrackTitles bool `json:"EnableOriginalTrackTitles,omitempty"`
 	VacuumDatabaseOnStartup bool `json:"VacuumDatabaseOnStartup,omitempty"`
 	SimultaneousStreamLimit int32 `json:"SimultaneousStreamLimit,omitempty"`
+	// Maximum chat messages stored per party. Values below 10 are treated as 10.
+	PartyMessageRetentionLimit int32 `json:"PartyMessageRetentionLimit,omitempty"`
 	DatabaseCacheSizeMB int32 `json:"DatabaseCacheSizeMB,omitempty"`
 	EnableSqLiteMmio bool `json:"EnableSqLiteMmio,omitempty"`
 	EnablePeopleLetterSubFolders bool `json:"EnablePeopleLetterSubFolders,omitempty"`

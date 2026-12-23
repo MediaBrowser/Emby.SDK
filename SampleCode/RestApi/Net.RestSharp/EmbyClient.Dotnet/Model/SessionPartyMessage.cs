@@ -26,14 +26,16 @@ namespace EmbyClient.Dotnet.Model
         /// <summary>
         /// Initializes a new instance of the <see cref="SessionPartyMessage" /> class.
         /// </summary>
+        /// <param name="id">id.</param>
         /// <param name="dateTime">dateTime.</param>
         /// <param name="messageTranslationKey">messageTranslationKey.</param>
         /// <param name="messageTranslationArguments">messageTranslationArguments.</param>
         /// <param name="message">message.</param>
         /// <param name="userId">userId.</param>
         /// <param name="user">user.</param>
-        public SessionPartyMessage(DateTimeOffset? dateTime = default(DateTimeOffset?), string messageTranslationKey = default(string), List<string> messageTranslationArguments = default(List<string>), string message = default(string), long? userId = default(long?), UserDto user = default(UserDto))
+        public SessionPartyMessage(long? id = default(long?), DateTimeOffset? dateTime = default(DateTimeOffset?), string messageTranslationKey = default(string), List<string> messageTranslationArguments = default(List<string>), string message = default(string), long? userId = default(long?), UserDto user = default(UserDto))
         {
+            this.Id = id;
             this.DateTime = dateTime;
             this.MessageTranslationKey = messageTranslationKey;
             this.MessageTranslationArguments = messageTranslationArguments;
@@ -42,6 +44,12 @@ namespace EmbyClient.Dotnet.Model
             this.User = user;
         }
         
+        /// <summary>
+        /// Gets or Sets Id
+        /// </summary>
+        [DataMember(Name="Id", EmitDefaultValue=false)]
+        public long? Id { get; set; }
+
         /// <summary>
         /// Gets or Sets DateTime
         /// </summary>
@@ -86,6 +94,7 @@ namespace EmbyClient.Dotnet.Model
         {
             var sb = new StringBuilder();
             sb.Append("class SessionPartyMessage {\n");
+            sb.Append("  Id: ").Append(Id).Append("\n");
             sb.Append("  DateTime: ").Append(DateTime).Append("\n");
             sb.Append("  MessageTranslationKey: ").Append(MessageTranslationKey).Append("\n");
             sb.Append("  MessageTranslationArguments: ").Append(MessageTranslationArguments).Append("\n");
@@ -126,6 +135,11 @@ namespace EmbyClient.Dotnet.Model
                 return false;
 
             return 
+                (
+                    this.Id == input.Id ||
+                    (this.Id != null &&
+                    this.Id.Equals(input.Id))
+                ) && 
                 (
                     this.DateTime == input.DateTime ||
                     (this.DateTime != null &&
@@ -168,6 +182,8 @@ namespace EmbyClient.Dotnet.Model
             unchecked // Overflow is fine, just wrap
             {
                 int hashCode = 41;
+                if (this.Id != null)
+                    hashCode = hashCode * 59 + this.Id.GetHashCode();
                 if (this.DateTime != null)
                     hashCode = hashCode * 59 + this.DateTime.GetHashCode();
                 if (this.MessageTranslationKey != null)

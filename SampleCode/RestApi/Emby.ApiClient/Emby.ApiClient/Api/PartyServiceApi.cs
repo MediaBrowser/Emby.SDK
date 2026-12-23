@@ -78,10 +78,28 @@ namespace Emby.ApiClient.Api
         /// <remarks>
         /// Requires authentication as user
         /// </remarks>
+        /// <param name="partyId"></param>
+        /// <param name="fromEnd">Count StartIndex from the newest message and return the page in chronological order. (optional)</param>
         /// <returns>Task of ApiResponse (QueryResultSessionPartyMessage)</returns>
-        public async Task<RestResponse<QueryResultSessionPartyMessage>> GetPartiesMessages ()
+        public async Task<RestResponse<QueryResultSessionPartyMessage>> GetPartiesMessages (string partyId, bool? fromEnd)
         {
+            // verify the required parameter 'partyId' is set
+            if (partyId == null)
+            {
+                throw new ApiException("Missing required parameter 'partyId' when calling PartyServiceApi->GetPartiesMessages");
+            }
+            
             var request = new RestRequest("/Parties/Messages", Method.Get);
+
+            if (partyId != null)
+            {
+                request.AddQueryParameter("PartyId", this.ApiClient.ParameterToString(partyId));
+            }
+
+            if (fromEnd != null)
+            {
+                request.AddQueryParameter("FromEnd", this.ApiClient.ParameterToString(fromEnd));
+            }
 
             // make the HTTP request
             var localVarResponse = await this.ApiClient.RestClient.ExecuteAsync<QueryResultSessionPartyMessage>(request).ConfigureAwait(false);
@@ -138,10 +156,22 @@ namespace Emby.ApiClient.Api
         /// <remarks>
         /// Requires authentication as user
         /// </remarks>
+        /// <param name="partyId"></param>
         /// <returns>Task of ApiResponse</returns>
-        public async Task<RestResponse<Object>> PostPartiesLeave ()
+        public async Task<RestResponse<Object>> PostPartiesLeave (string partyId)
         {
+            // verify the required parameter 'partyId' is set
+            if (partyId == null)
+            {
+                throw new ApiException("Missing required parameter 'partyId' when calling PartyServiceApi->PostPartiesLeave");
+            }
+            
             var request = new RestRequest("/Parties/Leave", Method.Post);
+
+            if (partyId != null)
+            {
+                request.AddQueryParameter("PartyId", this.ApiClient.ParameterToString(partyId));
+            }
 
             // make the HTTP request
             var localVarResponse = await this.ApiClient.RestClient.ExecuteAsync<Object>(request).ConfigureAwait(false);
@@ -154,9 +184,9 @@ namespace Emby.ApiClient.Api
         /// <remarks>
         /// Requires authentication as user
         /// </remarks>
-        /// <param name="body">PartyMessage: </param>
+        /// <param name="body">PostMessage</param>
         /// <returns>Task of ApiResponse</returns>
-        public async Task<RestResponse<Object>> PostPartiesMessages (SessionPartyMessage body)
+        public async Task<RestResponse<Object>> PostPartiesMessages (SessionPostMessage body)
         {
             // verify the required parameter 'body' is set
             if (body == null)

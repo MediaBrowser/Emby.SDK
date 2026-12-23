@@ -16,7 +16,7 @@ import ProfileConditionValue from './ProfileConditionValue';
 /**
 * The ProfileCondition model module.
 * @module model/ProfileCondition
-* @version 4.11.0.27
+* @version 4.11.0.28
 */
 export default class ProfileCondition {
     /**

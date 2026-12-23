@@ -11,14 +11,14 @@
 
 import ApiClient from '../ApiClient';
 import DayOfWeek from './DayOfWeek';
-import LibraryItemLinkType from './LibraryItemLinkType';
+import EntitiesItemGroupingType from './EntitiesItemGroupingType';
 import LiveTvKeywordType from './LiveTvKeywordType';
 import PersonType from './PersonType';
 
 /**
 * The ApiBaseItemsRequest model module.
 * @module model/ApiBaseItemsRequest
-* @version 4.11.0.27
+* @version 4.11.0.28
 */
 export default class ApiBaseItemsRequest {
     /**
@@ -127,7 +127,7 @@ export default class ApiBaseItemsRequest {
                 obj['CanEditItems'] = ApiClient.convertToType(data['CanEditItems'], 'Boolean');
             }
             if (data.hasOwnProperty('GroupItemsInto')) {
-                obj['GroupItemsInto'] = LibraryItemLinkType.constructFromObject(data['GroupItemsInto']);
+                obj['GroupItemsInto'] = EntitiesItemGroupingType.constructFromObject(data['GroupItemsInto']);
             }
             if (data.hasOwnProperty('IsStandaloneSpecial')) {
                 obj['IsStandaloneSpecial'] = ApiClient.convertToType(data['IsStandaloneSpecial'], 'Boolean');
@@ -278,7 +278,7 @@ export default class ApiBaseItemsRequest {
     */
     'CanEditItems' = undefined;
     /**
-    * @member {module:model/LibraryItemLinkType} GroupItemsInto
+    * @member {module:model/EntitiesItemGroupingType} GroupItemsInto
     */
     'GroupItemsInto' = undefined;
     /**

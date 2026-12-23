@@ -250,6 +250,7 @@ Requires authentication as user
      * @param "MediaTypes" (optional.String) -  Optional filter by MediaType. Allows multiple, comma delimited.
      * @param "ImageTypes" (optional.String) -  Optional. If specified, results will be filtered based on those containing image types. This allows multiple, comma delimited.
      * @param "SortBy" (optional.String) -  Optional. Specify one or more sort orders, comma delimeted. Options: Album, AlbumArtist, Artist, Budget, CommunityRating, CriticRating, DateCreated, DatePlayed, PlayCount, PremiereDate, ProductionYear, SortName, Random, Revenue, Runtime
+     * @param "ChannelNumber" (optional.String) -  Optional filter by exact channel number.
      * @param "IsPlayed" (optional.Bool) -  Optional filter by items that are played, or not.
      * @param "Genres" (optional.String) -  Optional. If specified, results will be filtered based on genre. This allows multiple, pipe delimeted.
      * @param "OfficialRatings" (optional.String) -  Optional. If specified, results will be filtered based on OfficialRating. This allows multiple, pipe delimeted.
@@ -353,6 +354,7 @@ type LibraryServiceApiGetAlbumsByIdSimilarOpts struct {
     MediaTypes optional.String
     ImageTypes optional.String
     SortBy optional.String
+    ChannelNumber optional.String
     IsPlayed optional.Bool
     Genres optional.String
     OfficialRatings optional.String
@@ -588,6 +590,9 @@ func (a *LibraryServiceApiService) GetAlbumsByIdSimilar(ctx context.Context, id 
 	}
 	if localVarOptionals != nil && localVarOptionals.SortBy.IsSet() {
 		localVarQueryParams.Add("SortBy", parameterToString(localVarOptionals.SortBy.Value(), ""))
+	}
+	if localVarOptionals != nil && localVarOptionals.ChannelNumber.IsSet() {
+		localVarQueryParams.Add("ChannelNumber", parameterToString(localVarOptionals.ChannelNumber.Value(), ""))
 	}
 	if localVarOptionals != nil && localVarOptionals.IsPlayed.IsSet() {
 		localVarQueryParams.Add("IsPlayed", parameterToString(localVarOptionals.IsPlayed.Value(), ""))
@@ -848,6 +853,7 @@ Requires authentication as user
      * @param "MediaTypes" (optional.String) -  Optional filter by MediaType. Allows multiple, comma delimited.
      * @param "ImageTypes" (optional.String) -  Optional. If specified, results will be filtered based on those containing image types. This allows multiple, comma delimited.
      * @param "SortBy" (optional.String) -  Optional. Specify one or more sort orders, comma delimeted. Options: Album, AlbumArtist, Artist, Budget, CommunityRating, CriticRating, DateCreated, DatePlayed, PlayCount, PremiereDate, ProductionYear, SortName, Random, Revenue, Runtime
+     * @param "ChannelNumber" (optional.String) -  Optional filter by exact channel number.
      * @param "IsPlayed" (optional.Bool) -  Optional filter by items that are played, or not.
      * @param "Genres" (optional.String) -  Optional. If specified, results will be filtered based on genre. This allows multiple, pipe delimeted.
      * @param "OfficialRatings" (optional.String) -  Optional. If specified, results will be filtered based on OfficialRating. This allows multiple, pipe delimeted.
@@ -951,6 +957,7 @@ type LibraryServiceApiGetArtistsByIdSimilarOpts struct {
     MediaTypes optional.String
     ImageTypes optional.String
     SortBy optional.String
+    ChannelNumber optional.String
     IsPlayed optional.Bool
     Genres optional.String
     OfficialRatings optional.String
@@ -1186,6 +1193,9 @@ func (a *LibraryServiceApiService) GetArtistsByIdSimilar(ctx context.Context, id
 	}
 	if localVarOptionals != nil && localVarOptionals.SortBy.IsSet() {
 		localVarQueryParams.Add("SortBy", parameterToString(localVarOptionals.SortBy.Value(), ""))
+	}
+	if localVarOptionals != nil && localVarOptionals.ChannelNumber.IsSet() {
+		localVarQueryParams.Add("ChannelNumber", parameterToString(localVarOptionals.ChannelNumber.Value(), ""))
 	}
 	if localVarOptionals != nil && localVarOptionals.IsPlayed.IsSet() {
 		localVarQueryParams.Add("IsPlayed", parameterToString(localVarOptionals.IsPlayed.Value(), ""))
@@ -1446,6 +1456,7 @@ Requires authentication as user
      * @param "MediaTypes" (optional.String) -  Optional filter by MediaType. Allows multiple, comma delimited.
      * @param "ImageTypes" (optional.String) -  Optional. If specified, results will be filtered based on those containing image types. This allows multiple, comma delimited.
      * @param "SortBy" (optional.String) -  Optional. Specify one or more sort orders, comma delimeted. Options: Album, AlbumArtist, Artist, Budget, CommunityRating, CriticRating, DateCreated, DatePlayed, PlayCount, PremiereDate, ProductionYear, SortName, Random, Revenue, Runtime
+     * @param "ChannelNumber" (optional.String) -  Optional filter by exact channel number.
      * @param "IsPlayed" (optional.Bool) -  Optional filter by items that are played, or not.
      * @param "Genres" (optional.String) -  Optional. If specified, results will be filtered based on genre. This allows multiple, pipe delimeted.
      * @param "OfficialRatings" (optional.String) -  Optional. If specified, results will be filtered based on OfficialRating. This allows multiple, pipe delimeted.
@@ -1549,6 +1560,7 @@ type LibraryServiceApiGetGamesByIdSimilarOpts struct {
     MediaTypes optional.String
     ImageTypes optional.String
     SortBy optional.String
+    ChannelNumber optional.String
     IsPlayed optional.Bool
     Genres optional.String
     OfficialRatings optional.String
@@ -1784,6 +1796,9 @@ func (a *LibraryServiceApiService) GetGamesByIdSimilar(ctx context.Context, id s
 	}
 	if localVarOptionals != nil && localVarOptionals.SortBy.IsSet() {
 		localVarQueryParams.Add("SortBy", parameterToString(localVarOptionals.SortBy.Value(), ""))
+	}
+	if localVarOptionals != nil && localVarOptionals.ChannelNumber.IsSet() {
+		localVarQueryParams.Add("ChannelNumber", parameterToString(localVarOptionals.ChannelNumber.Value(), ""))
 	}
 	if localVarOptionals != nil && localVarOptionals.IsPlayed.IsSet() {
 		localVarQueryParams.Add("IsPlayed", parameterToString(localVarOptionals.IsPlayed.Value(), ""))
@@ -2525,6 +2540,7 @@ Requires authentication as user
      * @param "MediaTypes" (optional.String) -  Optional filter by MediaType. Allows multiple, comma delimited.
      * @param "ImageTypes" (optional.String) -  Optional. If specified, results will be filtered based on those containing image types. This allows multiple, comma delimited.
      * @param "SortBy" (optional.String) -  Optional. Specify one or more sort orders, comma delimeted. Options: Album, AlbumArtist, Artist, Budget, CommunityRating, CriticRating, DateCreated, DatePlayed, PlayCount, PremiereDate, ProductionYear, SortName, Random, Revenue, Runtime
+     * @param "ChannelNumber" (optional.String) -  Optional filter by exact channel number.
      * @param "IsPlayed" (optional.Bool) -  Optional filter by items that are played, or not.
      * @param "Genres" (optional.String) -  Optional. If specified, results will be filtered based on genre. This allows multiple, pipe delimeted.
      * @param "OfficialRatings" (optional.String) -  Optional. If specified, results will be filtered based on OfficialRating. This allows multiple, pipe delimeted.
@@ -2628,6 +2644,7 @@ type LibraryServiceApiGetItemsByIdSimilarOpts struct {
     MediaTypes optional.String
     ImageTypes optional.String
     SortBy optional.String
+    ChannelNumber optional.String
     IsPlayed optional.Bool
     Genres optional.String
     OfficialRatings optional.String
@@ -2863,6 +2880,9 @@ func (a *LibraryServiceApiService) GetItemsByIdSimilar(ctx context.Context, id s
 	}
 	if localVarOptionals != nil && localVarOptionals.SortBy.IsSet() {
 		localVarQueryParams.Add("SortBy", parameterToString(localVarOptionals.SortBy.Value(), ""))
+	}
+	if localVarOptionals != nil && localVarOptionals.ChannelNumber.IsSet() {
+		localVarQueryParams.Add("ChannelNumber", parameterToString(localVarOptionals.ChannelNumber.Value(), ""))
 	}
 	if localVarOptionals != nil && localVarOptionals.IsPlayed.IsSet() {
 		localVarQueryParams.Add("IsPlayed", parameterToString(localVarOptionals.IsPlayed.Value(), ""))
@@ -3124,6 +3144,7 @@ Requires authentication as user
      * @param "MediaTypes" (optional.String) -  Optional filter by MediaType. Allows multiple, comma delimited.
      * @param "ImageTypes" (optional.String) -  Optional. If specified, results will be filtered based on those containing image types. This allows multiple, comma delimited.
      * @param "SortBy" (optional.String) -  Optional. Specify one or more sort orders, comma delimeted. Options: Album, AlbumArtist, Artist, Budget, CommunityRating, CriticRating, DateCreated, DatePlayed, PlayCount, PremiereDate, ProductionYear, SortName, Random, Revenue, Runtime
+     * @param "ChannelNumber" (optional.String) -  Optional filter by exact channel number.
      * @param "IsPlayed" (optional.Bool) -  Optional filter by items that are played, or not.
      * @param "Genres" (optional.String) -  Optional. If specified, results will be filtered based on genre. This allows multiple, pipe delimeted.
      * @param "OfficialRatings" (optional.String) -  Optional. If specified, results will be filtered based on OfficialRating. This allows multiple, pipe delimeted.
@@ -3228,6 +3249,7 @@ type LibraryServiceApiGetItemsByIdThememediaOpts struct {
     MediaTypes optional.String
     ImageTypes optional.String
     SortBy optional.String
+    ChannelNumber optional.String
     IsPlayed optional.Bool
     Genres optional.String
     OfficialRatings optional.String
@@ -3466,6 +3488,9 @@ func (a *LibraryServiceApiService) GetItemsByIdThememedia(ctx context.Context, i
 	}
 	if localVarOptionals != nil && localVarOptionals.SortBy.IsSet() {
 		localVarQueryParams.Add("SortBy", parameterToString(localVarOptionals.SortBy.Value(), ""))
+	}
+	if localVarOptionals != nil && localVarOptionals.ChannelNumber.IsSet() {
+		localVarQueryParams.Add("ChannelNumber", parameterToString(localVarOptionals.ChannelNumber.Value(), ""))
 	}
 	if localVarOptionals != nil && localVarOptionals.IsPlayed.IsSet() {
 		localVarQueryParams.Add("IsPlayed", parameterToString(localVarOptionals.IsPlayed.Value(), ""))
@@ -3727,6 +3752,7 @@ Requires authentication as user
      * @param "MediaTypes" (optional.String) -  Optional filter by MediaType. Allows multiple, comma delimited.
      * @param "ImageTypes" (optional.String) -  Optional. If specified, results will be filtered based on those containing image types. This allows multiple, comma delimited.
      * @param "SortBy" (optional.String) -  Optional. Specify one or more sort orders, comma delimeted. Options: Album, AlbumArtist, Artist, Budget, CommunityRating, CriticRating, DateCreated, DatePlayed, PlayCount, PremiereDate, ProductionYear, SortName, Random, Revenue, Runtime
+     * @param "ChannelNumber" (optional.String) -  Optional filter by exact channel number.
      * @param "IsPlayed" (optional.Bool) -  Optional filter by items that are played, or not.
      * @param "Genres" (optional.String) -  Optional. If specified, results will be filtered based on genre. This allows multiple, pipe delimeted.
      * @param "OfficialRatings" (optional.String) -  Optional. If specified, results will be filtered based on OfficialRating. This allows multiple, pipe delimeted.
@@ -3831,6 +3857,7 @@ type LibraryServiceApiGetItemsByIdThemesongsOpts struct {
     MediaTypes optional.String
     ImageTypes optional.String
     SortBy optional.String
+    ChannelNumber optional.String
     IsPlayed optional.Bool
     Genres optional.String
     OfficialRatings optional.String
@@ -4069,6 +4096,9 @@ func (a *LibraryServiceApiService) GetItemsByIdThemesongs(ctx context.Context, i
 	}
 	if localVarOptionals != nil && localVarOptionals.SortBy.IsSet() {
 		localVarQueryParams.Add("SortBy", parameterToString(localVarOptionals.SortBy.Value(), ""))
+	}
+	if localVarOptionals != nil && localVarOptionals.ChannelNumber.IsSet() {
+		localVarQueryParams.Add("ChannelNumber", parameterToString(localVarOptionals.ChannelNumber.Value(), ""))
 	}
 	if localVarOptionals != nil && localVarOptionals.IsPlayed.IsSet() {
 		localVarQueryParams.Add("IsPlayed", parameterToString(localVarOptionals.IsPlayed.Value(), ""))
@@ -4330,6 +4360,7 @@ Requires authentication as user
      * @param "MediaTypes" (optional.String) -  Optional filter by MediaType. Allows multiple, comma delimited.
      * @param "ImageTypes" (optional.String) -  Optional. If specified, results will be filtered based on those containing image types. This allows multiple, comma delimited.
      * @param "SortBy" (optional.String) -  Optional. Specify one or more sort orders, comma delimeted. Options: Album, AlbumArtist, Artist, Budget, CommunityRating, CriticRating, DateCreated, DatePlayed, PlayCount, PremiereDate, ProductionYear, SortName, Random, Revenue, Runtime
+     * @param "ChannelNumber" (optional.String) -  Optional filter by exact channel number.
      * @param "IsPlayed" (optional.Bool) -  Optional filter by items that are played, or not.
      * @param "Genres" (optional.String) -  Optional. If specified, results will be filtered based on genre. This allows multiple, pipe delimeted.
      * @param "OfficialRatings" (optional.String) -  Optional. If specified, results will be filtered based on OfficialRating. This allows multiple, pipe delimeted.
@@ -4434,6 +4465,7 @@ type LibraryServiceApiGetItemsByIdThemevideosOpts struct {
     MediaTypes optional.String
     ImageTypes optional.String
     SortBy optional.String
+    ChannelNumber optional.String
     IsPlayed optional.Bool
     Genres optional.String
     OfficialRatings optional.String
@@ -4672,6 +4704,9 @@ func (a *LibraryServiceApiService) GetItemsByIdThemevideos(ctx context.Context, 
 	}
 	if localVarOptionals != nil && localVarOptionals.SortBy.IsSet() {
 		localVarQueryParams.Add("SortBy", parameterToString(localVarOptionals.SortBy.Value(), ""))
+	}
+	if localVarOptionals != nil && localVarOptionals.ChannelNumber.IsSet() {
+		localVarQueryParams.Add("ChannelNumber", parameterToString(localVarOptionals.ChannelNumber.Value(), ""))
 	}
 	if localVarOptionals != nil && localVarOptionals.IsPlayed.IsSet() {
 		localVarQueryParams.Add("IsPlayed", parameterToString(localVarOptionals.IsPlayed.Value(), ""))
@@ -5533,6 +5568,7 @@ Requires authentication as user
      * @param "MediaTypes" (optional.String) -  Optional filter by MediaType. Allows multiple, comma delimited.
      * @param "ImageTypes" (optional.String) -  Optional. If specified, results will be filtered based on those containing image types. This allows multiple, comma delimited.
      * @param "SortBy" (optional.String) -  Optional. Specify one or more sort orders, comma delimeted. Options: Album, AlbumArtist, Artist, Budget, CommunityRating, CriticRating, DateCreated, DatePlayed, PlayCount, PremiereDate, ProductionYear, SortName, Random, Revenue, Runtime
+     * @param "ChannelNumber" (optional.String) -  Optional filter by exact channel number.
      * @param "IsPlayed" (optional.Bool) -  Optional filter by items that are played, or not.
      * @param "Genres" (optional.String) -  Optional. If specified, results will be filtered based on genre. This allows multiple, pipe delimeted.
      * @param "OfficialRatings" (optional.String) -  Optional. If specified, results will be filtered based on OfficialRating. This allows multiple, pipe delimeted.
@@ -5636,6 +5672,7 @@ type LibraryServiceApiGetMoviesByIdSimilarOpts struct {
     MediaTypes optional.String
     ImageTypes optional.String
     SortBy optional.String
+    ChannelNumber optional.String
     IsPlayed optional.Bool
     Genres optional.String
     OfficialRatings optional.String
@@ -5871,6 +5908,9 @@ func (a *LibraryServiceApiService) GetMoviesByIdSimilar(ctx context.Context, id 
 	}
 	if localVarOptionals != nil && localVarOptionals.SortBy.IsSet() {
 		localVarQueryParams.Add("SortBy", parameterToString(localVarOptionals.SortBy.Value(), ""))
+	}
+	if localVarOptionals != nil && localVarOptionals.ChannelNumber.IsSet() {
+		localVarQueryParams.Add("ChannelNumber", parameterToString(localVarOptionals.ChannelNumber.Value(), ""))
 	}
 	if localVarOptionals != nil && localVarOptionals.IsPlayed.IsSet() {
 		localVarQueryParams.Add("IsPlayed", parameterToString(localVarOptionals.IsPlayed.Value(), ""))
@@ -6131,6 +6171,7 @@ Requires authentication as user
      * @param "MediaTypes" (optional.String) -  Optional filter by MediaType. Allows multiple, comma delimited.
      * @param "ImageTypes" (optional.String) -  Optional. If specified, results will be filtered based on those containing image types. This allows multiple, comma delimited.
      * @param "SortBy" (optional.String) -  Optional. Specify one or more sort orders, comma delimeted. Options: Album, AlbumArtist, Artist, Budget, CommunityRating, CriticRating, DateCreated, DatePlayed, PlayCount, PremiereDate, ProductionYear, SortName, Random, Revenue, Runtime
+     * @param "ChannelNumber" (optional.String) -  Optional filter by exact channel number.
      * @param "IsPlayed" (optional.Bool) -  Optional filter by items that are played, or not.
      * @param "Genres" (optional.String) -  Optional. If specified, results will be filtered based on genre. This allows multiple, pipe delimeted.
      * @param "OfficialRatings" (optional.String) -  Optional. If specified, results will be filtered based on OfficialRating. This allows multiple, pipe delimeted.
@@ -6234,6 +6275,7 @@ type LibraryServiceApiGetShowsByIdSimilarOpts struct {
     MediaTypes optional.String
     ImageTypes optional.String
     SortBy optional.String
+    ChannelNumber optional.String
     IsPlayed optional.Bool
     Genres optional.String
     OfficialRatings optional.String
@@ -6469,6 +6511,9 @@ func (a *LibraryServiceApiService) GetShowsByIdSimilar(ctx context.Context, id s
 	}
 	if localVarOptionals != nil && localVarOptionals.SortBy.IsSet() {
 		localVarQueryParams.Add("SortBy", parameterToString(localVarOptionals.SortBy.Value(), ""))
+	}
+	if localVarOptionals != nil && localVarOptionals.ChannelNumber.IsSet() {
+		localVarQueryParams.Add("ChannelNumber", parameterToString(localVarOptionals.ChannelNumber.Value(), ""))
 	}
 	if localVarOptionals != nil && localVarOptionals.IsPlayed.IsSet() {
 		localVarQueryParams.Add("IsPlayed", parameterToString(localVarOptionals.IsPlayed.Value(), ""))
@@ -6729,6 +6774,7 @@ Requires authentication as user
      * @param "MediaTypes" (optional.String) -  Optional filter by MediaType. Allows multiple, comma delimited.
      * @param "ImageTypes" (optional.String) -  Optional. If specified, results will be filtered based on those containing image types. This allows multiple, comma delimited.
      * @param "SortBy" (optional.String) -  Optional. Specify one or more sort orders, comma delimeted. Options: Album, AlbumArtist, Artist, Budget, CommunityRating, CriticRating, DateCreated, DatePlayed, PlayCount, PremiereDate, ProductionYear, SortName, Random, Revenue, Runtime
+     * @param "ChannelNumber" (optional.String) -  Optional filter by exact channel number.
      * @param "IsPlayed" (optional.Bool) -  Optional filter by items that are played, or not.
      * @param "Genres" (optional.String) -  Optional. If specified, results will be filtered based on genre. This allows multiple, pipe delimeted.
      * @param "OfficialRatings" (optional.String) -  Optional. If specified, results will be filtered based on OfficialRating. This allows multiple, pipe delimeted.
@@ -6832,6 +6878,7 @@ type LibraryServiceApiGetTrailersByIdSimilarOpts struct {
     MediaTypes optional.String
     ImageTypes optional.String
     SortBy optional.String
+    ChannelNumber optional.String
     IsPlayed optional.Bool
     Genres optional.String
     OfficialRatings optional.String
@@ -7067,6 +7114,9 @@ func (a *LibraryServiceApiService) GetTrailersByIdSimilar(ctx context.Context, i
 	}
 	if localVarOptionals != nil && localVarOptionals.SortBy.IsSet() {
 		localVarQueryParams.Add("SortBy", parameterToString(localVarOptionals.SortBy.Value(), ""))
+	}
+	if localVarOptionals != nil && localVarOptionals.ChannelNumber.IsSet() {
+		localVarQueryParams.Add("ChannelNumber", parameterToString(localVarOptionals.ChannelNumber.Value(), ""))
 	}
 	if localVarOptionals != nil && localVarOptionals.IsPlayed.IsSet() {
 		localVarQueryParams.Add("IsPlayed", parameterToString(localVarOptionals.IsPlayed.Value(), ""))

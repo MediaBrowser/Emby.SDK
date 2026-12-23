@@ -175,7 +175,7 @@ open class UserServiceAPI {
        - name: embyauth
      - examples: [{contentType=application/json, example={
   "Policy" : {
-    "AutoRemoteQuality" : 6,
+    "AutoRemoteQuality" : 0,
     "AllowTagOrRating" : true,
     "EnableContentDeletion" : true,
     "AllowSharingPersonalItems" : true,
@@ -185,27 +185,27 @@ open class UserServiceAPI {
     "EnabledFolders" : [ "EnabledFolders", "EnabledFolders" ],
     "EnableTranscodingQuality" : true,
     "IsDisabled" : true,
-    "MaxParentalRating" : 7,
+    "MaxParentalRating" : 0,
     "EnablePublicSharing" : true,
     "AccessSchedules" : [ {
       "DayOfWeek" : "Sunday",
-      "StartHour" : 0.8851374739011653,
-      "EndHour" : 7.058770351582356
+      "StartHour" : 7.058770351582356,
+      "EndHour" : 6.519180951018382
     }, {
       "DayOfWeek" : "Sunday",
-      "StartHour" : 0.8851374739011653,
-      "EndHour" : 7.058770351582356
+      "StartHour" : 7.058770351582356,
+      "EndHour" : 6.519180951018382
     } ],
     "EnableContentDownloading" : true,
     "EnableSubtitleManagement" : true,
-    "SimultaneousStreamLimit" : 8,
+    "SimultaneousStreamLimit" : 7,
     "IncludeTags" : [ "IncludeTags", "IncludeTags" ],
     "IsAdministrator" : true,
     "EnableSubtitleDownloading" : true,
     "EnabledChannels" : [ "EnabledChannels", "EnabledChannels" ],
     "EnableAllDevices" : true,
     "EnableMediaConversion" : true,
-    "InvalidLoginAttemptCount" : 0,
+    "InvalidLoginAttemptCount" : 4,
     "IsTagBlockingModeInclusive" : true,
     "RestrictedFeatures" : [ "RestrictedFeatures", "RestrictedFeatures" ],
     "EnableLiveTvAccess" : true,
@@ -220,7 +220,7 @@ open class UserServiceAPI {
     "EnableAllChannels" : true,
     "EnableUserPreferenceAccess" : true,
     "AuthenticationProviderId" : "AuthenticationProviderId",
-    "LockedOutDate" : 3,
+    "LockedOutDate" : 7,
     "BlockedTags" : [ "BlockedTags", "BlockedTags" ],
     "AllowCameraUpload" : true,
     "IsHiddenRemotely" : true,
@@ -229,7 +229,7 @@ open class UserServiceAPI {
     "EnableAudioPlaybackTranscoding" : true,
     "IsHiddenFromUnusedDevices" : true,
     "EnableSyncTranscoding" : true,
-    "RemoteClientBitrateLimit" : 4
+    "RemoteClientBitrateLimit" : 8
   },
   "EnableAutoLogin" : true,
   "UserItemShareLevel" : "None",
@@ -265,7 +265,7 @@ open class UserServiceAPI {
   "HasConfiguredPassword" : true,
   "ServerName" : "ServerName",
   "LastActivityDate" : "2000-01-23T04:56:07.000+00:00",
-  "PrimaryImageAspectRatio" : 7.740351818741173,
+  "PrimaryImageAspectRatio" : 3.0205796992916243,
   "ConnectLinkType" : "LinkedUser",
   "Id" : "Id",
   "HasPassword" : true
@@ -417,7 +417,7 @@ open class UserServiceAPI {
   "TotalRecordCount" : 0,
   "Items" : [ {
     "Policy" : {
-      "AutoRemoteQuality" : 6,
+      "AutoRemoteQuality" : 0,
       "AllowTagOrRating" : true,
       "EnableContentDeletion" : true,
       "AllowSharingPersonalItems" : true,
@@ -427,27 +427,27 @@ open class UserServiceAPI {
       "EnabledFolders" : [ "EnabledFolders", "EnabledFolders" ],
       "EnableTranscodingQuality" : true,
       "IsDisabled" : true,
-      "MaxParentalRating" : 7,
+      "MaxParentalRating" : 0,
       "EnablePublicSharing" : true,
       "AccessSchedules" : [ {
         "DayOfWeek" : "Sunday",
-        "StartHour" : 0.8851374739011653,
-        "EndHour" : 7.058770351582356
+        "StartHour" : 7.058770351582356,
+        "EndHour" : 6.519180951018382
       }, {
         "DayOfWeek" : "Sunday",
-        "StartHour" : 0.8851374739011653,
-        "EndHour" : 7.058770351582356
+        "StartHour" : 7.058770351582356,
+        "EndHour" : 6.519180951018382
       } ],
       "EnableContentDownloading" : true,
       "EnableSubtitleManagement" : true,
-      "SimultaneousStreamLimit" : 8,
+      "SimultaneousStreamLimit" : 7,
       "IncludeTags" : [ "IncludeTags", "IncludeTags" ],
       "IsAdministrator" : true,
       "EnableSubtitleDownloading" : true,
       "EnabledChannels" : [ "EnabledChannels", "EnabledChannels" ],
       "EnableAllDevices" : true,
       "EnableMediaConversion" : true,
-      "InvalidLoginAttemptCount" : 0,
+      "InvalidLoginAttemptCount" : 4,
       "IsTagBlockingModeInclusive" : true,
       "RestrictedFeatures" : [ "RestrictedFeatures", "RestrictedFeatures" ],
       "EnableLiveTvAccess" : true,
@@ -462,7 +462,7 @@ open class UserServiceAPI {
       "EnableAllChannels" : true,
       "EnableUserPreferenceAccess" : true,
       "AuthenticationProviderId" : "AuthenticationProviderId",
-      "LockedOutDate" : 3,
+      "LockedOutDate" : 7,
       "BlockedTags" : [ "BlockedTags", "BlockedTags" ],
       "AllowCameraUpload" : true,
       "IsHiddenRemotely" : true,
@@ -471,7 +471,7 @@ open class UserServiceAPI {
       "EnableAudioPlaybackTranscoding" : true,
       "IsHiddenFromUnusedDevices" : true,
       "EnableSyncTranscoding" : true,
-      "RemoteClientBitrateLimit" : 4
+      "RemoteClientBitrateLimit" : 8
     },
     "EnableAutoLogin" : true,
     "UserItemShareLevel" : "None",
@@ -507,13 +507,13 @@ open class UserServiceAPI {
     "HasConfiguredPassword" : true,
     "ServerName" : "ServerName",
     "LastActivityDate" : "2000-01-23T04:56:07.000+00:00",
-    "PrimaryImageAspectRatio" : 7.740351818741173,
+    "PrimaryImageAspectRatio" : 3.0205796992916243,
     "ConnectLinkType" : "LinkedUser",
     "Id" : "Id",
     "HasPassword" : true
   }, {
     "Policy" : {
-      "AutoRemoteQuality" : 6,
+      "AutoRemoteQuality" : 0,
       "AllowTagOrRating" : true,
       "EnableContentDeletion" : true,
       "AllowSharingPersonalItems" : true,
@@ -523,27 +523,27 @@ open class UserServiceAPI {
       "EnabledFolders" : [ "EnabledFolders", "EnabledFolders" ],
       "EnableTranscodingQuality" : true,
       "IsDisabled" : true,
-      "MaxParentalRating" : 7,
+      "MaxParentalRating" : 0,
       "EnablePublicSharing" : true,
       "AccessSchedules" : [ {
         "DayOfWeek" : "Sunday",
-        "StartHour" : 0.8851374739011653,
-        "EndHour" : 7.058770351582356
+        "StartHour" : 7.058770351582356,
+        "EndHour" : 6.519180951018382
       }, {
         "DayOfWeek" : "Sunday",
-        "StartHour" : 0.8851374739011653,
-        "EndHour" : 7.058770351582356
+        "StartHour" : 7.058770351582356,
+        "EndHour" : 6.519180951018382
       } ],
       "EnableContentDownloading" : true,
       "EnableSubtitleManagement" : true,
-      "SimultaneousStreamLimit" : 8,
+      "SimultaneousStreamLimit" : 7,
       "IncludeTags" : [ "IncludeTags", "IncludeTags" ],
       "IsAdministrator" : true,
       "EnableSubtitleDownloading" : true,
       "EnabledChannels" : [ "EnabledChannels", "EnabledChannels" ],
       "EnableAllDevices" : true,
       "EnableMediaConversion" : true,
-      "InvalidLoginAttemptCount" : 0,
+      "InvalidLoginAttemptCount" : 4,
       "IsTagBlockingModeInclusive" : true,
       "RestrictedFeatures" : [ "RestrictedFeatures", "RestrictedFeatures" ],
       "EnableLiveTvAccess" : true,
@@ -558,7 +558,7 @@ open class UserServiceAPI {
       "EnableAllChannels" : true,
       "EnableUserPreferenceAccess" : true,
       "AuthenticationProviderId" : "AuthenticationProviderId",
-      "LockedOutDate" : 3,
+      "LockedOutDate" : 7,
       "BlockedTags" : [ "BlockedTags", "BlockedTags" ],
       "AllowCameraUpload" : true,
       "IsHiddenRemotely" : true,
@@ -567,7 +567,7 @@ open class UserServiceAPI {
       "EnableAudioPlaybackTranscoding" : true,
       "IsHiddenFromUnusedDevices" : true,
       "EnableSyncTranscoding" : true,
-      "RemoteClientBitrateLimit" : 4
+      "RemoteClientBitrateLimit" : 8
     },
     "EnableAutoLogin" : true,
     "UserItemShareLevel" : "None",
@@ -603,7 +603,7 @@ open class UserServiceAPI {
     "HasConfiguredPassword" : true,
     "ServerName" : "ServerName",
     "LastActivityDate" : "2000-01-23T04:56:07.000+00:00",
-    "PrimaryImageAspectRatio" : 7.740351818741173,
+    "PrimaryImageAspectRatio" : 3.0205796992916243,
     "ConnectLinkType" : "LinkedUser",
     "Id" : "Id",
     "HasPassword" : true
@@ -726,7 +726,7 @@ open class UserServiceAPI {
        - name: embyauth
      - examples: [{contentType=application/json, example=[ {
   "Policy" : {
-    "AutoRemoteQuality" : 6,
+    "AutoRemoteQuality" : 0,
     "AllowTagOrRating" : true,
     "EnableContentDeletion" : true,
     "AllowSharingPersonalItems" : true,
@@ -736,27 +736,27 @@ open class UserServiceAPI {
     "EnabledFolders" : [ "EnabledFolders", "EnabledFolders" ],
     "EnableTranscodingQuality" : true,
     "IsDisabled" : true,
-    "MaxParentalRating" : 7,
+    "MaxParentalRating" : 0,
     "EnablePublicSharing" : true,
     "AccessSchedules" : [ {
       "DayOfWeek" : "Sunday",
-      "StartHour" : 0.8851374739011653,
-      "EndHour" : 7.058770351582356
+      "StartHour" : 7.058770351582356,
+      "EndHour" : 6.519180951018382
     }, {
       "DayOfWeek" : "Sunday",
-      "StartHour" : 0.8851374739011653,
-      "EndHour" : 7.058770351582356
+      "StartHour" : 7.058770351582356,
+      "EndHour" : 6.519180951018382
     } ],
     "EnableContentDownloading" : true,
     "EnableSubtitleManagement" : true,
-    "SimultaneousStreamLimit" : 8,
+    "SimultaneousStreamLimit" : 7,
     "IncludeTags" : [ "IncludeTags", "IncludeTags" ],
     "IsAdministrator" : true,
     "EnableSubtitleDownloading" : true,
     "EnabledChannels" : [ "EnabledChannels", "EnabledChannels" ],
     "EnableAllDevices" : true,
     "EnableMediaConversion" : true,
-    "InvalidLoginAttemptCount" : 0,
+    "InvalidLoginAttemptCount" : 4,
     "IsTagBlockingModeInclusive" : true,
     "RestrictedFeatures" : [ "RestrictedFeatures", "RestrictedFeatures" ],
     "EnableLiveTvAccess" : true,
@@ -771,7 +771,7 @@ open class UserServiceAPI {
     "EnableAllChannels" : true,
     "EnableUserPreferenceAccess" : true,
     "AuthenticationProviderId" : "AuthenticationProviderId",
-    "LockedOutDate" : 3,
+    "LockedOutDate" : 7,
     "BlockedTags" : [ "BlockedTags", "BlockedTags" ],
     "AllowCameraUpload" : true,
     "IsHiddenRemotely" : true,
@@ -780,7 +780,7 @@ open class UserServiceAPI {
     "EnableAudioPlaybackTranscoding" : true,
     "IsHiddenFromUnusedDevices" : true,
     "EnableSyncTranscoding" : true,
-    "RemoteClientBitrateLimit" : 4
+    "RemoteClientBitrateLimit" : 8
   },
   "EnableAutoLogin" : true,
   "UserItemShareLevel" : "None",
@@ -816,13 +816,13 @@ open class UserServiceAPI {
   "HasConfiguredPassword" : true,
   "ServerName" : "ServerName",
   "LastActivityDate" : "2000-01-23T04:56:07.000+00:00",
-  "PrimaryImageAspectRatio" : 7.740351818741173,
+  "PrimaryImageAspectRatio" : 3.0205796992916243,
   "ConnectLinkType" : "LinkedUser",
   "Id" : "Id",
   "HasPassword" : true
 }, {
   "Policy" : {
-    "AutoRemoteQuality" : 6,
+    "AutoRemoteQuality" : 0,
     "AllowTagOrRating" : true,
     "EnableContentDeletion" : true,
     "AllowSharingPersonalItems" : true,
@@ -832,27 +832,27 @@ open class UserServiceAPI {
     "EnabledFolders" : [ "EnabledFolders", "EnabledFolders" ],
     "EnableTranscodingQuality" : true,
     "IsDisabled" : true,
-    "MaxParentalRating" : 7,
+    "MaxParentalRating" : 0,
     "EnablePublicSharing" : true,
     "AccessSchedules" : [ {
       "DayOfWeek" : "Sunday",
-      "StartHour" : 0.8851374739011653,
-      "EndHour" : 7.058770351582356
+      "StartHour" : 7.058770351582356,
+      "EndHour" : 6.519180951018382
     }, {
       "DayOfWeek" : "Sunday",
-      "StartHour" : 0.8851374739011653,
-      "EndHour" : 7.058770351582356
+      "StartHour" : 7.058770351582356,
+      "EndHour" : 6.519180951018382
     } ],
     "EnableContentDownloading" : true,
     "EnableSubtitleManagement" : true,
-    "SimultaneousStreamLimit" : 8,
+    "SimultaneousStreamLimit" : 7,
     "IncludeTags" : [ "IncludeTags", "IncludeTags" ],
     "IsAdministrator" : true,
     "EnableSubtitleDownloading" : true,
     "EnabledChannels" : [ "EnabledChannels", "EnabledChannels" ],
     "EnableAllDevices" : true,
     "EnableMediaConversion" : true,
-    "InvalidLoginAttemptCount" : 0,
+    "InvalidLoginAttemptCount" : 4,
     "IsTagBlockingModeInclusive" : true,
     "RestrictedFeatures" : [ "RestrictedFeatures", "RestrictedFeatures" ],
     "EnableLiveTvAccess" : true,
@@ -867,7 +867,7 @@ open class UserServiceAPI {
     "EnableAllChannels" : true,
     "EnableUserPreferenceAccess" : true,
     "AuthenticationProviderId" : "AuthenticationProviderId",
-    "LockedOutDate" : 3,
+    "LockedOutDate" : 7,
     "BlockedTags" : [ "BlockedTags", "BlockedTags" ],
     "AllowCameraUpload" : true,
     "IsHiddenRemotely" : true,
@@ -876,7 +876,7 @@ open class UserServiceAPI {
     "EnableAudioPlaybackTranscoding" : true,
     "IsHiddenFromUnusedDevices" : true,
     "EnableSyncTranscoding" : true,
-    "RemoteClientBitrateLimit" : 4
+    "RemoteClientBitrateLimit" : 8
   },
   "EnableAutoLogin" : true,
   "UserItemShareLevel" : "None",
@@ -912,7 +912,7 @@ open class UserServiceAPI {
   "HasConfiguredPassword" : true,
   "ServerName" : "ServerName",
   "LastActivityDate" : "2000-01-23T04:56:07.000+00:00",
-  "PrimaryImageAspectRatio" : 7.740351818741173,
+  "PrimaryImageAspectRatio" : 3.0205796992916243,
   "ConnectLinkType" : "LinkedUser",
   "Id" : "Id",
   "HasPassword" : true
@@ -967,7 +967,7 @@ open class UserServiceAPI {
   "TotalRecordCount" : 0,
   "Items" : [ {
     "Policy" : {
-      "AutoRemoteQuality" : 6,
+      "AutoRemoteQuality" : 0,
       "AllowTagOrRating" : true,
       "EnableContentDeletion" : true,
       "AllowSharingPersonalItems" : true,
@@ -977,27 +977,27 @@ open class UserServiceAPI {
       "EnabledFolders" : [ "EnabledFolders", "EnabledFolders" ],
       "EnableTranscodingQuality" : true,
       "IsDisabled" : true,
-      "MaxParentalRating" : 7,
+      "MaxParentalRating" : 0,
       "EnablePublicSharing" : true,
       "AccessSchedules" : [ {
         "DayOfWeek" : "Sunday",
-        "StartHour" : 0.8851374739011653,
-        "EndHour" : 7.058770351582356
+        "StartHour" : 7.058770351582356,
+        "EndHour" : 6.519180951018382
       }, {
         "DayOfWeek" : "Sunday",
-        "StartHour" : 0.8851374739011653,
-        "EndHour" : 7.058770351582356
+        "StartHour" : 7.058770351582356,
+        "EndHour" : 6.519180951018382
       } ],
       "EnableContentDownloading" : true,
       "EnableSubtitleManagement" : true,
-      "SimultaneousStreamLimit" : 8,
+      "SimultaneousStreamLimit" : 7,
       "IncludeTags" : [ "IncludeTags", "IncludeTags" ],
       "IsAdministrator" : true,
       "EnableSubtitleDownloading" : true,
       "EnabledChannels" : [ "EnabledChannels", "EnabledChannels" ],
       "EnableAllDevices" : true,
       "EnableMediaConversion" : true,
-      "InvalidLoginAttemptCount" : 0,
+      "InvalidLoginAttemptCount" : 4,
       "IsTagBlockingModeInclusive" : true,
       "RestrictedFeatures" : [ "RestrictedFeatures", "RestrictedFeatures" ],
       "EnableLiveTvAccess" : true,
@@ -1012,7 +1012,7 @@ open class UserServiceAPI {
       "EnableAllChannels" : true,
       "EnableUserPreferenceAccess" : true,
       "AuthenticationProviderId" : "AuthenticationProviderId",
-      "LockedOutDate" : 3,
+      "LockedOutDate" : 7,
       "BlockedTags" : [ "BlockedTags", "BlockedTags" ],
       "AllowCameraUpload" : true,
       "IsHiddenRemotely" : true,
@@ -1021,7 +1021,7 @@ open class UserServiceAPI {
       "EnableAudioPlaybackTranscoding" : true,
       "IsHiddenFromUnusedDevices" : true,
       "EnableSyncTranscoding" : true,
-      "RemoteClientBitrateLimit" : 4
+      "RemoteClientBitrateLimit" : 8
     },
     "EnableAutoLogin" : true,
     "UserItemShareLevel" : "None",
@@ -1057,13 +1057,13 @@ open class UserServiceAPI {
     "HasConfiguredPassword" : true,
     "ServerName" : "ServerName",
     "LastActivityDate" : "2000-01-23T04:56:07.000+00:00",
-    "PrimaryImageAspectRatio" : 7.740351818741173,
+    "PrimaryImageAspectRatio" : 3.0205796992916243,
     "ConnectLinkType" : "LinkedUser",
     "Id" : "Id",
     "HasPassword" : true
   }, {
     "Policy" : {
-      "AutoRemoteQuality" : 6,
+      "AutoRemoteQuality" : 0,
       "AllowTagOrRating" : true,
       "EnableContentDeletion" : true,
       "AllowSharingPersonalItems" : true,
@@ -1073,27 +1073,27 @@ open class UserServiceAPI {
       "EnabledFolders" : [ "EnabledFolders", "EnabledFolders" ],
       "EnableTranscodingQuality" : true,
       "IsDisabled" : true,
-      "MaxParentalRating" : 7,
+      "MaxParentalRating" : 0,
       "EnablePublicSharing" : true,
       "AccessSchedules" : [ {
         "DayOfWeek" : "Sunday",
-        "StartHour" : 0.8851374739011653,
-        "EndHour" : 7.058770351582356
+        "StartHour" : 7.058770351582356,
+        "EndHour" : 6.519180951018382
       }, {
         "DayOfWeek" : "Sunday",
-        "StartHour" : 0.8851374739011653,
-        "EndHour" : 7.058770351582356
+        "StartHour" : 7.058770351582356,
+        "EndHour" : 6.519180951018382
       } ],
       "EnableContentDownloading" : true,
       "EnableSubtitleManagement" : true,
-      "SimultaneousStreamLimit" : 8,
+      "SimultaneousStreamLimit" : 7,
       "IncludeTags" : [ "IncludeTags", "IncludeTags" ],
       "IsAdministrator" : true,
       "EnableSubtitleDownloading" : true,
       "EnabledChannels" : [ "EnabledChannels", "EnabledChannels" ],
       "EnableAllDevices" : true,
       "EnableMediaConversion" : true,
-      "InvalidLoginAttemptCount" : 0,
+      "InvalidLoginAttemptCount" : 4,
       "IsTagBlockingModeInclusive" : true,
       "RestrictedFeatures" : [ "RestrictedFeatures", "RestrictedFeatures" ],
       "EnableLiveTvAccess" : true,
@@ -1108,7 +1108,7 @@ open class UserServiceAPI {
       "EnableAllChannels" : true,
       "EnableUserPreferenceAccess" : true,
       "AuthenticationProviderId" : "AuthenticationProviderId",
-      "LockedOutDate" : 3,
+      "LockedOutDate" : 7,
       "BlockedTags" : [ "BlockedTags", "BlockedTags" ],
       "AllowCameraUpload" : true,
       "IsHiddenRemotely" : true,
@@ -1117,7 +1117,7 @@ open class UserServiceAPI {
       "EnableAudioPlaybackTranscoding" : true,
       "IsHiddenFromUnusedDevices" : true,
       "EnableSyncTranscoding" : true,
-      "RemoteClientBitrateLimit" : 4
+      "RemoteClientBitrateLimit" : 8
     },
     "EnableAutoLogin" : true,
     "UserItemShareLevel" : "None",
@@ -1153,7 +1153,7 @@ open class UserServiceAPI {
     "HasConfiguredPassword" : true,
     "ServerName" : "ServerName",
     "LastActivityDate" : "2000-01-23T04:56:07.000+00:00",
-    "PrimaryImageAspectRatio" : 7.740351818741173,
+    "PrimaryImageAspectRatio" : 3.0205796992916243,
     "ConnectLinkType" : "LinkedUser",
     "Id" : "Id",
     "HasPassword" : true
@@ -1214,7 +1214,7 @@ open class UserServiceAPI {
      - examples: [{contentType=application/json, example={
   "User" : {
     "Policy" : {
-      "AutoRemoteQuality" : 6,
+      "AutoRemoteQuality" : 0,
       "AllowTagOrRating" : true,
       "EnableContentDeletion" : true,
       "AllowSharingPersonalItems" : true,
@@ -1224,27 +1224,27 @@ open class UserServiceAPI {
       "EnabledFolders" : [ "EnabledFolders", "EnabledFolders" ],
       "EnableTranscodingQuality" : true,
       "IsDisabled" : true,
-      "MaxParentalRating" : 7,
+      "MaxParentalRating" : 0,
       "EnablePublicSharing" : true,
       "AccessSchedules" : [ {
         "DayOfWeek" : "Sunday",
-        "StartHour" : 0.8851374739011653,
-        "EndHour" : 7.058770351582356
+        "StartHour" : 7.058770351582356,
+        "EndHour" : 6.519180951018382
       }, {
         "DayOfWeek" : "Sunday",
-        "StartHour" : 0.8851374739011653,
-        "EndHour" : 7.058770351582356
+        "StartHour" : 7.058770351582356,
+        "EndHour" : 6.519180951018382
       } ],
       "EnableContentDownloading" : true,
       "EnableSubtitleManagement" : true,
-      "SimultaneousStreamLimit" : 8,
+      "SimultaneousStreamLimit" : 7,
       "IncludeTags" : [ "IncludeTags", "IncludeTags" ],
       "IsAdministrator" : true,
       "EnableSubtitleDownloading" : true,
       "EnabledChannels" : [ "EnabledChannels", "EnabledChannels" ],
       "EnableAllDevices" : true,
       "EnableMediaConversion" : true,
-      "InvalidLoginAttemptCount" : 0,
+      "InvalidLoginAttemptCount" : 4,
       "IsTagBlockingModeInclusive" : true,
       "RestrictedFeatures" : [ "RestrictedFeatures", "RestrictedFeatures" ],
       "EnableLiveTvAccess" : true,
@@ -1259,7 +1259,7 @@ open class UserServiceAPI {
       "EnableAllChannels" : true,
       "EnableUserPreferenceAccess" : true,
       "AuthenticationProviderId" : "AuthenticationProviderId",
-      "LockedOutDate" : 3,
+      "LockedOutDate" : 7,
       "BlockedTags" : [ "BlockedTags", "BlockedTags" ],
       "AllowCameraUpload" : true,
       "IsHiddenRemotely" : true,
@@ -1268,7 +1268,7 @@ open class UserServiceAPI {
       "EnableAudioPlaybackTranscoding" : true,
       "IsHiddenFromUnusedDevices" : true,
       "EnableSyncTranscoding" : true,
-      "RemoteClientBitrateLimit" : 4
+      "RemoteClientBitrateLimit" : 8
     },
     "EnableAutoLogin" : true,
     "UserItemShareLevel" : "None",
@@ -1304,7 +1304,7 @@ open class UserServiceAPI {
     "HasConfiguredPassword" : true,
     "ServerName" : "ServerName",
     "LastActivityDate" : "2000-01-23T04:56:07.000+00:00",
-    "PrimaryImageAspectRatio" : 7.740351818741173,
+    "PrimaryImageAspectRatio" : 3.0205796992916243,
     "ConnectLinkType" : "LinkedUser",
     "Id" : "Id",
     "HasPassword" : true
@@ -2289,7 +2289,7 @@ open class UserServiceAPI {
      - examples: [{contentType=application/json, example={
   "User" : {
     "Policy" : {
-      "AutoRemoteQuality" : 6,
+      "AutoRemoteQuality" : 0,
       "AllowTagOrRating" : true,
       "EnableContentDeletion" : true,
       "AllowSharingPersonalItems" : true,
@@ -2299,27 +2299,27 @@ open class UserServiceAPI {
       "EnabledFolders" : [ "EnabledFolders", "EnabledFolders" ],
       "EnableTranscodingQuality" : true,
       "IsDisabled" : true,
-      "MaxParentalRating" : 7,
+      "MaxParentalRating" : 0,
       "EnablePublicSharing" : true,
       "AccessSchedules" : [ {
         "DayOfWeek" : "Sunday",
-        "StartHour" : 0.8851374739011653,
-        "EndHour" : 7.058770351582356
+        "StartHour" : 7.058770351582356,
+        "EndHour" : 6.519180951018382
       }, {
         "DayOfWeek" : "Sunday",
-        "StartHour" : 0.8851374739011653,
-        "EndHour" : 7.058770351582356
+        "StartHour" : 7.058770351582356,
+        "EndHour" : 6.519180951018382
       } ],
       "EnableContentDownloading" : true,
       "EnableSubtitleManagement" : true,
-      "SimultaneousStreamLimit" : 8,
+      "SimultaneousStreamLimit" : 7,
       "IncludeTags" : [ "IncludeTags", "IncludeTags" ],
       "IsAdministrator" : true,
       "EnableSubtitleDownloading" : true,
       "EnabledChannels" : [ "EnabledChannels", "EnabledChannels" ],
       "EnableAllDevices" : true,
       "EnableMediaConversion" : true,
-      "InvalidLoginAttemptCount" : 0,
+      "InvalidLoginAttemptCount" : 4,
       "IsTagBlockingModeInclusive" : true,
       "RestrictedFeatures" : [ "RestrictedFeatures", "RestrictedFeatures" ],
       "EnableLiveTvAccess" : true,
@@ -2334,7 +2334,7 @@ open class UserServiceAPI {
       "EnableAllChannels" : true,
       "EnableUserPreferenceAccess" : true,
       "AuthenticationProviderId" : "AuthenticationProviderId",
-      "LockedOutDate" : 3,
+      "LockedOutDate" : 7,
       "BlockedTags" : [ "BlockedTags", "BlockedTags" ],
       "AllowCameraUpload" : true,
       "IsHiddenRemotely" : true,
@@ -2343,7 +2343,7 @@ open class UserServiceAPI {
       "EnableAudioPlaybackTranscoding" : true,
       "IsHiddenFromUnusedDevices" : true,
       "EnableSyncTranscoding" : true,
-      "RemoteClientBitrateLimit" : 4
+      "RemoteClientBitrateLimit" : 8
     },
     "EnableAutoLogin" : true,
     "UserItemShareLevel" : "None",
@@ -2379,7 +2379,7 @@ open class UserServiceAPI {
     "HasConfiguredPassword" : true,
     "ServerName" : "ServerName",
     "LastActivityDate" : "2000-01-23T04:56:07.000+00:00",
-    "PrimaryImageAspectRatio" : 7.740351818741173,
+    "PrimaryImageAspectRatio" : 3.0205796992916243,
     "ConnectLinkType" : "LinkedUser",
     "Id" : "Id",
     "HasPassword" : true
@@ -3827,7 +3827,7 @@ open class UserServiceAPI {
        - name: embyauth
      - examples: [{contentType=application/json, example={
   "Policy" : {
-    "AutoRemoteQuality" : 6,
+    "AutoRemoteQuality" : 0,
     "AllowTagOrRating" : true,
     "EnableContentDeletion" : true,
     "AllowSharingPersonalItems" : true,
@@ -3837,27 +3837,27 @@ open class UserServiceAPI {
     "EnabledFolders" : [ "EnabledFolders", "EnabledFolders" ],
     "EnableTranscodingQuality" : true,
     "IsDisabled" : true,
-    "MaxParentalRating" : 7,
+    "MaxParentalRating" : 0,
     "EnablePublicSharing" : true,
     "AccessSchedules" : [ {
       "DayOfWeek" : "Sunday",
-      "StartHour" : 0.8851374739011653,
-      "EndHour" : 7.058770351582356
+      "StartHour" : 7.058770351582356,
+      "EndHour" : 6.519180951018382
     }, {
       "DayOfWeek" : "Sunday",
-      "StartHour" : 0.8851374739011653,
-      "EndHour" : 7.058770351582356
+      "StartHour" : 7.058770351582356,
+      "EndHour" : 6.519180951018382
     } ],
     "EnableContentDownloading" : true,
     "EnableSubtitleManagement" : true,
-    "SimultaneousStreamLimit" : 8,
+    "SimultaneousStreamLimit" : 7,
     "IncludeTags" : [ "IncludeTags", "IncludeTags" ],
     "IsAdministrator" : true,
     "EnableSubtitleDownloading" : true,
     "EnabledChannels" : [ "EnabledChannels", "EnabledChannels" ],
     "EnableAllDevices" : true,
     "EnableMediaConversion" : true,
-    "InvalidLoginAttemptCount" : 0,
+    "InvalidLoginAttemptCount" : 4,
     "IsTagBlockingModeInclusive" : true,
     "RestrictedFeatures" : [ "RestrictedFeatures", "RestrictedFeatures" ],
     "EnableLiveTvAccess" : true,
@@ -3872,7 +3872,7 @@ open class UserServiceAPI {
     "EnableAllChannels" : true,
     "EnableUserPreferenceAccess" : true,
     "AuthenticationProviderId" : "AuthenticationProviderId",
-    "LockedOutDate" : 3,
+    "LockedOutDate" : 7,
     "BlockedTags" : [ "BlockedTags", "BlockedTags" ],
     "AllowCameraUpload" : true,
     "IsHiddenRemotely" : true,
@@ -3881,7 +3881,7 @@ open class UserServiceAPI {
     "EnableAudioPlaybackTranscoding" : true,
     "IsHiddenFromUnusedDevices" : true,
     "EnableSyncTranscoding" : true,
-    "RemoteClientBitrateLimit" : 4
+    "RemoteClientBitrateLimit" : 8
   },
   "EnableAutoLogin" : true,
   "UserItemShareLevel" : "None",
@@ -3917,7 +3917,7 @@ open class UserServiceAPI {
   "HasConfiguredPassword" : true,
   "ServerName" : "ServerName",
   "LastActivityDate" : "2000-01-23T04:56:07.000+00:00",
-  "PrimaryImageAspectRatio" : 7.740351818741173,
+  "PrimaryImageAspectRatio" : 3.0205796992916243,
   "ConnectLinkType" : "LinkedUser",
   "Id" : "Id",
   "HasPassword" : true

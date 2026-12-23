@@ -14,6 +14,7 @@ import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
 import embyclient.model.DeviceProfile;
 import embyclient.model.SecurityAttestationReply;
+import embyclient.model.SerializationJsonString;
 import io.swagger.v3.oas.annotations.media.Schema;
 import java.io.IOException;
 import java.util.ArrayList;
@@ -50,6 +51,9 @@ public class ClientCapabilities {
 
   @SerializedName("AppId")
   private String appId = null;
+
+  @SerializedName("AppUnlock")
+  private SerializationJsonString appUnlock = null;
 
   @SerializedName("AttestationProvider")
   private String attestationProvider = null;
@@ -235,6 +239,24 @@ public class ClientCapabilities {
     this.appId = appId;
   }
 
+  public ClientCapabilities appUnlock(SerializationJsonString appUnlock) {
+    this.appUnlock = appUnlock;
+    return this;
+  }
+
+   /**
+   * Get appUnlock
+   * @return appUnlock
+  **/
+  @Schema(description = "")
+  public SerializationJsonString getAppUnlock() {
+    return appUnlock;
+  }
+
+  public void setAppUnlock(SerializationJsonString appUnlock) {
+    this.appUnlock = appUnlock;
+  }
+
   public ClientCapabilities attestationProvider(String attestationProvider) {
     this.attestationProvider = attestationProvider;
     return this;
@@ -290,13 +312,14 @@ public class ClientCapabilities {
         Objects.equals(this.deviceProfile, clientCapabilities.deviceProfile) &&
         Objects.equals(this.iconUrl, clientCapabilities.iconUrl) &&
         Objects.equals(this.appId, clientCapabilities.appId) &&
+        Objects.equals(this.appUnlock, clientCapabilities.appUnlock) &&
         Objects.equals(this.attestationProvider, clientCapabilities.attestationProvider) &&
         Objects.equals(this.attestationReply, clientCapabilities.attestationReply);
   }
 
   @Override
   public int hashCode() {
-    return Objects.hash(playableMediaTypes, supportedCommands, supportsMediaControl, pushToken, pushTokenType, supportsSync, deviceProfile, iconUrl, appId, attestationProvider, attestationReply);
+    return Objects.hash(playableMediaTypes, supportedCommands, supportsMediaControl, pushToken, pushTokenType, supportsSync, deviceProfile, iconUrl, appId, appUnlock, attestationProvider, attestationReply);
   }
 
 
@@ -314,6 +337,7 @@ public class ClientCapabilities {
     sb.append("    deviceProfile: ").append(toIndentedString(deviceProfile)).append("\n");
     sb.append("    iconUrl: ").append(toIndentedString(iconUrl)).append("\n");
     sb.append("    appId: ").append(toIndentedString(appId)).append("\n");
+    sb.append("    appUnlock: ").append(toIndentedString(appUnlock)).append("\n");
     sb.append("    attestationProvider: ").append(toIndentedString(attestationProvider)).append("\n");
     sb.append("    attestationReply: ").append(toIndentedString(attestationReply)).append("\n");
     sb.append("}");

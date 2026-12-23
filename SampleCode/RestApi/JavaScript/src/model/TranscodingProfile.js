@@ -12,12 +12,13 @@
 import ApiClient from '../ApiClient';
 import DlnaProfileType from './DlnaProfileType';
 import EncodingContext from './EncodingContext';
+import ProfileCondition from './ProfileCondition';
 import TranscodeSeekInfo from './TranscodeSeekInfo';
 
 /**
 * The TranscodingProfile model module.
 * @module model/TranscodingProfile
-* @version 4.11.0.27
+* @version 4.11.0.28
 */
 export default class TranscodingProfile {
     /**
@@ -44,6 +45,9 @@ export default class TranscodingProfile {
             obj = obj || new TranscodingProfile();
                         
             
+            if (data.hasOwnProperty('ApplyConditions')) {
+                obj['ApplyConditions'] = ApiClient.convertToType(data['ApplyConditions'], [ProfileCondition]);
+            }
             if (data.hasOwnProperty('Container')) {
                 obj['Container'] = ApiClient.convertToType(data['Container'], 'String');
             }
@@ -108,6 +112,11 @@ export default class TranscodingProfile {
         return obj;
     }
 
+    /**
+    * All conditions must match the source for this profile to be considered.
+    * @member {Array.<module:model/ProfileCondition>} ApplyConditions
+    */
+    'ApplyConditions' = undefined;
     /**
     * @member {String} Container
     */

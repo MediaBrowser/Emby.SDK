@@ -162,5 +162,15 @@ namespace EmbyClient.Dotnet.Model
         /// Enum ExtendedVideoSubType for value: ExtendedVideoSubType
         /// </summary>
         [EnumMember(Value = "ExtendedVideoSubType")]
-        ExtendedVideoSubType = 28    }
+        ExtendedVideoSubType = 28,
+        /// <summary>
+        /// Enum IsLiveStream for value: IsLiveStream
+        /// </summary>
+        [EnumMember(Value = "IsLiveStream")]
+        IsLiveStream = 29,
+        /// <summary>
+        /// Enum Container for value: Container
+        /// </summary>
+        [EnumMember(Value = "Container")]
+        Container = 30    }
 }

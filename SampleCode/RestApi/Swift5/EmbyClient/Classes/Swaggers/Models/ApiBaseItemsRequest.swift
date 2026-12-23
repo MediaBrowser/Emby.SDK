@@ -38,7 +38,7 @@ public struct ApiBaseItemsRequest: Codable {
     public var audioLanguages: String?
     public var subtitleLanguages: String?
     public var canEditItems: Bool?
-    public var groupItemsInto: LibraryItemLinkType?
+    public var groupItemsInto: EntitiesItemGroupingType?
     public var isStandaloneSpecial: Bool?
     public var minWidth: Int?
     public var minHeight: Int?
@@ -52,7 +52,7 @@ public struct ApiBaseItemsRequest: Codable {
     public var collectionTypes: String?
     public var excludeSources: [String]?
 
-    public init(isSpecialEpisode: Bool? = nil, is4K: Bool? = nil, minDateCreated: Date? = nil, maxDateCreated: Date? = nil, enableTotalRecordCount: Bool? = nil, matchAnyWord: Bool? = nil, wasSearched: Bool? = nil, isDuplicate: Bool? = nil, name: String? = nil, recordingKeyword: String? = nil, recordingKeywordType: LiveTvKeywordType? = nil, randomSeed: Int? = nil, genreIds: String? = nil, collectionIds: String? = nil, tagIds: String? = nil, excludeTagIds: String? = nil, itemPersonTypes: [PersonType]? = nil, excludeArtistIds: String? = nil, albumArtistIds: String? = nil, composerArtistIds: String? = nil, contributingArtistIds: String? = nil, albumIds: String? = nil, outerIds: String? = nil, listItemIds: String? = nil, audioLanguages: String? = nil, subtitleLanguages: String? = nil, canEditItems: Bool? = nil, groupItemsInto: LibraryItemLinkType? = nil, isStandaloneSpecial: Bool? = nil, minWidth: Int? = nil, minHeight: Int? = nil, maxWidth: Int? = nil, maxHeight: Int? = nil, groupProgramsBySeries: Bool? = nil, groupByPresentationUniqueKey: Bool? = nil, airDays: [DayOfWeek]? = nil, isAiring: Bool? = nil, hasAired: Bool? = nil, collectionTypes: String? = nil, excludeSources: [String]? = nil) {
+    public init(isSpecialEpisode: Bool? = nil, is4K: Bool? = nil, minDateCreated: Date? = nil, maxDateCreated: Date? = nil, enableTotalRecordCount: Bool? = nil, matchAnyWord: Bool? = nil, wasSearched: Bool? = nil, isDuplicate: Bool? = nil, name: String? = nil, recordingKeyword: String? = nil, recordingKeywordType: LiveTvKeywordType? = nil, randomSeed: Int? = nil, genreIds: String? = nil, collectionIds: String? = nil, tagIds: String? = nil, excludeTagIds: String? = nil, itemPersonTypes: [PersonType]? = nil, excludeArtistIds: String? = nil, albumArtistIds: String? = nil, composerArtistIds: String? = nil, contributingArtistIds: String? = nil, albumIds: String? = nil, outerIds: String? = nil, listItemIds: String? = nil, audioLanguages: String? = nil, subtitleLanguages: String? = nil, canEditItems: Bool? = nil, groupItemsInto: EntitiesItemGroupingType? = nil, isStandaloneSpecial: Bool? = nil, minWidth: Int? = nil, minHeight: Int? = nil, maxWidth: Int? = nil, maxHeight: Int? = nil, groupProgramsBySeries: Bool? = nil, groupByPresentationUniqueKey: Bool? = nil, airDays: [DayOfWeek]? = nil, isAiring: Bool? = nil, hasAired: Bool? = nil, collectionTypes: String? = nil, excludeSources: [String]? = nil) {
         self.isSpecialEpisode = isSpecialEpisode
         self.is4K = is4K
         self.minDateCreated = minDateCreated

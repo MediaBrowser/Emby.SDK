@@ -297,6 +297,12 @@ namespace Emby.ApiClient.Model
         public int? SimultaneousStreamLimit { get; set; }
 
         /// <summary>
+        /// Maximum chat messages stored per party. Values below 10 are treated as 10.
+        /// </summary>
+        /// <value>The PartyMessageRetentionLimit.</value>
+        public int? PartyMessageRetentionLimit { get; set; }
+
+        /// <summary>
         /// Gets or Sets DatabaseCacheSizeMB
         /// </summary>
         /// <value>The DatabaseCacheSizeMB.</value>
@@ -499,6 +505,7 @@ namespace Emby.ApiClient.Model
             sb.Append("  EnableOriginalTrackTitles: ").Append(EnableOriginalTrackTitles).Append("\n");
             sb.Append("  VacuumDatabaseOnStartup: ").Append(VacuumDatabaseOnStartup).Append("\n");
             sb.Append("  SimultaneousStreamLimit: ").Append(SimultaneousStreamLimit).Append("\n");
+            sb.Append("  PartyMessageRetentionLimit: ").Append(PartyMessageRetentionLimit).Append("\n");
             sb.Append("  DatabaseCacheSizeMB: ").Append(DatabaseCacheSizeMB).Append("\n");
             sb.Append("  EnableSqLiteMmio: ").Append(EnableSqLiteMmio).Append("\n");
             sb.Append("  EnablePeopleLetterSubFolders: ").Append(EnablePeopleLetterSubFolders).Append("\n");
@@ -781,6 +788,11 @@ namespace Emby.ApiClient.Model
                     this.SimultaneousStreamLimit.Equals(input.SimultaneousStreamLimit))
                 ) && 
                 (
+                    this.PartyMessageRetentionLimit == input.PartyMessageRetentionLimit ||
+                    (this.PartyMessageRetentionLimit != null &&
+                    this.PartyMessageRetentionLimit.Equals(input.PartyMessageRetentionLimit))
+                ) && 
+                (
                     this.DatabaseCacheSizeMB == input.DatabaseCacheSizeMB ||
                     (this.DatabaseCacheSizeMB != null &&
                     this.DatabaseCacheSizeMB.Equals(input.DatabaseCacheSizeMB))
@@ -1006,6 +1018,8 @@ namespace Emby.ApiClient.Model
                     hashCode = hashCode * 59 + this.VacuumDatabaseOnStartup.GetHashCode();
                 if (this.SimultaneousStreamLimit != null)
                     hashCode = hashCode * 59 + this.SimultaneousStreamLimit.GetHashCode();
+                if (this.PartyMessageRetentionLimit != null)
+                    hashCode = hashCode * 59 + this.PartyMessageRetentionLimit.GetHashCode();
                 if (this.DatabaseCacheSizeMB != null)
                     hashCode = hashCode * 59 + this.DatabaseCacheSizeMB.GetHashCode();
                 if (this.EnableSqLiteMmio != null)

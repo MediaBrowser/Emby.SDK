@@ -26,6 +26,7 @@ namespace EmbyClient.Dotnet.Model
         /// <summary>
         /// Initializes a new instance of the <see cref="TranscodingProfile" /> class.
         /// </summary>
+        /// <param name="applyConditions">All conditions must match the source for this profile to be considered..</param>
         /// <param name="container">container.</param>
         /// <param name="type">type.</param>
         /// <param name="videoCodec">videoCodec.</param>
@@ -46,8 +47,9 @@ namespace EmbyClient.Dotnet.Model
         /// <param name="maxWidth">maxWidth.</param>
         /// <param name="maxHeight">maxHeight.</param>
         /// <param name="fillEmptySubtitleSegments">fillEmptySubtitleSegments.</param>
-        public TranscodingProfile(string container = default(string), DlnaProfileType type = default(DlnaProfileType), string videoCodec = default(string), string audioCodec = default(string), string protocol = default(string), bool? estimateContentLength = default(bool?), bool? enableMpegtsM2TsMode = default(bool?), TranscodeSeekInfo transcodeSeekInfo = default(TranscodeSeekInfo), bool? copyTimestamps = default(bool?), EncodingContext context = default(EncodingContext), string maxAudioChannels = default(string), int? minSegments = default(int?), int? segmentLength = default(int?), bool? breakOnNonKeyFrames = default(bool?), bool? allowInterlacedVideoStreamCopy = default(bool?), string manifestSubtitles = default(string), int? maxManifestSubtitles = default(int?), int? maxWidth = default(int?), int? maxHeight = default(int?), bool? fillEmptySubtitleSegments = default(bool?))
+        public TranscodingProfile(List<ProfileCondition> applyConditions = default(List<ProfileCondition>), string container = default(string), DlnaProfileType type = default(DlnaProfileType), string videoCodec = default(string), string audioCodec = default(string), string protocol = default(string), bool? estimateContentLength = default(bool?), bool? enableMpegtsM2TsMode = default(bool?), TranscodeSeekInfo transcodeSeekInfo = default(TranscodeSeekInfo), bool? copyTimestamps = default(bool?), EncodingContext context = default(EncodingContext), string maxAudioChannels = default(string), int? minSegments = default(int?), int? segmentLength = default(int?), bool? breakOnNonKeyFrames = default(bool?), bool? allowInterlacedVideoStreamCopy = default(bool?), string manifestSubtitles = default(string), int? maxManifestSubtitles = default(int?), int? maxWidth = default(int?), int? maxHeight = default(int?), bool? fillEmptySubtitleSegments = default(bool?))
         {
+            this.ApplyConditions = applyConditions;
             this.Container = container;
             this.Type = type;
             this.VideoCodec = videoCodec;
@@ -70,6 +72,13 @@ namespace EmbyClient.Dotnet.Model
             this.FillEmptySubtitleSegments = fillEmptySubtitleSegments;
         }
         
+        /// <summary>
+        /// All conditions must match the source for this profile to be considered.
+        /// </summary>
+        /// <value>All conditions must match the source for this profile to be considered.</value>
+        [DataMember(Name="ApplyConditions", EmitDefaultValue=false)]
+        public List<ProfileCondition> ApplyConditions { get; set; }
+
         /// <summary>
         /// Gets or Sets Container
         /// </summary>
@@ -198,6 +207,7 @@ namespace EmbyClient.Dotnet.Model
         {
             var sb = new StringBuilder();
             sb.Append("class TranscodingProfile {\n");
+            sb.Append("  ApplyConditions: ").Append(ApplyConditions).Append("\n");
             sb.Append("  Container: ").Append(Container).Append("\n");
             sb.Append("  Type: ").Append(Type).Append("\n");
             sb.Append("  VideoCodec: ").Append(VideoCodec).Append("\n");
@@ -252,6 +262,12 @@ namespace EmbyClient.Dotnet.Model
                 return false;
 
             return 
+                (
+                    this.ApplyConditions == input.ApplyConditions ||
+                    this.ApplyConditions != null &&
+                    input.ApplyConditions != null &&
+                    this.ApplyConditions.SequenceEqual(input.ApplyConditions)
+                ) && 
                 (
                     this.Container == input.Container ||
                     (this.Container != null &&
@@ -363,6 +379,8 @@ namespace EmbyClient.Dotnet.Model
             unchecked // Overflow is fine, just wrap
             {
                 int hashCode = 41;
+                if (this.ApplyConditions != null)
+                    hashCode = hashCode * 59 + this.ApplyConditions.GetHashCode();
                 if (this.Container != null)
                     hashCode = hashCode * 59 + this.Container.GetHashCode();
                 if (this.Type != null)

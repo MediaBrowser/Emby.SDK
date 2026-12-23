@@ -20,10 +20,11 @@ public struct ClientCapabilities: Codable {
     public var deviceProfile: DeviceProfile?
     public var iconUrl: String?
     public var appId: String?
+    public var appUnlock: SerializationJsonString?
     public var attestationProvider: String?
     public var attestationReply: SecurityAttestationReply?
 
-    public init(playableMediaTypes: [String]? = nil, supportedCommands: [String]? = nil, supportsMediaControl: Bool? = nil, pushToken: String? = nil, pushTokenType: String? = nil, supportsSync: Bool? = nil, deviceProfile: DeviceProfile? = nil, iconUrl: String? = nil, appId: String? = nil, attestationProvider: String? = nil, attestationReply: SecurityAttestationReply? = nil) {
+    public init(playableMediaTypes: [String]? = nil, supportedCommands: [String]? = nil, supportsMediaControl: Bool? = nil, pushToken: String? = nil, pushTokenType: String? = nil, supportsSync: Bool? = nil, deviceProfile: DeviceProfile? = nil, iconUrl: String? = nil, appId: String? = nil, appUnlock: SerializationJsonString? = nil, attestationProvider: String? = nil, attestationReply: SecurityAttestationReply? = nil) {
         self.playableMediaTypes = playableMediaTypes
         self.supportedCommands = supportedCommands
         self.supportsMediaControl = supportsMediaControl
@@ -33,6 +34,7 @@ public struct ClientCapabilities: Codable {
         self.deviceProfile = deviceProfile
         self.iconUrl = iconUrl
         self.appId = appId
+        self.appUnlock = appUnlock
         self.attestationProvider = attestationProvider
         self.attestationReply = attestationReply
     }
@@ -47,6 +49,7 @@ public struct ClientCapabilities: Codable {
         case deviceProfile = "DeviceProfile"
         case iconUrl = "IconUrl"
         case appId = "AppId"
+        case appUnlock = "AppUnlock"
         case attestationProvider = "AttestationProvider"
         case attestationReply = "AttestationReply"
     }

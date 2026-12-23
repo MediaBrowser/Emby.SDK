@@ -15,7 +15,7 @@ import UpdateBulkMetadataField from './UpdateBulkMetadataField';
 /**
 * The UpdateBulkMetadata model module.
 * @module model/UpdateBulkMetadata
-* @version 4.11.0.27
+* @version 4.11.0.28
 */
 export default class UpdateBulkMetadata {
     /**

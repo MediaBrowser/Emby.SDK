@@ -18,7 +18,7 @@ import ProxyHeaderMode from './ProxyHeaderMode';
 /**
 * The ServerConfiguration model module.
 * @module model/ServerConfiguration
-* @version 4.11.0.27
+* @version 4.11.0.28
 */
 export default class ServerConfiguration {
     /**
@@ -180,6 +180,9 @@ export default class ServerConfiguration {
             }
             if (data.hasOwnProperty('SimultaneousStreamLimit')) {
                 obj['SimultaneousStreamLimit'] = ApiClient.convertToType(data['SimultaneousStreamLimit'], 'Number');
+            }
+            if (data.hasOwnProperty('PartyMessageRetentionLimit')) {
+                obj['PartyMessageRetentionLimit'] = ApiClient.convertToType(data['PartyMessageRetentionLimit'], 'Number');
             }
             if (data.hasOwnProperty('DatabaseCacheSizeMB')) {
                 obj['DatabaseCacheSizeMB'] = ApiClient.convertToType(data['DatabaseCacheSizeMB'], 'Number');
@@ -456,6 +459,11 @@ export default class ServerConfiguration {
     * @member {Number} SimultaneousStreamLimit
     */
     'SimultaneousStreamLimit' = undefined;
+    /**
+    * Maximum chat messages stored per party. Values below 10 are treated as 10.
+    * @member {Number} PartyMessageRetentionLimit
+    */
+    'PartyMessageRetentionLimit' = undefined;
     /**
     * @member {Number} DatabaseCacheSizeMB
     */

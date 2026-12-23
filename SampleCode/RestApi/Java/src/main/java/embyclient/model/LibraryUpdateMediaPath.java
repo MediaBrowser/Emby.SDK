@@ -24,6 +24,9 @@ public class LibraryUpdateMediaPath {
   @SerializedName("Id")
   private String id = null;
 
+  @SerializedName("OriginalPath")
+  private String originalPath = null;
+
   @SerializedName("PathInfo")
   private MediaPathInfo pathInfo = null;
 
@@ -43,6 +46,24 @@ public class LibraryUpdateMediaPath {
 
   public void setId(String id) {
     this.id = id;
+  }
+
+  public LibraryUpdateMediaPath originalPath(String originalPath) {
+    this.originalPath = originalPath;
+    return this;
+  }
+
+   /**
+   * Get originalPath
+   * @return originalPath
+  **/
+  @Schema(description = "")
+  public String getOriginalPath() {
+    return originalPath;
+  }
+
+  public void setOriginalPath(String originalPath) {
+    this.originalPath = originalPath;
   }
 
   public LibraryUpdateMediaPath pathInfo(MediaPathInfo pathInfo) {
@@ -74,12 +95,13 @@ public class LibraryUpdateMediaPath {
     }
     LibraryUpdateMediaPath libraryUpdateMediaPath = (LibraryUpdateMediaPath) o;
     return Objects.equals(this.id, libraryUpdateMediaPath.id) &&
+        Objects.equals(this.originalPath, libraryUpdateMediaPath.originalPath) &&
         Objects.equals(this.pathInfo, libraryUpdateMediaPath.pathInfo);
   }
 
   @Override
   public int hashCode() {
-    return Objects.hash(id, pathInfo);
+    return Objects.hash(id, originalPath, pathInfo);
   }
 
 
@@ -89,6 +111,7 @@ public class LibraryUpdateMediaPath {
     sb.append("class LibraryUpdateMediaPath {\n");
     
     sb.append("    id: ").append(toIndentedString(id)).append("\n");
+    sb.append("    originalPath: ").append(toIndentedString(originalPath)).append("\n");
     sb.append("    pathInfo: ").append(toIndentedString(pathInfo)).append("\n");
     sb.append("}");
     return sb.toString();

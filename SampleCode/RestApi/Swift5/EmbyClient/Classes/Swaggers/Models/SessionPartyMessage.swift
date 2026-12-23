@@ -11,6 +11,7 @@ import Foundation
 
 public struct SessionPartyMessage: Codable {
 
+    public var _id: Int64?
     public var dateTime: Date?
     public var messageTranslationKey: String?
     public var messageTranslationArguments: [String]?
@@ -18,7 +19,8 @@ public struct SessionPartyMessage: Codable {
     public var userId: Int64?
     public var user: UserDto?
 
-    public init(dateTime: Date? = nil, messageTranslationKey: String? = nil, messageTranslationArguments: [String]? = nil, message: String? = nil, userId: Int64? = nil, user: UserDto? = nil) {
+    public init(_id: Int64? = nil, dateTime: Date? = nil, messageTranslationKey: String? = nil, messageTranslationArguments: [String]? = nil, message: String? = nil, userId: Int64? = nil, user: UserDto? = nil) {
+        self._id = _id
         self.dateTime = dateTime
         self.messageTranslationKey = messageTranslationKey
         self.messageTranslationArguments = messageTranslationArguments
@@ -28,6 +30,7 @@ public struct SessionPartyMessage: Codable {
     }
 
     public enum CodingKeys: String, CodingKey { 
+        case _id = "Id"
         case dateTime = "DateTime"
         case messageTranslationKey = "MessageTranslationKey"
         case messageTranslationArguments = "MessageTranslationArguments"

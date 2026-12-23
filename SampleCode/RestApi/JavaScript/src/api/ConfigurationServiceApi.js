@@ -15,7 +15,7 @@ import ServerConfiguration from '../model/ServerConfiguration';
 /**
 * ConfigurationService service.
 * @module api/ConfigurationServiceApi
-* @version 4.11.0.27
+* @version 4.11.0.28
 */
 export default class ConfigurationServiceApi {
 

@@ -15,7 +15,7 @@ import NameIdPair from './NameIdPair';
 /**
 * The UserLibraryRemoveTags model module.
 * @module model/UserLibraryRemoveTags
-* @version 4.11.0.27
+* @version 4.11.0.28
 */
 export default class UserLibraryRemoveTags {
     /**

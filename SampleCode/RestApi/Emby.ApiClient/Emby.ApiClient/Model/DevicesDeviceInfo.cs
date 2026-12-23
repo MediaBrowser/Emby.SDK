@@ -45,6 +45,12 @@ namespace Emby.ApiClient.Model
         public long? InternalId { get; set; }
 
         /// <summary>
+        /// True while a session on this device has a verified store playback unlock.
+        /// </summary>
+        /// <value>The IsAppUnlocked.</value>
+        public bool? IsAppUnlocked { get; set; }
+
+        /// <summary>
         /// Gets or Sets ReportedDeviceId
         /// </summary>
         /// <value>The ReportedDeviceId.</value>
@@ -103,6 +109,7 @@ namespace Emby.ApiClient.Model
             sb.Append("  Name: ").Append(Name).Append("\n");
             sb.Append("  Id: ").Append(Id).Append("\n");
             sb.Append("  InternalId: ").Append(InternalId).Append("\n");
+            sb.Append("  IsAppUnlocked: ").Append(IsAppUnlocked).Append("\n");
             sb.Append("  ReportedDeviceId: ").Append(ReportedDeviceId).Append("\n");
             sb.Append("  LastUserName: ").Append(LastUserName).Append("\n");
             sb.Append("  AppName: ").Append(AppName).Append("\n");
@@ -150,6 +157,11 @@ namespace Emby.ApiClient.Model
                     this.InternalId == input.InternalId ||
                     (this.InternalId != null &&
                     this.InternalId.Equals(input.InternalId))
+                ) && 
+                (
+                    this.IsAppUnlocked == input.IsAppUnlocked ||
+                    (this.IsAppUnlocked != null &&
+                    this.IsAppUnlocked.Equals(input.IsAppUnlocked))
                 ) && 
                 (
                     this.ReportedDeviceId == input.ReportedDeviceId ||
@@ -208,6 +220,8 @@ namespace Emby.ApiClient.Model
                     hashCode = hashCode * 59 + this.Id.GetHashCode();
                 if (this.InternalId != null)
                     hashCode = hashCode * 59 + this.InternalId.GetHashCode();
+                if (this.IsAppUnlocked != null)
+                    hashCode = hashCode * 59 + this.IsAppUnlocked.GetHashCode();
                 if (this.ReportedDeviceId != null)
                     hashCode = hashCode * 59 + this.ReportedDeviceId.GetHashCode();
                 if (this.LastUserName != null)

@@ -11,13 +11,16 @@ import Foundation
 
 public struct SessionPartyInfoResult: Codable {
 
+    public var sessionId: String?
     public var partyInfo: SessionPartyInfo?
 
-    public init(partyInfo: SessionPartyInfo? = nil) {
+    public init(sessionId: String? = nil, partyInfo: SessionPartyInfo? = nil) {
+        self.sessionId = sessionId
         self.partyInfo = partyInfo
     }
 
     public enum CodingKeys: String, CodingKey { 
+        case sessionId = "SessionId"
         case partyInfo = "PartyInfo"
     }
 

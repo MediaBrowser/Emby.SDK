@@ -73,11 +73,12 @@ open class PartyServiceAPI {
        - type: http
        - name: embyauth
      - examples: [{contentType=application/json, example={
+  "SessionId" : "SessionId",
   "PartyInfo" : {
     "Messages" : [ {
       "User" : {
         "Policy" : {
-          "AutoRemoteQuality" : 6,
+          "AutoRemoteQuality" : 0,
           "AllowTagOrRating" : true,
           "EnableContentDeletion" : true,
           "AllowSharingPersonalItems" : true,
@@ -87,27 +88,27 @@ open class PartyServiceAPI {
           "EnabledFolders" : [ "EnabledFolders", "EnabledFolders" ],
           "EnableTranscodingQuality" : true,
           "IsDisabled" : true,
-          "MaxParentalRating" : 7,
+          "MaxParentalRating" : 0,
           "EnablePublicSharing" : true,
           "AccessSchedules" : [ {
             "DayOfWeek" : "Sunday",
-            "StartHour" : 0.8851374739011653,
-            "EndHour" : 7.058770351582356
+            "StartHour" : 7.058770351582356,
+            "EndHour" : 6.519180951018382
           }, {
             "DayOfWeek" : "Sunday",
-            "StartHour" : 0.8851374739011653,
-            "EndHour" : 7.058770351582356
+            "StartHour" : 7.058770351582356,
+            "EndHour" : 6.519180951018382
           } ],
           "EnableContentDownloading" : true,
           "EnableSubtitleManagement" : true,
-          "SimultaneousStreamLimit" : 8,
+          "SimultaneousStreamLimit" : 7,
           "IncludeTags" : [ "IncludeTags", "IncludeTags" ],
           "IsAdministrator" : true,
           "EnableSubtitleDownloading" : true,
           "EnabledChannels" : [ "EnabledChannels", "EnabledChannels" ],
           "EnableAllDevices" : true,
           "EnableMediaConversion" : true,
-          "InvalidLoginAttemptCount" : 0,
+          "InvalidLoginAttemptCount" : 4,
           "IsTagBlockingModeInclusive" : true,
           "RestrictedFeatures" : [ "RestrictedFeatures", "RestrictedFeatures" ],
           "EnableLiveTvAccess" : true,
@@ -122,7 +123,7 @@ open class PartyServiceAPI {
           "EnableAllChannels" : true,
           "EnableUserPreferenceAccess" : true,
           "AuthenticationProviderId" : "AuthenticationProviderId",
-          "LockedOutDate" : 3,
+          "LockedOutDate" : 7,
           "BlockedTags" : [ "BlockedTags", "BlockedTags" ],
           "AllowCameraUpload" : true,
           "IsHiddenRemotely" : true,
@@ -131,7 +132,7 @@ open class PartyServiceAPI {
           "EnableAudioPlaybackTranscoding" : true,
           "IsHiddenFromUnusedDevices" : true,
           "EnableSyncTranscoding" : true,
-          "RemoteClientBitrateLimit" : 4
+          "RemoteClientBitrateLimit" : 8
         },
         "EnableAutoLogin" : true,
         "UserItemShareLevel" : "None",
@@ -167,20 +168,21 @@ open class PartyServiceAPI {
         "HasConfiguredPassword" : true,
         "ServerName" : "ServerName",
         "LastActivityDate" : "2000-01-23T04:56:07.000+00:00",
-        "PrimaryImageAspectRatio" : 7.740351818741173,
+        "PrimaryImageAspectRatio" : 3.0205796992916243,
         "ConnectLinkType" : "LinkedUser",
         "Id" : "Id",
         "HasPassword" : true
       },
       "MessageTranslationArguments" : [ "MessageTranslationArguments", "MessageTranslationArguments" ],
       "Message" : "Message",
-      "UserId" : 6,
+      "UserId" : 3,
       "MessageTranslationKey" : "MessageTranslationKey",
+      "Id" : 6,
       "DateTime" : "2000-01-23T04:56:07.000+00:00"
     }, {
       "User" : {
         "Policy" : {
-          "AutoRemoteQuality" : 6,
+          "AutoRemoteQuality" : 0,
           "AllowTagOrRating" : true,
           "EnableContentDeletion" : true,
           "AllowSharingPersonalItems" : true,
@@ -190,27 +192,27 @@ open class PartyServiceAPI {
           "EnabledFolders" : [ "EnabledFolders", "EnabledFolders" ],
           "EnableTranscodingQuality" : true,
           "IsDisabled" : true,
-          "MaxParentalRating" : 7,
+          "MaxParentalRating" : 0,
           "EnablePublicSharing" : true,
           "AccessSchedules" : [ {
             "DayOfWeek" : "Sunday",
-            "StartHour" : 0.8851374739011653,
-            "EndHour" : 7.058770351582356
+            "StartHour" : 7.058770351582356,
+            "EndHour" : 6.519180951018382
           }, {
             "DayOfWeek" : "Sunday",
-            "StartHour" : 0.8851374739011653,
-            "EndHour" : 7.058770351582356
+            "StartHour" : 7.058770351582356,
+            "EndHour" : 6.519180951018382
           } ],
           "EnableContentDownloading" : true,
           "EnableSubtitleManagement" : true,
-          "SimultaneousStreamLimit" : 8,
+          "SimultaneousStreamLimit" : 7,
           "IncludeTags" : [ "IncludeTags", "IncludeTags" ],
           "IsAdministrator" : true,
           "EnableSubtitleDownloading" : true,
           "EnabledChannels" : [ "EnabledChannels", "EnabledChannels" ],
           "EnableAllDevices" : true,
           "EnableMediaConversion" : true,
-          "InvalidLoginAttemptCount" : 0,
+          "InvalidLoginAttemptCount" : 4,
           "IsTagBlockingModeInclusive" : true,
           "RestrictedFeatures" : [ "RestrictedFeatures", "RestrictedFeatures" ],
           "EnableLiveTvAccess" : true,
@@ -225,7 +227,7 @@ open class PartyServiceAPI {
           "EnableAllChannels" : true,
           "EnableUserPreferenceAccess" : true,
           "AuthenticationProviderId" : "AuthenticationProviderId",
-          "LockedOutDate" : 3,
+          "LockedOutDate" : 7,
           "BlockedTags" : [ "BlockedTags", "BlockedTags" ],
           "AllowCameraUpload" : true,
           "IsHiddenRemotely" : true,
@@ -234,7 +236,7 @@ open class PartyServiceAPI {
           "EnableAudioPlaybackTranscoding" : true,
           "IsHiddenFromUnusedDevices" : true,
           "EnableSyncTranscoding" : true,
-          "RemoteClientBitrateLimit" : 4
+          "RemoteClientBitrateLimit" : 8
         },
         "EnableAutoLogin" : true,
         "UserItemShareLevel" : "None",
@@ -270,15 +272,16 @@ open class PartyServiceAPI {
         "HasConfiguredPassword" : true,
         "ServerName" : "ServerName",
         "LastActivityDate" : "2000-01-23T04:56:07.000+00:00",
-        "PrimaryImageAspectRatio" : 7.740351818741173,
+        "PrimaryImageAspectRatio" : 3.0205796992916243,
         "ConnectLinkType" : "LinkedUser",
         "Id" : "Id",
         "HasPassword" : true
       },
       "MessageTranslationArguments" : [ "MessageTranslationArguments", "MessageTranslationArguments" ],
       "Message" : "Message",
-      "UserId" : 6,
+      "UserId" : 3,
       "MessageTranslationKey" : "MessageTranslationKey",
+      "Id" : 6,
       "DateTime" : "2000-01-23T04:56:07.000+00:00"
     } ],
     "InternalSessions" : [ {
@@ -2069,10 +2072,12 @@ open class PartyServiceAPI {
     /**
      Gets party messages
 
+     - parameter partyId: (query)  
+     - parameter fromEnd: (query) Count StartIndex from the newest message and return the page in chronological order. (optional)
      - parameter completion: completion handler to receive the data and the error objects
      */
-    open class func getPartiesMessages(completion: @escaping ((_ data: QueryResultSessionPartyMessage?,_ error: Error?) -> Void)) {
-        getPartiesMessagesWithRequestBuilder().execute { (response, error) -> Void in
+    open class func getPartiesMessages(partyId: String, fromEnd: Bool? = nil, completion: @escaping ((_ data: QueryResultSessionPartyMessage?,_ error: Error?) -> Void)) {
+        getPartiesMessagesWithRequestBuilder(partyId: partyId, fromEnd: fromEnd).execute { (response, error) -> Void in
             completion(response?.body, error)
         }
     }
@@ -2093,7 +2098,7 @@ open class PartyServiceAPI {
   "Items" : [ {
     "User" : {
       "Policy" : {
-        "AutoRemoteQuality" : 6,
+        "AutoRemoteQuality" : 0,
         "AllowTagOrRating" : true,
         "EnableContentDeletion" : true,
         "AllowSharingPersonalItems" : true,
@@ -2103,27 +2108,27 @@ open class PartyServiceAPI {
         "EnabledFolders" : [ "EnabledFolders", "EnabledFolders" ],
         "EnableTranscodingQuality" : true,
         "IsDisabled" : true,
-        "MaxParentalRating" : 7,
+        "MaxParentalRating" : 0,
         "EnablePublicSharing" : true,
         "AccessSchedules" : [ {
           "DayOfWeek" : "Sunday",
-          "StartHour" : 0.8851374739011653,
-          "EndHour" : 7.058770351582356
+          "StartHour" : 7.058770351582356,
+          "EndHour" : 6.519180951018382
         }, {
           "DayOfWeek" : "Sunday",
-          "StartHour" : 0.8851374739011653,
-          "EndHour" : 7.058770351582356
+          "StartHour" : 7.058770351582356,
+          "EndHour" : 6.519180951018382
         } ],
         "EnableContentDownloading" : true,
         "EnableSubtitleManagement" : true,
-        "SimultaneousStreamLimit" : 8,
+        "SimultaneousStreamLimit" : 7,
         "IncludeTags" : [ "IncludeTags", "IncludeTags" ],
         "IsAdministrator" : true,
         "EnableSubtitleDownloading" : true,
         "EnabledChannels" : [ "EnabledChannels", "EnabledChannels" ],
         "EnableAllDevices" : true,
         "EnableMediaConversion" : true,
-        "InvalidLoginAttemptCount" : 0,
+        "InvalidLoginAttemptCount" : 4,
         "IsTagBlockingModeInclusive" : true,
         "RestrictedFeatures" : [ "RestrictedFeatures", "RestrictedFeatures" ],
         "EnableLiveTvAccess" : true,
@@ -2138,7 +2143,7 @@ open class PartyServiceAPI {
         "EnableAllChannels" : true,
         "EnableUserPreferenceAccess" : true,
         "AuthenticationProviderId" : "AuthenticationProviderId",
-        "LockedOutDate" : 3,
+        "LockedOutDate" : 7,
         "BlockedTags" : [ "BlockedTags", "BlockedTags" ],
         "AllowCameraUpload" : true,
         "IsHiddenRemotely" : true,
@@ -2147,7 +2152,7 @@ open class PartyServiceAPI {
         "EnableAudioPlaybackTranscoding" : true,
         "IsHiddenFromUnusedDevices" : true,
         "EnableSyncTranscoding" : true,
-        "RemoteClientBitrateLimit" : 4
+        "RemoteClientBitrateLimit" : 8
       },
       "EnableAutoLogin" : true,
       "UserItemShareLevel" : "None",
@@ -2183,20 +2188,21 @@ open class PartyServiceAPI {
       "HasConfiguredPassword" : true,
       "ServerName" : "ServerName",
       "LastActivityDate" : "2000-01-23T04:56:07.000+00:00",
-      "PrimaryImageAspectRatio" : 7.740351818741173,
+      "PrimaryImageAspectRatio" : 3.0205796992916243,
       "ConnectLinkType" : "LinkedUser",
       "Id" : "Id",
       "HasPassword" : true
     },
     "MessageTranslationArguments" : [ "MessageTranslationArguments", "MessageTranslationArguments" ],
     "Message" : "Message",
-    "UserId" : 6,
+    "UserId" : 3,
     "MessageTranslationKey" : "MessageTranslationKey",
+    "Id" : 6,
     "DateTime" : "2000-01-23T04:56:07.000+00:00"
   }, {
     "User" : {
       "Policy" : {
-        "AutoRemoteQuality" : 6,
+        "AutoRemoteQuality" : 0,
         "AllowTagOrRating" : true,
         "EnableContentDeletion" : true,
         "AllowSharingPersonalItems" : true,
@@ -2206,27 +2212,27 @@ open class PartyServiceAPI {
         "EnabledFolders" : [ "EnabledFolders", "EnabledFolders" ],
         "EnableTranscodingQuality" : true,
         "IsDisabled" : true,
-        "MaxParentalRating" : 7,
+        "MaxParentalRating" : 0,
         "EnablePublicSharing" : true,
         "AccessSchedules" : [ {
           "DayOfWeek" : "Sunday",
-          "StartHour" : 0.8851374739011653,
-          "EndHour" : 7.058770351582356
+          "StartHour" : 7.058770351582356,
+          "EndHour" : 6.519180951018382
         }, {
           "DayOfWeek" : "Sunday",
-          "StartHour" : 0.8851374739011653,
-          "EndHour" : 7.058770351582356
+          "StartHour" : 7.058770351582356,
+          "EndHour" : 6.519180951018382
         } ],
         "EnableContentDownloading" : true,
         "EnableSubtitleManagement" : true,
-        "SimultaneousStreamLimit" : 8,
+        "SimultaneousStreamLimit" : 7,
         "IncludeTags" : [ "IncludeTags", "IncludeTags" ],
         "IsAdministrator" : true,
         "EnableSubtitleDownloading" : true,
         "EnabledChannels" : [ "EnabledChannels", "EnabledChannels" ],
         "EnableAllDevices" : true,
         "EnableMediaConversion" : true,
-        "InvalidLoginAttemptCount" : 0,
+        "InvalidLoginAttemptCount" : 4,
         "IsTagBlockingModeInclusive" : true,
         "RestrictedFeatures" : [ "RestrictedFeatures", "RestrictedFeatures" ],
         "EnableLiveTvAccess" : true,
@@ -2241,7 +2247,7 @@ open class PartyServiceAPI {
         "EnableAllChannels" : true,
         "EnableUserPreferenceAccess" : true,
         "AuthenticationProviderId" : "AuthenticationProviderId",
-        "LockedOutDate" : 3,
+        "LockedOutDate" : 7,
         "BlockedTags" : [ "BlockedTags", "BlockedTags" ],
         "AllowCameraUpload" : true,
         "IsHiddenRemotely" : true,
@@ -2250,7 +2256,7 @@ open class PartyServiceAPI {
         "EnableAudioPlaybackTranscoding" : true,
         "IsHiddenFromUnusedDevices" : true,
         "EnableSyncTranscoding" : true,
-        "RemoteClientBitrateLimit" : 4
+        "RemoteClientBitrateLimit" : 8
       },
       "EnableAutoLogin" : true,
       "UserItemShareLevel" : "None",
@@ -2286,26 +2292,33 @@ open class PartyServiceAPI {
       "HasConfiguredPassword" : true,
       "ServerName" : "ServerName",
       "LastActivityDate" : "2000-01-23T04:56:07.000+00:00",
-      "PrimaryImageAspectRatio" : 7.740351818741173,
+      "PrimaryImageAspectRatio" : 3.0205796992916243,
       "ConnectLinkType" : "LinkedUser",
       "Id" : "Id",
       "HasPassword" : true
     },
     "MessageTranslationArguments" : [ "MessageTranslationArguments", "MessageTranslationArguments" ],
     "Message" : "Message",
-    "UserId" : 6,
+    "UserId" : 3,
     "MessageTranslationKey" : "MessageTranslationKey",
+    "Id" : 6,
     "DateTime" : "2000-01-23T04:56:07.000+00:00"
   } ]
 }}]
+     - parameter partyId: (query)  
+     - parameter fromEnd: (query) Count StartIndex from the newest message and return the page in chronological order. (optional)
 
      - returns: RequestBuilder<QueryResultSessionPartyMessage> 
      */
-    open class func getPartiesMessagesWithRequestBuilder() -> RequestBuilder<QueryResultSessionPartyMessage> {
+    open class func getPartiesMessagesWithRequestBuilder(partyId: String, fromEnd: Bool? = nil) -> RequestBuilder<QueryResultSessionPartyMessage> {
         let path = "/Parties/Messages"
         let URLString = EmbyClientAPI.basePath + path
         let parameters: [String:Any]? = nil
-        let url = URLComponents(string: URLString)
+        var url = URLComponents(string: URLString)
+        url?.queryItems = APIHelper.mapValuesToQueryItems([
+                        "PartyId": partyId, 
+                        "FromEnd": fromEnd
+        ])
 
 
         let requestBuilder: RequestBuilder<QueryResultSessionPartyMessage>.Type = EmbyClientAPI.requestBuilderFactory.getBuilder()
@@ -2335,11 +2348,12 @@ open class PartyServiceAPI {
        - type: http
        - name: embyauth
      - examples: [{contentType=application/json, example={
+  "SessionId" : "SessionId",
   "PartyInfo" : {
     "Messages" : [ {
       "User" : {
         "Policy" : {
-          "AutoRemoteQuality" : 6,
+          "AutoRemoteQuality" : 0,
           "AllowTagOrRating" : true,
           "EnableContentDeletion" : true,
           "AllowSharingPersonalItems" : true,
@@ -2349,27 +2363,27 @@ open class PartyServiceAPI {
           "EnabledFolders" : [ "EnabledFolders", "EnabledFolders" ],
           "EnableTranscodingQuality" : true,
           "IsDisabled" : true,
-          "MaxParentalRating" : 7,
+          "MaxParentalRating" : 0,
           "EnablePublicSharing" : true,
           "AccessSchedules" : [ {
             "DayOfWeek" : "Sunday",
-            "StartHour" : 0.8851374739011653,
-            "EndHour" : 7.058770351582356
+            "StartHour" : 7.058770351582356,
+            "EndHour" : 6.519180951018382
           }, {
             "DayOfWeek" : "Sunday",
-            "StartHour" : 0.8851374739011653,
-            "EndHour" : 7.058770351582356
+            "StartHour" : 7.058770351582356,
+            "EndHour" : 6.519180951018382
           } ],
           "EnableContentDownloading" : true,
           "EnableSubtitleManagement" : true,
-          "SimultaneousStreamLimit" : 8,
+          "SimultaneousStreamLimit" : 7,
           "IncludeTags" : [ "IncludeTags", "IncludeTags" ],
           "IsAdministrator" : true,
           "EnableSubtitleDownloading" : true,
           "EnabledChannels" : [ "EnabledChannels", "EnabledChannels" ],
           "EnableAllDevices" : true,
           "EnableMediaConversion" : true,
-          "InvalidLoginAttemptCount" : 0,
+          "InvalidLoginAttemptCount" : 4,
           "IsTagBlockingModeInclusive" : true,
           "RestrictedFeatures" : [ "RestrictedFeatures", "RestrictedFeatures" ],
           "EnableLiveTvAccess" : true,
@@ -2384,7 +2398,7 @@ open class PartyServiceAPI {
           "EnableAllChannels" : true,
           "EnableUserPreferenceAccess" : true,
           "AuthenticationProviderId" : "AuthenticationProviderId",
-          "LockedOutDate" : 3,
+          "LockedOutDate" : 7,
           "BlockedTags" : [ "BlockedTags", "BlockedTags" ],
           "AllowCameraUpload" : true,
           "IsHiddenRemotely" : true,
@@ -2393,7 +2407,7 @@ open class PartyServiceAPI {
           "EnableAudioPlaybackTranscoding" : true,
           "IsHiddenFromUnusedDevices" : true,
           "EnableSyncTranscoding" : true,
-          "RemoteClientBitrateLimit" : 4
+          "RemoteClientBitrateLimit" : 8
         },
         "EnableAutoLogin" : true,
         "UserItemShareLevel" : "None",
@@ -2429,20 +2443,21 @@ open class PartyServiceAPI {
         "HasConfiguredPassword" : true,
         "ServerName" : "ServerName",
         "LastActivityDate" : "2000-01-23T04:56:07.000+00:00",
-        "PrimaryImageAspectRatio" : 7.740351818741173,
+        "PrimaryImageAspectRatio" : 3.0205796992916243,
         "ConnectLinkType" : "LinkedUser",
         "Id" : "Id",
         "HasPassword" : true
       },
       "MessageTranslationArguments" : [ "MessageTranslationArguments", "MessageTranslationArguments" ],
       "Message" : "Message",
-      "UserId" : 6,
+      "UserId" : 3,
       "MessageTranslationKey" : "MessageTranslationKey",
+      "Id" : 6,
       "DateTime" : "2000-01-23T04:56:07.000+00:00"
     }, {
       "User" : {
         "Policy" : {
-          "AutoRemoteQuality" : 6,
+          "AutoRemoteQuality" : 0,
           "AllowTagOrRating" : true,
           "EnableContentDeletion" : true,
           "AllowSharingPersonalItems" : true,
@@ -2452,27 +2467,27 @@ open class PartyServiceAPI {
           "EnabledFolders" : [ "EnabledFolders", "EnabledFolders" ],
           "EnableTranscodingQuality" : true,
           "IsDisabled" : true,
-          "MaxParentalRating" : 7,
+          "MaxParentalRating" : 0,
           "EnablePublicSharing" : true,
           "AccessSchedules" : [ {
             "DayOfWeek" : "Sunday",
-            "StartHour" : 0.8851374739011653,
-            "EndHour" : 7.058770351582356
+            "StartHour" : 7.058770351582356,
+            "EndHour" : 6.519180951018382
           }, {
             "DayOfWeek" : "Sunday",
-            "StartHour" : 0.8851374739011653,
-            "EndHour" : 7.058770351582356
+            "StartHour" : 7.058770351582356,
+            "EndHour" : 6.519180951018382
           } ],
           "EnableContentDownloading" : true,
           "EnableSubtitleManagement" : true,
-          "SimultaneousStreamLimit" : 8,
+          "SimultaneousStreamLimit" : 7,
           "IncludeTags" : [ "IncludeTags", "IncludeTags" ],
           "IsAdministrator" : true,
           "EnableSubtitleDownloading" : true,
           "EnabledChannels" : [ "EnabledChannels", "EnabledChannels" ],
           "EnableAllDevices" : true,
           "EnableMediaConversion" : true,
-          "InvalidLoginAttemptCount" : 0,
+          "InvalidLoginAttemptCount" : 4,
           "IsTagBlockingModeInclusive" : true,
           "RestrictedFeatures" : [ "RestrictedFeatures", "RestrictedFeatures" ],
           "EnableLiveTvAccess" : true,
@@ -2487,7 +2502,7 @@ open class PartyServiceAPI {
           "EnableAllChannels" : true,
           "EnableUserPreferenceAccess" : true,
           "AuthenticationProviderId" : "AuthenticationProviderId",
-          "LockedOutDate" : 3,
+          "LockedOutDate" : 7,
           "BlockedTags" : [ "BlockedTags", "BlockedTags" ],
           "AllowCameraUpload" : true,
           "IsHiddenRemotely" : true,
@@ -2496,7 +2511,7 @@ open class PartyServiceAPI {
           "EnableAudioPlaybackTranscoding" : true,
           "IsHiddenFromUnusedDevices" : true,
           "EnableSyncTranscoding" : true,
-          "RemoteClientBitrateLimit" : 4
+          "RemoteClientBitrateLimit" : 8
         },
         "EnableAutoLogin" : true,
         "UserItemShareLevel" : "None",
@@ -2532,15 +2547,16 @@ open class PartyServiceAPI {
         "HasConfiguredPassword" : true,
         "ServerName" : "ServerName",
         "LastActivityDate" : "2000-01-23T04:56:07.000+00:00",
-        "PrimaryImageAspectRatio" : 7.740351818741173,
+        "PrimaryImageAspectRatio" : 3.0205796992916243,
         "ConnectLinkType" : "LinkedUser",
         "Id" : "Id",
         "HasPassword" : true
       },
       "MessageTranslationArguments" : [ "MessageTranslationArguments", "MessageTranslationArguments" ],
       "Message" : "Message",
-      "UserId" : 6,
+      "UserId" : 3,
       "MessageTranslationKey" : "MessageTranslationKey",
+      "Id" : 6,
       "DateTime" : "2000-01-23T04:56:07.000+00:00"
     } ],
     "InternalSessions" : [ {
@@ -4352,11 +4368,12 @@ open class PartyServiceAPI {
        - type: http
        - name: embyauth
      - examples: [{contentType=application/json, example={
+  "SessionId" : "SessionId",
   "PartyInfo" : {
     "Messages" : [ {
       "User" : {
         "Policy" : {
-          "AutoRemoteQuality" : 6,
+          "AutoRemoteQuality" : 0,
           "AllowTagOrRating" : true,
           "EnableContentDeletion" : true,
           "AllowSharingPersonalItems" : true,
@@ -4366,27 +4383,27 @@ open class PartyServiceAPI {
           "EnabledFolders" : [ "EnabledFolders", "EnabledFolders" ],
           "EnableTranscodingQuality" : true,
           "IsDisabled" : true,
-          "MaxParentalRating" : 7,
+          "MaxParentalRating" : 0,
           "EnablePublicSharing" : true,
           "AccessSchedules" : [ {
             "DayOfWeek" : "Sunday",
-            "StartHour" : 0.8851374739011653,
-            "EndHour" : 7.058770351582356
+            "StartHour" : 7.058770351582356,
+            "EndHour" : 6.519180951018382
           }, {
             "DayOfWeek" : "Sunday",
-            "StartHour" : 0.8851374739011653,
-            "EndHour" : 7.058770351582356
+            "StartHour" : 7.058770351582356,
+            "EndHour" : 6.519180951018382
           } ],
           "EnableContentDownloading" : true,
           "EnableSubtitleManagement" : true,
-          "SimultaneousStreamLimit" : 8,
+          "SimultaneousStreamLimit" : 7,
           "IncludeTags" : [ "IncludeTags", "IncludeTags" ],
           "IsAdministrator" : true,
           "EnableSubtitleDownloading" : true,
           "EnabledChannels" : [ "EnabledChannels", "EnabledChannels" ],
           "EnableAllDevices" : true,
           "EnableMediaConversion" : true,
-          "InvalidLoginAttemptCount" : 0,
+          "InvalidLoginAttemptCount" : 4,
           "IsTagBlockingModeInclusive" : true,
           "RestrictedFeatures" : [ "RestrictedFeatures", "RestrictedFeatures" ],
           "EnableLiveTvAccess" : true,
@@ -4401,7 +4418,7 @@ open class PartyServiceAPI {
           "EnableAllChannels" : true,
           "EnableUserPreferenceAccess" : true,
           "AuthenticationProviderId" : "AuthenticationProviderId",
-          "LockedOutDate" : 3,
+          "LockedOutDate" : 7,
           "BlockedTags" : [ "BlockedTags", "BlockedTags" ],
           "AllowCameraUpload" : true,
           "IsHiddenRemotely" : true,
@@ -4410,7 +4427,7 @@ open class PartyServiceAPI {
           "EnableAudioPlaybackTranscoding" : true,
           "IsHiddenFromUnusedDevices" : true,
           "EnableSyncTranscoding" : true,
-          "RemoteClientBitrateLimit" : 4
+          "RemoteClientBitrateLimit" : 8
         },
         "EnableAutoLogin" : true,
         "UserItemShareLevel" : "None",
@@ -4446,20 +4463,21 @@ open class PartyServiceAPI {
         "HasConfiguredPassword" : true,
         "ServerName" : "ServerName",
         "LastActivityDate" : "2000-01-23T04:56:07.000+00:00",
-        "PrimaryImageAspectRatio" : 7.740351818741173,
+        "PrimaryImageAspectRatio" : 3.0205796992916243,
         "ConnectLinkType" : "LinkedUser",
         "Id" : "Id",
         "HasPassword" : true
       },
       "MessageTranslationArguments" : [ "MessageTranslationArguments", "MessageTranslationArguments" ],
       "Message" : "Message",
-      "UserId" : 6,
+      "UserId" : 3,
       "MessageTranslationKey" : "MessageTranslationKey",
+      "Id" : 6,
       "DateTime" : "2000-01-23T04:56:07.000+00:00"
     }, {
       "User" : {
         "Policy" : {
-          "AutoRemoteQuality" : 6,
+          "AutoRemoteQuality" : 0,
           "AllowTagOrRating" : true,
           "EnableContentDeletion" : true,
           "AllowSharingPersonalItems" : true,
@@ -4469,27 +4487,27 @@ open class PartyServiceAPI {
           "EnabledFolders" : [ "EnabledFolders", "EnabledFolders" ],
           "EnableTranscodingQuality" : true,
           "IsDisabled" : true,
-          "MaxParentalRating" : 7,
+          "MaxParentalRating" : 0,
           "EnablePublicSharing" : true,
           "AccessSchedules" : [ {
             "DayOfWeek" : "Sunday",
-            "StartHour" : 0.8851374739011653,
-            "EndHour" : 7.058770351582356
+            "StartHour" : 7.058770351582356,
+            "EndHour" : 6.519180951018382
           }, {
             "DayOfWeek" : "Sunday",
-            "StartHour" : 0.8851374739011653,
-            "EndHour" : 7.058770351582356
+            "StartHour" : 7.058770351582356,
+            "EndHour" : 6.519180951018382
           } ],
           "EnableContentDownloading" : true,
           "EnableSubtitleManagement" : true,
-          "SimultaneousStreamLimit" : 8,
+          "SimultaneousStreamLimit" : 7,
           "IncludeTags" : [ "IncludeTags", "IncludeTags" ],
           "IsAdministrator" : true,
           "EnableSubtitleDownloading" : true,
           "EnabledChannels" : [ "EnabledChannels", "EnabledChannels" ],
           "EnableAllDevices" : true,
           "EnableMediaConversion" : true,
-          "InvalidLoginAttemptCount" : 0,
+          "InvalidLoginAttemptCount" : 4,
           "IsTagBlockingModeInclusive" : true,
           "RestrictedFeatures" : [ "RestrictedFeatures", "RestrictedFeatures" ],
           "EnableLiveTvAccess" : true,
@@ -4504,7 +4522,7 @@ open class PartyServiceAPI {
           "EnableAllChannels" : true,
           "EnableUserPreferenceAccess" : true,
           "AuthenticationProviderId" : "AuthenticationProviderId",
-          "LockedOutDate" : 3,
+          "LockedOutDate" : 7,
           "BlockedTags" : [ "BlockedTags", "BlockedTags" ],
           "AllowCameraUpload" : true,
           "IsHiddenRemotely" : true,
@@ -4513,7 +4531,7 @@ open class PartyServiceAPI {
           "EnableAudioPlaybackTranscoding" : true,
           "IsHiddenFromUnusedDevices" : true,
           "EnableSyncTranscoding" : true,
-          "RemoteClientBitrateLimit" : 4
+          "RemoteClientBitrateLimit" : 8
         },
         "EnableAutoLogin" : true,
         "UserItemShareLevel" : "None",
@@ -4549,15 +4567,16 @@ open class PartyServiceAPI {
         "HasConfiguredPassword" : true,
         "ServerName" : "ServerName",
         "LastActivityDate" : "2000-01-23T04:56:07.000+00:00",
-        "PrimaryImageAspectRatio" : 7.740351818741173,
+        "PrimaryImageAspectRatio" : 3.0205796992916243,
         "ConnectLinkType" : "LinkedUser",
         "Id" : "Id",
         "HasPassword" : true
       },
       "MessageTranslationArguments" : [ "MessageTranslationArguments", "MessageTranslationArguments" ],
       "Message" : "Message",
-      "UserId" : 6,
+      "UserId" : 3,
       "MessageTranslationKey" : "MessageTranslationKey",
+      "Id" : 6,
       "DateTime" : "2000-01-23T04:56:07.000+00:00"
     } ],
     "InternalSessions" : [ {
@@ -6352,10 +6371,11 @@ open class PartyServiceAPI {
     /**
      Leaves a party
 
+     - parameter partyId: (query)  
      - parameter completion: completion handler to receive the data and the error objects
      */
-    open class func postPartiesLeave(completion: @escaping ((_ data: Void?,_ error: Error?) -> Void)) {
-        postPartiesLeaveWithRequestBuilder().execute { (response, error) -> Void in
+    open class func postPartiesLeave(partyId: String, completion: @escaping ((_ data: Void?,_ error: Error?) -> Void)) {
+        postPartiesLeaveWithRequestBuilder(partyId: partyId).execute { (response, error) -> Void in
             if error == nil {
                 completion((), error)
             } else {
@@ -6375,14 +6395,18 @@ open class PartyServiceAPI {
      - :
        - type: http
        - name: embyauth
+     - parameter partyId: (query)  
 
      - returns: RequestBuilder<Void> 
      */
-    open class func postPartiesLeaveWithRequestBuilder() -> RequestBuilder<Void> {
+    open class func postPartiesLeaveWithRequestBuilder(partyId: String) -> RequestBuilder<Void> {
         let path = "/Parties/Leave"
         let URLString = EmbyClientAPI.basePath + path
         let parameters: [String:Any]? = nil
-        let url = URLComponents(string: URLString)
+        var url = URLComponents(string: URLString)
+        url?.queryItems = APIHelper.mapValuesToQueryItems([
+                        "PartyId": partyId
+        ])
 
 
         let requestBuilder: RequestBuilder<Void>.Type = EmbyClientAPI.requestBuilderFactory.getNonDecodableBuilder()
@@ -6392,10 +6416,10 @@ open class PartyServiceAPI {
     /**
      Posts a message to the party
 
-     - parameter body: (body) PartyMessage:  
+     - parameter body: (body) PostMessage 
      - parameter completion: completion handler to receive the data and the error objects
      */
-    open class func postPartiesMessages(body: SessionPartyMessage, completion: @escaping ((_ data: Void?,_ error: Error?) -> Void)) {
+    open class func postPartiesMessages(body: SessionPostMessage, completion: @escaping ((_ data: Void?,_ error: Error?) -> Void)) {
         postPartiesMessagesWithRequestBuilder(body: body).execute { (response, error) -> Void in
             if error == nil {
                 completion((), error)
@@ -6416,11 +6440,11 @@ open class PartyServiceAPI {
      - :
        - type: http
        - name: embyauth
-     - parameter body: (body) PartyMessage:  
+     - parameter body: (body) PostMessage 
 
      - returns: RequestBuilder<Void> 
      */
-    open class func postPartiesMessagesWithRequestBuilder(body: SessionPartyMessage) -> RequestBuilder<Void> {
+    open class func postPartiesMessagesWithRequestBuilder(body: SessionPostMessage) -> RequestBuilder<Void> {
         let path = "/Parties/Messages"
         let URLString = EmbyClientAPI.basePath + path
         let parameters = JSONEncodingHelper.encodingParameters(forEncodableObject: body)

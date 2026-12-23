@@ -38,4 +38,6 @@ const (
 	IS_EXTERNAL_AUDIO_ProfileConditionValue ProfileConditionValue = "IsExternalAudio"
 	EXTENDED_VIDEO_TYPE_ProfileConditionValue ProfileConditionValue = "ExtendedVideoType"
 	EXTENDED_VIDEO_SUB_TYPE_ProfileConditionValue ProfileConditionValue = "ExtendedVideoSubType"
+	IS_LIVE_STREAM_ProfileConditionValue ProfileConditionValue = "IsLiveStream"
+	CONTAINER_ProfileConditionValue ProfileConditionValue = "Container"
 )

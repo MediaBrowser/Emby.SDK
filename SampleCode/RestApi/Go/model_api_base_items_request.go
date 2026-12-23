@@ -37,7 +37,7 @@ type ApiBaseItemsRequest struct {
 	AudioLanguages string `json:"AudioLanguages,omitempty"`
 	SubtitleLanguages string `json:"SubtitleLanguages,omitempty"`
 	CanEditItems bool `json:"CanEditItems,omitempty"`
-	GroupItemsInto *LibraryItemLinkType `json:"GroupItemsInto,omitempty"`
+	GroupItemsInto *EntitiesItemGroupingType `json:"GroupItemsInto,omitempty"`
 	IsStandaloneSpecial bool `json:"IsStandaloneSpecial,omitempty"`
 	MinWidth int32 `json:"MinWidth,omitempty"`
 	MinHeight int32 `json:"MinHeight,omitempty"`

@@ -187,6 +187,7 @@ Requires authentication as user
      * @param "MediaTypes" (optional.String) -  Optional filter by MediaType. Allows multiple, comma delimited.
      * @param "ImageTypes" (optional.String) -  Optional. If specified, results will be filtered based on those containing image types. This allows multiple, comma delimited.
      * @param "SortBy" (optional.String) -  Optional. Specify one or more sort orders, comma delimeted. Options: Album, AlbumArtist, Artist, Budget, CommunityRating, CriticRating, DateCreated, DatePlayed, PlayCount, PremiereDate, ProductionYear, SortName, Random, Revenue, Runtime
+     * @param "ChannelNumber" (optional.String) -  Optional filter by exact channel number.
      * @param "IsPlayed" (optional.Bool) -  Optional filter by items that are played, or not.
      * @param "Genres" (optional.String) -  Optional. If specified, results will be filtered based on genre. This allows multiple, pipe delimeted.
      * @param "OfficialRatings" (optional.String) -  Optional. If specified, results will be filtered based on OfficialRating. This allows multiple, pipe delimeted.
@@ -289,6 +290,7 @@ type ContentServiceApiGetUsersByUseridSectionsBySectionidItemsOpts struct {
     MediaTypes optional.String
     ImageTypes optional.String
     SortBy optional.String
+    ChannelNumber optional.String
     IsPlayed optional.Bool
     Genres optional.String
     OfficialRatings optional.String
@@ -524,6 +526,9 @@ func (a *ContentServiceApiService) GetUsersByUseridSectionsBySectionidItems(ctx 
 	}
 	if localVarOptionals != nil && localVarOptionals.SortBy.IsSet() {
 		localVarQueryParams.Add("SortBy", parameterToString(localVarOptionals.SortBy.Value(), ""))
+	}
+	if localVarOptionals != nil && localVarOptionals.ChannelNumber.IsSet() {
+		localVarQueryParams.Add("ChannelNumber", parameterToString(localVarOptionals.ChannelNumber.Value(), ""))
 	}
 	if localVarOptionals != nil && localVarOptionals.IsPlayed.IsSet() {
 		localVarQueryParams.Add("IsPlayed", parameterToString(localVarOptionals.IsPlayed.Value(), ""))

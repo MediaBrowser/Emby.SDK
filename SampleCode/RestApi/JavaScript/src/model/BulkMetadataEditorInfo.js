@@ -16,7 +16,7 @@ import ParentalRating from './ParentalRating';
 /**
 * The BulkMetadataEditorInfo model module.
 * @module model/BulkMetadataEditorInfo
-* @version 4.11.0.27
+* @version 4.11.0.28
 */
 export default class BulkMetadataEditorInfo {
     /**
